@@ -686,6 +686,53 @@
           "section": "Virginia"
         }
       ]
+    },
+    {
+      "id": "sweep-2026-12-02",
+      "title": "Job Sweep · Dec. 2, 2026",
+      "kind": "sweep",
+      "date": "2026-12-02",
+      "jobs": [
+        {
+          "title": "Strategic Engagement Advisor, GS-9/13",
+          "url": "https://www.usajobs.gov:443/job/894702200",
+          "employer": "Treasury, Financial Crimes Enforcement Network",
+          "location": "Washington, DC",
+          "salary": "$70,623 – $158,322 per year",
+          "status": "Closes 12/15/2026",
+          "fit": "Stakeholder engagement and communications background; gap: AML/financial crimes subject-matter depth and Treasury/federal experience.",
+          "stretch": true,
+          "note": "",
+          "deadline": "2026-12-15",
+          "section": "Federal (MD/DC/NoVA duty stations)"
+        },
+        {
+          "title": "Management Analyst III — Community Engagement Officer",
+          "url": "https://www.governmentjobs.com/jobs/5535587/management-analyst-iii-community-engagement-officer",
+          "employer": "City of Alexandria — Transportation & Environmental Services (T&ES)",
+          "location": "Alexandria, VA",
+          "salary": "$67,508.74 - $118,799.46 Annually",
+          "status": "Closes 12/11/2026",
+          "fit": "Public engagement lead experience: meetings, outreach, CRM; transportation/outdoor background (Conte’s, DC Bike Ride) aligns strongly.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-11",
+          "section": "Virginia"
+        },
+        {
+          "title": "Administrative Manager (Administrator II) — Office of Communications",
+          "url": "https://www.governmentjobs.com/careers/mdotmd/jobs/5560236/administrative-manager-administrator-ii",
+          "employer": "Maryland Department of Transportation, State Highway Administration",
+          "location": "Baltimore, MD",
+          "salary": "$71,805.00 - $113,243.00 Annually",
+          "status": "Closes 12/14/2026",
+          "fit": "Directed communications ops: budgets, procurement, staffing coordination; transportation relevance; managed $800K spend and supervised staff.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-14",
+          "section": "Maryland"
+        }
+      ]
     }
   ]
 }
