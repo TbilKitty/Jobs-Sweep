@@ -733,6 +733,79 @@
           "section": "Maryland"
         }
       ]
+    },
+    {
+      "id": "sweep-2026-12-03",
+      "title": "Job Sweep · Dec. 3, 2026",
+      "kind": "sweep",
+      "date": "2026-12-03",
+      "jobs": [
+        {
+          "title": "Public Affairs Specialist (Direct Hire), GS-14",
+          "url": "https://www.usajobs.gov:443/job/894897800",
+          "employer": "Headquarters, NASA",
+          "location": "Washington, DC (+1 more)",
+          "salary": "$125,776 – $197,200 per year",
+          "status": "Closes 12/07/2026",
+          "fit": "Director-level comms leadership; PR/media and stakeholder engagement, but lacks federal/NASA science communications experience.",
+          "stretch": true,
+          "note": "",
+          "deadline": "2026-12-07",
+          "section": "Federal (MD/DC/NoVA duty stations)"
+        },
+        {
+          "title": "Public Affairs Specialist (Direct Hire), GS-11/13",
+          "url": "https://www.usajobs.gov:443/job/894895400",
+          "employer": "Headquarters, NASA",
+          "location": "Washington, DC (+1 more)",
+          "salary": "$106,437 – $172,980 per year",
+          "status": "Closes 12/07/2026",
+          "fit": "Press releases, media relations, web content, leadership engagements; 16 years marketing/communications translating complex info.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-07",
+          "section": "Federal (MD/DC/NoVA duty stations)"
+        },
+        {
+          "title": "Public Information Officer, GS-13",
+          "url": "https://www.usajobs.gov:443/job/894826300",
+          "employer": "Smithsonian Institution ",
+          "location": "Washington, DC",
+          "salary": "$121,785 – $158,322 per year",
+          "status": "Closes 12/16/2026",
+          "fit": "PIO-level media and stakeholder communications; museum outreach parallels events, PR, newsletters, web content experience.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-16",
+          "section": "Federal (MD/DC/NoVA duty stations)"
+        },
+        {
+          "title": "Communications Specialist",
+          "url": "https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=002588&R3=0068",
+          "employer": "Maryland State Department of Education",
+          "location": "Baltimore, MD",
+          "salary": "$76,608.00 - $91,556 with progression to $120,814.00/year",
+          "status": "Closes 12/03/2026",
+          "fit": "Agency-wide comms, social, campaigns align with director experience in email/social, PR, community engagement.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-03",
+          "section": "Maryland"
+        },
+        {
+          "title": "COMMUNICATIONS OFFICER, RHTP (Administrator I)",
+          "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?R1=26&R2=002586&R3=0067&b=",
+          "employer": "Maryland Department of Health — Executive Direction (State Office of Rural Health)",
+          "location": "Baltimore, MD",
+          "salary": "$32.27 - $41.75/hour, with potential growth to $50.90/hour",
+          "status": "Closes 12/04/2026",
+          "fit": "Leads program communications; strategy, press materials, stakeholder updates match director experience and public-sector member communications.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-04",
+          "section": "Maryland"
+        }
+      ]
     }
   ]
 }
