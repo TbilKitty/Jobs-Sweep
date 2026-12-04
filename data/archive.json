@@ -806,6 +806,40 @@
           "section": "Maryland"
         }
       ]
+    },
+    {
+      "id": "sweep-2026-12-04",
+      "title": "Job Sweep · Dec. 4, 2026",
+      "kind": "sweep",
+      "date": "2026-12-04",
+      "jobs": [
+        {
+          "title": "Supv Retail Sales & Conv Spec, GS-13",
+          "url": "https://www.usajobs.gov:443/job/894671600",
+          "employer": "U.S. Mint",
+          "location": "Washington, DC",
+          "salary": "$121,785 – $158,322 per year",
+          "status": "Closes 01/04/2027",
+          "fit": "Retail and conventions leadership matches multi-location retail marketing, large events, budgets, and staff supervision experience.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2027-01-04",
+          "section": "Federal (MD/DC/NoVA duty stations)"
+        },
+        {
+          "title": "Administrative Manager (Administrator II) — Office of Communications",
+          "url": "https://www.governmentjobs.com/jobs/5560236-0/administrative-manager-administrator-ii",
+          "employer": "Maryland Department of Transportation, State Highway Administration (SHA)",
+          "location": "Baltimore, MD",
+          "salary": "$71,805.00 - $113,243.00 Annually",
+          "status": "Closes 12/14/2026",
+          "fit": "Supports communications operations and PIO duties; fits 10+ years PR/media, events, and government partnership experience.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-14",
+          "section": "Maryland"
+        }
+      ]
     }
   ]
 }
