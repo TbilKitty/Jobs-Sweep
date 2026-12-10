@@ -840,6 +840,27 @@
           "section": "Maryland"
         }
       ]
+    },
+    {
+      "id": "sweep-2026-12-10",
+      "title": "Job Sweep · Dec. 10, 2026",
+      "kind": "sweep",
+      "date": "2026-12-10",
+      "jobs": [
+        {
+          "title": "Communications Manager I",
+          "url": "https://www.governmentjobs.com/careers/loudoun/jobs/5571870/communications-manager-i",
+          "employer": "Loudoun County Government — Office of the County Administrator",
+          "location": "Leesburg, VA",
+          "salary": "$82,291.93 - $144,010.87 Annually",
+          "status": "Closes 12/18/2026",
+          "fit": "Led media/PR, public engagement, events, and web content at RBFF and Conte’s; managed staff and budgets.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-18",
+          "section": "Virginia"
+        }
+      ]
     }
   ]
 }
