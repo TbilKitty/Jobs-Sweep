@@ -861,6 +861,40 @@
           "section": "Virginia"
         }
       ]
+    },
+    {
+      "id": "sweep-2026-12-11",
+      "title": "Job Sweep · Dec. 11, 2026",
+      "kind": "sweep",
+      "date": "2026-12-11",
+      "jobs": [
+        {
+          "title": "Public Affairs Specialist, GS-14",
+          "url": "https://www.usajobs.gov:443/job/896104600",
+          "employer": "Internal Revenue Service",
+          "location": "Washington, DC",
+          "salary": "$143,913 – $187,093 per year",
+          "status": "Closes 12/16/2026",
+          "fit": "Media relations aligns with his PR, press releases, executive updates, director-level communications leadership.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-16",
+          "section": "Federal (MD/DC/NoVA duty stations)"
+        },
+        {
+          "title": "Director of Marketing Design and Delivery Division, GS-1001-15 (DE), GS-15",
+          "url": "https://www.usajobs.gov:443/job/896101400",
+          "employer": "Federal Student Aid",
+          "location": "Washington, DC",
+          "salary": "$147,945 – $197,200 per year",
+          "status": "Closes 12/21/2026",
+          "fit": "Director-level marketing leadership, multi-channel campaigns; gap: federal GS-15 scale and large-team government experience.",
+          "stretch": true,
+          "note": "",
+          "deadline": "2026-12-21",
+          "section": "Federal (MD/DC/NoVA duty stations)"
+        }
+      ]
     }
   ]
 }
