@@ -89,3 +89,123 @@ aggregator_domains:
   - tealhq.com
   - hiringcafe.com
   - builtin.com
+
+# ─────────────────────────────────────────────────────────────
+#  AUDRIANA'S OPPORTUNITIES — a separate search that runs after David's email has gone out.
+#  It never changes David's criteria, results, email or tab, and is never combined, deduplicated,
+#  ranked or compared against his. Results go on the "Audriana's Opportunities" tab and in an email
+#  to Audriana only.
+# ─────────────────────────────────────────────────────────────
+my_sweep:
+  enabled: true
+  name: "Audriana"
+  tab_title: "Audriana's Opportunities"
+  email: true
+  email_to: "readuvall@gmail.com"
+  current_salary: 67740          # prefer pay above this; never exclude solely for lower/undisclosed pay
+  max_posting_age_days: 45       # rolling / open-until-filled postings older than this are treated as stale
+  deadline_warning_days: 14
+
+  # Private: used only to judge fit and eligibility. GPA is mentioned only when a posting states a GPA cutoff.
+  profile: |
+    Audriana Duvall.
+    - University of Baltimore School of Law, evening-division JD candidate, graduating December 2027. Evening
+      division but carrying a full-time course load: do NOT describe her as a part-time student.
+    - Law-school GPA 2.8. Apply stated hard GPA cutoffs accurately; never exclude a posting that states no cutoff.
+      Mention her GPA only when explaining eligibility for a posting with a GPA requirement.
+    - BS in Business Administration/Finance, undergraduate GPA 3.75.
+    - Maryland Office of the Public Defender, Legal Analyst / Paralegal II since July 2025: legislative testimony,
+      statutory and administrative research, procurement analysis, fiscal and staffing recommendations,
+      federal-grant analysis, audit rebuttal, litigation support. Current salary about $67,740.
+    - About four years of government proposal and contracting work: solicitation and SOW interpretation,
+      compliance matrices, procurement analysis, proposals, teaming/consortium agreements, NDAs.
+    - Maryland Tax Court clerkship.
+    - Coursework: federal income tax, partnership tax, tax practice and procedure, administrative law, business
+      organizations, Data Science for Lawyers. Planned: corporate tax, tax policy, tax research and writing,
+      corporate reorganization, securities regulation.
+    - Founder/developer of MDCivicPower.org; creator of SNAP Back, the MTA Tracker and the East Potomac Park Tracker.
+    - Statutory design, Census data, fiscal analysis, Python/Google Colab, data cleaning, quality control,
+      legal-data classification, public-facing technology, translating government processes for ordinary users.
+    - Do NOT imply ArcGIS/QGIS proficiency or completed mapping work.
+    - Do NOT add overlapping project dates together to inflate total years of experience.
+    - Do NOT assume a completed JD, LLM, CPA, bar admission, active clearance, procurement delegation/warrant,
+      or attorney-practice experience.
+
+  # Four co-equal tracks. Each is searched separately, for jobs AND student opportunities.
+  tracks:
+    govcon:
+      label: "Government Contracts"
+      find: |
+        Government contracts attorney, procurement or acquisition counsel, contracts counsel, regulatory counsel,
+        bid-protest or claims work, procurement-policy roles, and sophisticated proposal/capture positions.
+      favor: |
+        FAR/DFARS, solicitations, bid protests, Contract Disputes Act claims, contract formation and performance,
+        audits, investigations, False Claims Act counseling, subcontracting, teaming agreements, NDAs, OCI,
+        cost/pricing, grants, procurement reform, proposal governance. Credit her pre-JD proposal and
+        government-contracting experience unless the employer expressly requires post-JD attorney-practice experience.
+    tax:
+      label: "Tax"
+      find: |
+        Tax-policy analyst, revenue or fiscal-policy analyst, tax legislative or regulatory analyst, SALT,
+        tax administration, tax counsel, administrative tax, and substantive JD-track tax positions.
+      favor: |
+        Statutory and regulatory research, corporate or partnership tax, revenue analysis, policy writing,
+        legislative monitoring, administrative guidance, complex transactional work. EXCLUDE routine return
+        preparation, bookkeeping, generic accounting, sales and high-volume compliance work.
+    policy:
+      label: "Policy Development"
+      find: |
+        Policy analyst, research analyst, program or regulatory policy, fiscal analysis, policy design, evaluation,
+        implementation, civic technology, legal data, public-sector innovation, housing policy, economic policy,
+        privacy policy, data-informed advocacy.
+      favor: |
+        Substantive research, design, analysis, evaluation or implementation. EXCLUDE generic administration,
+        communications or grants processing.
+    legislative:
+      label: "Legislative"
+      find: |
+        Legislative analyst, policy advisor, legislative liaison, government affairs, committee staff,
+        advocacy-policy roles.
+      favor: |
+        Bill research, drafting, amendments, fiscal notes, testimony, legislative monitoring, statutory
+        interpretation, committee work, legislative strategy.
+
+  location_rule: |
+    Prioritize Baltimore City, Baltimore County, Annapolis, practical nearby Maryland commutes, and fully remote
+    roles that permit Maryland residence. Do NOT prioritize a regular Washington, DC commute. Include DC, Northern
+    Virginia, Boston or Chicago only when the tax, legislative, policy or government-contracts value clearly
+    justifies the inconvenience, or as a temporary Summer 2027 arrangement — and say why.
+
+  student_search: |
+    Summer 2027 internships, externships, law-clerk positions, fellowships, research assistantships, clinics,
+    honors or pathway programs, and academic-year 3E, 4E, 3L or December 2027-graduate opportunities.
+    Include law-firm externships when the firm has a meaningful tax or government-contracts practice elsewhere
+    in the firm, even if the student's first assignment is broader.
+
+  sources: |
+    Maryland General Assembly / Department of Legislative Services, Maryland Attorney General units, Comptroller of
+    Maryland, SDAT, DGS / Office of State Procurement, Maryland Tax Court, Baltimore City and County; Treasury,
+    IRS Office of Chief Counsel, GAO, federal acquisition offices, congressional committees, Court of Federal
+    Claims, Boards of Contract Appeals; policy organizations and think tanks; law firms and accounting firms with
+    tax or government-contracts practices (Baltimore/Annapolis offices first); government contractors;
+    universities; advocacy organizations.
+
+  exclude: |
+    Closed or stale postings; internal-only positions she cannot apply for; routine clerical work; generic grants
+    or procurement administration; routine accounting; unrelated litigation; generic business development or
+    commission-based sales; senior attorney roles requiring experience she cannot plausibly satisfy.
+
+  # Firms worth checking directly (own careers / student pages). Baltimore/Annapolis offices first.
+  target_firms:
+    - "Venable (Baltimore) — tax, government contracts"
+    - "Miles & Stockbridge (Baltimore) — tax, government contracts"
+    - "Whiteford Taylor Preston (Baltimore) — tax, government contracts"
+    - "Baker Donelson (Baltimore) — tax, government contracts"
+    - "Saul Ewing (Baltimore) — tax"
+    - "Gordon Feinblatt (Baltimore) — tax"
+    - "Gallagher Evelius & Jones (Baltimore) — tax"
+    - "DLA Piper (Baltimore) — tax, government contracts"
+    - "Big Four tax groups with Baltimore offices (Deloitte, PwC, EY, KPMG)"
+    - "Exceptional DC/NoVA only: Miller & Chevalier, Caplin & Drysdale, Ivins Phillips & Barker, Crowell & Moring, Wiley Rein, PilieroMazza, Smith Pachter McWhorter"
+
+  aggregator_domains: [handshake.com, joinhandshake.com, idealist.org, lawcrossing.com, psjd.org, symplicity.com, talent.com, jooble.org]

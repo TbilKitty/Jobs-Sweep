@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import ai, site, usajobs
+from . import ai, me, site, usajobs
 from .checks import SentLog, _parse_date, link_ok, rule_problems
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -84,9 +84,12 @@ def render(cfg: dict, jobs: list[dict], today: dt.datetime, tracker_link: str = 
     return subject, html, "\n".join(lines)
 
 
-def send(cfg: dict, subject: str, html: str, text: str):
+def send(cfg: dict, subject: str, html: str, text: str, to: list[str] | None = None):
+    """David's email by default. Pass `to` to send somewhere else (N's own sweep) with no cc."""
     sender = os.environ["GMAIL_ADDRESS"]
-    if cfg["review_mode"]:
+    if to is not None:
+        cc = []
+    elif cfg["review_mode"]:
         to, cc = [cfg["email"]["reviewer"]], []
     else:
         to, cc = cfg["email"]["to"], cfg["email"]["cc"]
@@ -102,6 +105,20 @@ def send(cfg: dict, subject: str, html: str, text: str):
         s.login(sender, os.environ["GMAIL_APP_PASSWORD"])
         s.sendmail(sender, to + cc, msg.as_string())
     print(f"Sent to {to} cc {cc}")
+
+
+def run_mine(cfg: dict, now: dt.datetime, dry_run: bool, notes: list[str]):
+    """N's internship sweep. Never raises, so it can't affect David's run."""
+    if not (cfg.get("my_sweep") or {}).get("enabled"):
+        return None
+    try:
+        _, mine, my_notes = me.run(cfg, now, dry_run,
+                                   lambda subj, html, text, to: send(cfg, subj, html, text, to=to))
+    except Exception as e:
+        my_notes, mine = [f"N's sweep failed: {e}"], None
+    for n in my_notes:
+        print("NOTE:", n)
+    return mine
 
 
 def main() -> int:
@@ -172,8 +189,9 @@ def main() -> int:
 
     if args.dry_run:
         gid = site.add_run(archive, final, today, save=False) if final else None
-        site.render(archive, now, gid, out=out / "archive-preview.html")
-        print("Dry run — nothing sent or saved. See out/email.html and out/archive-preview.html")
+        mine = run_mine(cfg, now, True, notes)
+        site.render(archive, now, gid, out=out / "archive-preview.html", mine=mine)
+        print("Dry run — nothing sent or saved. See out/email.html, out/my_email.html and out/archive-preview.html")
         return 0
     # Update the archive page first, so the email's link already has this run's jobs once it deploys.
     gid = site.add_run(archive, final, today) if final else None
@@ -181,6 +199,10 @@ def main() -> int:
     send(cfg, subject, html, text)
     log.add(final, today.isoformat())
     (ROOT / "data" / "last_run.txt").write_text(f"{now.isoformat()} sent {len(final)} jobs\n")
+    # N's own sweep runs after David's email has gone out, then the page is rebuilt with both tabs.
+    mine = run_mine(cfg, now, False, notes)
+    if mine is not None:
+        site.render(archive, now, gid, mine=mine)
     # Fail the workflow (GitHub emails you) if both sources broke.
     return 1 if len(notes) >= 2 else 0
 

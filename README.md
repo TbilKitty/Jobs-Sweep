@@ -14,6 +14,17 @@ employer's own posting, and no job is ever sent twice.
 6. **Repeat check:** jobs in `data/sent_jobs.json` are skipped, and new ones are added after sending.
 7. **Email:** sent from your Gmail.
 
+## Audriana's Opportunities tab
+
+After David's email goes out, a separate search covers Audriana's four co-equal tracks — Government Contracts, Tax,
+Policy Development and Legislative — each for jobs and student opportunities (Summer 2027, externships, clerkships,
+fellowships, 3E/4E and December 2027-graduate programs). Every result gets an Apply / Track / Skip verdict and the full
+analysis (duties, required vs. preferred, eligibility, résumé match, risks, credentials, career value, and the student
+details). Results go on the **Audriana's Opportunities** tab (`…/#opportunities`) and in an email to Audriana only.
+Settings are under `my_sweep:` in `config.yaml`. It keeps its own log (`data/my_sent.json`, `data/my_archive.json`)
+and is never combined, deduplicated, ranked or compared with David's results. Turn it off with `enabled: false`,
+or stop the email with `email: false`.
+
 ## One-time setup (about 20 minutes)
 
 1. **Create the repository.** On github.com, click **New repository**, name it `job-sweep`, choose **Private**, and click **Create**.

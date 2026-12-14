@@ -5,6 +5,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
+import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -58,7 +59,19 @@ def add_run(archive: dict, jobs: list[dict], day: dt.date, save: bool = True) ->
     return gid
 
 
-def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: Path = OUT) -> None:
+def _my_runs(mine: dict) -> list[dict]:
+    """Audriana's runs, newest first, each with a readable title. Kept entirely separate from David's groups."""
+    runs = sorted((r for r in mine.get("runs", []) if r["items"]), key=lambda r: r["date"], reverse=True)
+    return [dict(r, title=f"Sweep · {ap_date(dt.date.fromisoformat(r['date']))}") for r in runs]
+
+
+def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: Path = OUT,
+           mine: dict | None = None) -> None:
+    if mine is None:
+        from . import me
+        mine = me.load_archive()
+    my_runs = _my_runs(mine)
+    my_cfg = (yaml.safe_load((ROOT / "config.yaml").read_text()) or {}).get("my_sweep") or {}
     sweeps = sorted((g for g in archive["groups"] if g.get("kind") == "sweep"), key=lambda g: g["date"], reverse=True)
     curated = [g for g in archive["groups"] if g.get("kind") != "sweep"]
     groups = [g for g in sweeps + curated if g["jobs"]]
@@ -66,7 +79,11 @@ def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: P
     latest = {"id": newest["id"], "short": ap_date(dt.date.fromisoformat(newest["date"]))} if newest else None
     env = Environment(loader=FileSystemLoader(ROOT / "sweep" / "templates"), autoescape=select_autoescape(["html"]))
     html = env.get_template("archive.html").render(
-        groups=groups, latest=latest, latest_id=latest_id or (newest["id"] if newest else ""),
+        groups=groups, latest=latest, my_runs=my_runs, my_latest_id=(my_runs[0]["id"] if my_runs else ""),
+        my_count=sum(len(r["items"]) for r in my_runs),
+        my_title=my_cfg.get("tab_title", "Audriana's Opportunities"),
+        my_tracks=[(k, t["label"]) for k, t in (my_cfg.get("tracks") or {}).items()],
+        my_warn=my_cfg.get("deadline_warning_days", 14), latest_id=latest_id or (newest["id"] if newest else ""),
         updated=f"{ap_date(now.date())}, {now.strftime('%-I:%M %p').lower().replace('am', 'a.m.').replace('pm', 'p.m.')} ET")
     out.parent.mkdir(exist_ok=True)
     out.write_text(html)

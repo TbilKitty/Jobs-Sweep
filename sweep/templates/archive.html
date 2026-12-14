@@ -60,6 +60,67 @@ article .applied-date{color:var(--maroon);font-weight:700}
 #graveyard .grid{margin-top:12px}
 #dismissal-popup{position:fixed;z-index:5;right:16px;bottom:16px;max-width:calc(100% - 32px);margin:0;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 18px #42132826}
 #dismissal-popup[hidden]{display:none}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;border-bottom:2px solid var(--line)}
+.tabs button{font:inherit;font-weight:700;cursor:pointer;padding:10px 16px;border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;background:#fff3cf;color:var(--muted);margin-bottom:-2px}
+.tabs button[aria-selected=true]{background:var(--paper);color:var(--maroon);border-bottom:2px solid var(--paper)}
+.tabs .count{font-weight:400;font-size:13px;margin-left:4px}
+/* ── Audriana's Opportunities: ivory / plum / muted gold / slate. Scoped to #panel-mine so David's tab is unchanged. */
+#tab-mine[aria-selected=true]{color:#4a1d3f;background:#fbf7ee;border-bottom-color:#fbf7ee}
+#panel-mine{--a-ivory:#fbf7ee;--a-paper:#fffdf8;--a-plum:#4a1d3f;--a-plum-2:#6b3a5c;--a-gold:#a8822e;--a-gold-bg:#f6ecd0;--a-slate:#334155;--a-muted:#64748b;--a-line:#e4dccb;
+  background:var(--a-ivory);color:var(--a-slate);margin:0 calc(-1*clamp(8px,2vw,20px));padding:22px clamp(8px,2vw,20px) 28px;border-radius:0 0 18px 18px;
+  font:15px/1.55 "Source Sans 3","Segoe UI",system-ui,sans-serif}
+#panel-mine a{color:var(--a-plum)}
+#panel-mine .a-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;align-items:baseline;border-bottom:2px solid var(--a-plum);padding-bottom:10px}
+#panel-mine .a-head h2{font:600 28px/1.15 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;color:var(--a-plum);margin:0;letter-spacing:-.01em}
+#panel-mine .a-head p{margin:0;color:var(--a-muted);font-size:14px}
+#panel-mine .a-tally{display:flex;gap:8px;flex-wrap:wrap}
+#panel-mine .a-filters{display:grid;gap:10px;margin:16px 0 4px}
+#panel-mine .a-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#panel-mine .a-row > span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--a-muted);min-width:64px}
+#panel-mine .chip-btn{font:inherit;font-size:13px;font-weight:600;cursor:pointer;padding:5px 12px;border-radius:999px;border:1px solid #cdbfcb;background:var(--a-paper);color:var(--a-plum)}
+#panel-mine .chip-btn[aria-pressed=true]{background:var(--a-plum);border-color:var(--a-plum);color:var(--a-ivory)}
+#panel-mine .chip-btn.gold[aria-pressed=true]{background:var(--a-gold);border-color:var(--a-gold);color:#fff}
+#panel-mine .tools{margin-top:8px}
+#panel-mine input[type=search]{border-color:#cdbfcb;border-radius:8px}
+#panel-mine .progress{color:var(--a-plum)}
+#panel-mine .count,#panel-mine .sync-note{color:var(--a-muted)}
+#panel-mine h2.run{font:600 19px/1.2 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;color:var(--a-plum);margin:24px 0 10px}
+#panel-mine h2.run .new-run{background:var(--a-plum);color:var(--a-ivory)}
+#panel-mine .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+#panel-mine article{background:var(--a-paper);border:1px solid var(--a-line);border-left:4px solid var(--a-plum-2);border-radius:10px;padding:13px 15px;font-size:14px}
+#panel-mine article.is-skip{border-left-color:#94a3b8;opacity:.86}
+#panel-mine article.is-soon{border-left-color:var(--a-gold);box-shadow:0 0 0 1px #e7d39f}
+#panel-mine article h3{font:600 16.5px/1.3 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;margin:6px 0 3px}
+#panel-mine article h3 a{text-decoration:none}
+#panel-mine article h3 a:hover{text-decoration:underline}
+#panel-mine article p{color:var(--a-slate);margin:3px 0}
+#panel-mine .employer{font-weight:600;color:var(--a-slate)}
+#panel-mine .employer span{color:var(--a-muted);font-weight:400}
+#panel-mine .tags{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+#panel-mine .st{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:2px 8px;border-radius:6px}
+#panel-mine .st-apply{background:var(--a-plum);color:var(--a-ivory)}
+#panel-mine .st-track{background:#eadfc2;color:#5b430c}
+#panel-mine .st-skip{background:#e2e8f0;color:#475569}
+#panel-mine .tag{font-size:11.5px;color:var(--a-plum);border:1px solid #d9cad5;padding:1px 7px;border-radius:6px}
+#panel-mine .tag.summer{border-color:var(--a-gold);color:#7a5a12}
+#panel-mine .dl-warn{font-size:11.5px;font-weight:800;background:var(--a-gold-bg);color:#6b4e0e;border:1px solid #dcc180;padding:1px 8px;border-radius:6px}
+#panel-mine .facts{display:grid;grid-template-columns:max-content 1fr;gap:3px 10px;margin:8px 0 4px}
+#panel-mine .facts dt{color:var(--a-muted);font-size:12.5px;padding-top:1px}
+#panel-mine .facts dd{margin:0}
+#panel-mine .facts dd.money{font-weight:700;color:var(--a-plum)}
+#panel-mine .facts dd.soon{font-weight:700;color:#7a5a12}
+#panel-mine .verdict{font-style:italic;color:var(--a-plum-2)}
+#panel-mine details.more{margin-top:6px}
+#panel-mine details.more summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--a-plum)}
+#panel-mine details.more .facts{margin-top:6px}
+#panel-mine .apply-link{margin-top:8px}
+#panel-mine .apply-link a{font-weight:700;font-size:13.5px}
+#panel-mine .card-actions button{border-color:#cdbfcb;background:var(--a-ivory);color:var(--a-plum)}
+#panel-mine article.applied{background:#f7f1f5;border-left-color:var(--a-plum)}
+#panel-mine .applied-date{color:var(--a-plum)}
+#panel-mine .graveyard{border-color:var(--a-line);background:var(--a-paper)}
+#panel-mine .past{background:#e2e8f0;color:#475569}
+#panel-mine .empty-tab{margin:18px 0;padding:16px;border:1px dashed #cdbfcb;border-radius:10px;color:var(--a-muted);background:var(--a-paper)}
 </style>
 </head>
 <body><main>
@@ -68,16 +129,21 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p>Pay and deadlines reflect the original listings. Check the posting for current availability.</p>
 {% if latest %}<p class="latest"><a href="#{{ latest.id }}">Jump to the newest sweep · {{ latest.short }}</a></p>{% endif %}
 <p class="latest" style="margin-top:8px;font-size:13px">Last updated {{ updated }}</p></header>
-<div class="tools" hidden id="tools">
-<label class="search">Search listings <input type="search" id="query" placeholder="Title, employer, location, or keyword"></label>
-<label class="toggle"><input type="checkbox" id="hide-past"> Hide passed deadlines</label>
-<label class="toggle"><input type="checkbox" id="hide-applied"> Hide applied</label>
+<div class="tabs" role="tablist" aria-label="Job lists">
+<button type="button" role="tab" id="tab-jobs" aria-controls="panel-jobs" aria-selected="true">David's Job Sweep</button>
+<button type="button" role="tab" id="tab-mine" aria-controls="panel-mine" aria-selected="false" tabindex="-1">{{ my_title }}<span class="count">({{ my_count }})</span></button>
 </div>
-<p id="progress" role="status"></p>
-<p id="sync-note" role="status"></p>
-<p id="save-note" role="status" hidden>Saving is unavailable in this browser. Changes will last until you reload this page.</p>
-<p id="count" role="status"></p>
-{% for g in groups %}<section class="group"><h2 id="{{ g.id }}">{{ g.title }}{% if g.id == latest_id %}<span class="new-run">New</span>{% endif %}</h2><div class="grid">{% for j in g.jobs %}<article data-deadline="{{ j.deadline }}">
+{% macro panel(pid, list, latest_id, noun) %}
+<div class="tools" hidden>
+<label class="search">Search listings <input type="search" class="q" placeholder="Title, employer, location, or keyword"></label>
+<label class="toggle"><input type="checkbox" class="hide-past"> Hide passed deadlines</label>
+<label class="toggle"><input type="checkbox" class="hide-applied"> Hide applied</label>
+</div>
+<p class="progress" role="status"></p>
+<p class="sync-note" role="status"></p>
+<p class="save-note" role="status" hidden>Saving is unavailable in this browser. Changes will last until you reload this page.</p>
+<p class="count" role="status"></p>
+{% for g in list %}<section class="group"><h2 id="{{ g.id }}">{{ g.title }}{% if g.id == latest_id %}<span class="new-run">New</span>{% endif %}</h2><div class="grid">{% for j in g.jobs %}<article data-deadline="{{ j.deadline }}">
 <h3><a href="{{ j.url }}">{{ j.title }}</a></h3>
 <p class="employer">{{ j.employer }} <span>· {{ j.location }}</span></p>
 <p class="salary">{{ j.salary }}</p>
@@ -87,11 +153,72 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 {% endfor %}</div></section>
-{% endfor %}<details id="graveyard" hidden>
-<summary><span aria-hidden="true">🪦</span> <span id="graveyard-title">Job Graveyard (0)</span></summary>
-<p id="graveyard-empty">No dismissed jobs yet.</p>
-<div class="grid" id="graveyard-jobs"></div>
+{% endfor %}<details class="graveyard" hidden>
+<summary><span aria-hidden="true">🪦</span> <span class="graveyard-title">{{ noun }} Graveyard (0)</span></summary>
+<p class="graveyard-empty">No dismissed {{ noun|lower }}s yet.</p>
+<div class="grid graveyard-jobs"></div>
 </details>
+{% endmacro %}
+<div id="panel-jobs" class="panel" role="tabpanel" aria-labelledby="tab-jobs" data-store="job-sweep" data-noun="Job">
+{{ panel('jobs', groups, latest_id, 'Job') }}
+</div>
+<div id="panel-mine" class="panel" role="tabpanel" aria-labelledby="tab-mine" data-store="aud" data-noun="Opportunity" data-warn="{{ my_warn }}" hidden>
+<div class="a-head"><h2>{{ my_title }}</h2>
+<p>Government contracts · Tax · Policy development · Legislative — jobs and student opportunities, Tuesdays and Thursdays.</p></div>
+{% if not my_runs %}<p class="empty-tab">Nothing here yet. Opportunities appear after the next Tuesday or Thursday sweep.</p>{% endif %}
+{% if my_runs %}
+<div class="a-filters" aria-label="Filters">
+<div class="a-row"><span>Track</span>{% for k, label in my_tracks %}<button type="button" class="chip-btn" data-chip-group="track" data-chip-value="{{ k }}" aria-pressed="false">{{ label }}</button>{% endfor %}</div>
+<div class="a-row"><span>Student</span><button type="button" class="chip-btn gold" data-chip-group="summer" data-chip-value="yes" aria-pressed="false">Summer 2027</button><button type="button" class="chip-btn" data-chip-group="kind" data-chip-value="student" aria-pressed="false">All student opportunities</button><button type="button" class="chip-btn" data-chip-group="kind" data-chip-value="job" aria-pressed="false">Jobs only</button></div>
+<div class="a-row"><span>Status</span><button type="button" class="chip-btn" data-chip-group="status" data-chip-value="apply" aria-pressed="false">Apply</button><button type="button" class="chip-btn" data-chip-group="status" data-chip-value="track" aria-pressed="false">Track</button><button type="button" class="chip-btn" data-chip-group="status" data-chip-value="skip" aria-pressed="false">Skip</button><button type="button" class="chip-btn gold" data-chip-group="soon" data-chip-value="yes" aria-pressed="false">Deadline ≤ {{ my_warn }} days</button></div>
+</div>
+{% endif %}
+<div class="tools" hidden>
+<label class="search">Search <input type="search" class="q" placeholder="Title, employer, duties, or keyword"></label>
+<label class="toggle"><input type="checkbox" class="hide-past"> Hide passed deadlines</label>
+<label class="toggle"><input type="checkbox" class="hide-applied"> Hide applied</label>
+</div>
+<p class="progress" role="status"></p>
+<p class="sync-note" role="status"></p>
+<p class="save-note" role="status" hidden>Saving is unavailable in this browser. Changes will last until you reload this page.</p>
+<p class="count" role="status"></p>
+{% for r in my_runs %}<section class="group"><h2 class="run" id="{{ r.id }}">{{ r.title }}{% if r.id == my_latest_id %}<span class="new-run">New</span>{% endif %}</h2><div class="grid">
+{% for i in r["items"] %}<article data-deadline="{{ i.deadline_iso }}" data-track="{{ i.track }}" data-status="{{ i.verdict }}" data-kind="{{ i.kind }}" data-summer="{{ 'yes' if i.student and i.student.summer_2027 else 'no' }}" class="is-{{ i.verdict }}">
+<div class="tags"><span class="st st-{{ i.verdict }}">{{ i.verdict }}</span><span class="tag">{{ i.track_label }}</span>{% if i.kind == 'student' %}<span class="tag">Student</span>{% endif %}{% if i.student and i.student.summer_2027 %}<span class="tag summer">Summer 2027</span>{% endif %}{% if i.law_firm %}<span class="tag">Law firm</span>{% endif %}<span class="dl-warn" hidden></span></div>
+<h3><a href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a></h3>
+<p class="employer">{{ i.employer }} <span>· {{ i.location }}{% if i.arrangement and i.arrangement != 'not stated' %} · {{ i.arrangement|capitalize }}{% endif %}</span></p>
+<dl class="facts">
+<dt>Pay</dt><dd class="money">{{ (i.student.pay if i.student and i.student.pay else i.salary) or 'Not stated' }}</dd>
+<dt>Deadline</dt><dd class="dl">{{ i.deadline or i.deadline_text or 'No deadline stated' }}</dd>
+<dt>Eligible now</dt><dd>{{ i.eligibility_now }}</dd>
+<dt>Fit</dt><dd>{{ i.resume_match }}</dd>
+<dt>Risks</dt><dd>{{ i.gaps_risks }}</dd>
+</dl>
+{% if i.reason %}<p class="verdict">{{ i.reason }}</p>{% endif %}
+<details class="more"><summary>Full analysis</summary><dl class="facts">
+<dt>Duties</dt><dd>{{ i.duties }}</dd>
+<dt>Required</dt><dd>{{ i.required }}</dd>
+{% if i.preferred %}<dt>Preferred</dt><dd>{{ i.preferred }}</dd>{% endif %}
+<dt>Pre-JD work</dt><dd>{{ i.pre_jd_counts }}</dd>
+<dt>JD / bar / clearance</dt><dd>{{ i.credentials }}</dd>
+<dt>Career value</dt><dd>{{ i.career_value }}</dd>
+{% if i.student %}<dt>Schedule</dt><dd>{{ i.student.schedule }}{% if i.student.dates_hours %} · {{ i.student.dates_hours }}{% endif %}</dd>
+<dt>Academic credit</dt><dd>{{ i.student.credit }}</dd>
+<dt>Class year</dt><dd>{{ i.student.class_year }}</dd>
+<dt>Restrictions</dt><dd>{{ i.student.restrictions }}</dd>
+<dt>With State job</dt><dd>{{ i.student.coexist }}</dd>
+<dt>Leave / housing</dt><dd>{{ i.student.leave_housing }}</dd>{% endif %}
+</dl></details>
+<p class="apply-link"><a href="{{ i.url }}" target="_blank" rel="noopener">Apply directly →</a></p>
+<p class="past" hidden>Listed deadline passed</p>
+</article>
+{% endfor %}</div></section>
+{% endfor %}<details class="graveyard" hidden>
+<summary><span aria-hidden="true">🪦</span> <span class="graveyard-title">Opportunity Graveyard (0)</span></summary>
+<p class="graveyard-empty">No dismissed opportunities yet.</p>
+<div class="grid graveyard-jobs"></div>
+</details>
+</div>
 <div id="dismissal-popup" class="card-actions" hidden>
 <span role="status" id="dismissal-message"></span>
 <button type="button" id="undo-dismissal">JK, put it back!</button>
@@ -99,226 +226,242 @@ article .applied-date{color:var(--maroon);font-weight:700}
 </div>
 </main>
 <script>
-const query = document.querySelector('#query');
-const hidePast = document.querySelector('#hide-past');
-const hideApplied = document.querySelector('#hide-applied');
-const syncNote = document.querySelector('#sync-note');
-const groups = [...document.querySelectorAll('.group')].map(section => ({
-  section, cards: [...section.querySelectorAll('article')]
-}));
-const allCards = groups.flatMap(group => group.cards);
-const storageKey = 'job-sweep-applied-v1';
-const saveNote = document.querySelector('#save-note');
-let applied = {};
-try {
-  const saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
-  if (saved && typeof saved === 'object' && !Array.isArray(saved)) applied = saved;
-} catch {
-  saveNote.hidden = false;
-}
-function saveLocal() {
-  try { localStorage.setItem(storageKey, JSON.stringify(applied)); }
-  catch { saveNote.hidden = false; }
-}
-
-// Shared saving: marks sync across phones and computers when the site's /api/applied is set up.
-let shared = false;
-async function pushMark(url, at) {
-  if (!shared) return;
-  try {
-    const r = await fetch('/api/applied', {method: 'POST', headers: {'content-type': 'application/json'},
-                                           body: JSON.stringify({url, at})});
-    if (!r.ok) throw new Error(r.status);
-    syncNote.textContent = 'Saved · synced across devices';
-  } catch {
-    syncNote.textContent = 'Saved on this device. Sync failed — it will retry next time you mark a job.';
+// ── Tabs. #opportunities (or #internships, or an #aud-… run anchor) opens Audriana's tab; everything else opens David's.
+const tabs = {jobs: document.querySelector('#tab-jobs'), mine: document.querySelector('#tab-mine')};
+const panelEls = {jobs: document.querySelector('#panel-jobs'), mine: document.querySelector('#panel-mine')};
+function showTab(name) {
+  for (const k of Object.keys(tabs)) {
+    const on = k === name;
+    tabs[k].setAttribute('aria-selected', String(on));
+    tabs[k].tabIndex = on ? 0 : -1;
+    panelEls[k].hidden = !on;
   }
 }
-
-const appliedDate = new Intl.DateTimeFormat(undefined, {dateStyle: 'medium'});
-function updateProgress() {
-  const total = allCards.filter(card => Object.hasOwn(applied, card.querySelector('h3 a').getAttribute('href'))).length;
-  document.querySelector('#progress').textContent =
-    total + (total === 1 ? ' application marked' : ' applications marked');
+function tabFromHash() {
+  const h = location.hash;
+  const mineTab = h === '#opportunities' || h === '#internships' || h.startsWith('#aud-');
+  showTab(mineTab ? 'mine' : 'jobs');
+  if (h.length > 1 && !['#opportunities', '#internships'].includes(h)) document.getElementById(h.slice(1))?.scrollIntoView();
 }
-const dismissedKey = 'job-sweep-dismissed-v1';
-const graveyard = document.querySelector('#graveyard');
-const graveyardJobs = document.querySelector('#graveyard-jobs');
+tabs.jobs.addEventListener('click', () => { history.replaceState(null, '', location.pathname); showTab('jobs'); });
+tabs.mine.addEventListener('click', () => { history.replaceState(null, '', '#opportunities'); showTab('mine'); });
+for (const t of Object.values(tabs)) t.addEventListener('keydown', e => {
+  if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+  e.preventDefault();
+  const other = t === tabs.jobs ? tabs.mine : tabs.jobs;
+  other.click(); other.focus();
+});
+window.addEventListener('hashchange', tabFromHash);
+tabFromHash();
+
+// ── Shared "dismissed" popup
 const popup = document.querySelector('#dismissal-popup');
 const popupMessage = document.querySelector('#dismissal-message');
 const undoDismissal = document.querySelector('#undo-dismissal');
-let dismissed = {};
 let undoCard;
-
-try {
-  const saved = JSON.parse(localStorage.getItem(dismissedKey) || '{}');
-  if (saved && typeof saved === 'object' && !Array.isArray(saved)) dismissed = saved;
-} catch {
-  saveNote.hidden = false;
-}
-
-function saveDismissals() {
-  try { localStorage.setItem(dismissedKey, JSON.stringify(dismissed)); }
-  catch { saveNote.hidden = false; }
-}
-
-function updateGraveyard() {
-  const count = graveyardJobs.childElementCount;
-  document.querySelector('#graveyard-title').textContent = 'Job Graveyard (' + count + ')';
-  document.querySelector('#graveyard-empty').hidden = count > 0;
-}
-
 function closePopup() {
   popup.hidden = true;
   popupMessage.textContent = '';
   undoCard = undefined;
 }
-
 undoDismissal.addEventListener('click', () => undoCard?.());
-document.querySelector('#close-dismissal').addEventListener('click', () => {
-  closePopup();
-  query.focus();
-});
+document.querySelector('#close-dismissal').addEventListener('click', () => closePopup());
 
-const refreshers = [];
-for (const card of allCards) {
-  const position = document.createComment('Original job card position');
-  card.before(position);
-  const heading = card.querySelector('h3');
-  const url = heading.querySelector('a').getAttribute('href');
-  const details = document.createElement('div');
-  while (heading.nextSibling) details.append(heading.nextSibling);
-  const date = document.createElement('p');
-  date.className = 'applied-date';
-  const actions = document.createElement('div');
-  actions.className = 'card-actions';
-  const toggle = document.createElement('button');
-  toggle.type = 'button';
-  const mark = document.createElement('button');
-  mark.type = 'button';
-  const dismiss = document.createElement('button');
-  dismiss.type = 'button';
-  actions.append(mark, dismiss, toggle);
-  card.append(date, details, actions);
-
-  function showDetails(show) {
-    details.hidden = !show;
-    toggle.textContent = show ? 'Hide details' : 'Show details';
-    toggle.setAttribute('aria-expanded', String(show));
-  }
-  function refreshCard() {
-    const done = Object.hasOwn(applied, url);
-    card.classList.toggle('applied', done);
-    date.hidden = !done;
-    date.textContent = done ? 'Applied on ' + appliedDate.format(new Date(applied[url])) : '';
-    mark.textContent = done ? 'Undo applied' : 'Mark as applied';
-    const buried = Object.hasOwn(dismissed, url);
-    mark.hidden = buried;
-    toggle.hidden = buried || !done;
-    dismiss.textContent = buried ? 'Restore' : 'Not relevant to me';
-    showDetails(buried || !done);
-  }
-  refreshers.push(refreshCard);
-  toggle.addEventListener('click', () => showDetails(details.hidden));
-  mark.addEventListener('click', () => {
-    let at = null;
-    if (Object.hasOwn(applied, url)) delete applied[url];
-    else { at = new Date().toISOString(); applied[url] = at; }
-    saveLocal();
-    pushMark(url, at);
-    refreshCard();
-    updateProgress();
-    filter();
-  });
-  function restore() {
-    delete dismissed[url];
-    saveDismissals();
-    position.after(card);
-    if (undoCard === restore) closePopup();
-    refreshCard();
-    updateGraveyard();
-    filter();
-    (card.hidden ? query : dismiss).focus();
-  }
-
-  dismiss.addEventListener('click', () => {
-    if (Object.hasOwn(dismissed, url)) {
-      restore();
-      return;
-    }
-    dismissed[url] = true;
-    saveDismissals();
-    graveyardJobs.append(card);
-    refreshCard();
-    updateGraveyard();
-    filter();
-    undoCard = restore;
-    popup.hidden = false;
-    popupMessage.textContent = 'Fuck that job anyways.';
-    undoDismissal.focus();
-  });
-
-  if (Object.hasOwn(dismissed, url)) graveyardJobs.append(card);
-  refreshCard();
-}
-graveyard.hidden = false;
-updateGraveyard();
-updateProgress();
+// Applied marks from the server, fetched once for both tabs.
+const serverMarks = fetch('/api/applied', {cache: 'no-store'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 
 const parts = new Intl.DateTimeFormat('en', {
   timeZone:'America/New_York', year:'numeric', month:'2-digit', day:'2-digit'
 }).formatToParts();
 const today = ['year','month','day'].map(type => parts.find(part => part.type === type).value).join('-');
-function filter() {
-  const terms = query.value.toLowerCase().trim().split(/\s+/);
-  let count = 0;
-  for (const {section,cards} of groups) {
-    for (const card of cards) {
-      const deadline = card.dataset.deadline;
-      const past = Boolean(deadline && deadline < today);
-      const isApplied = card.classList.contains('applied');
-      card.querySelector('.past').hidden = !past;
-      if (card.parentElement === graveyardJobs) {
-        card.hidden = false;
-        continue;
-      }
-      card.hidden = (hidePast.checked && past) || (hideApplied.checked && isApplied) ||
-        !terms.every(term => card.textContent.toLowerCase().includes(term));
-      if (!card.hidden) count++;
+const appliedDate = new Intl.DateTimeFormat(undefined, {dateStyle: 'medium'});
+
+// ── One list (David's or N's): search, applied marks, "not relevant" graveyard.
+// Storage keys stay per list: David's are the original job-sweep-*-v1 keys.
+function initPanel(root) {
+  const $ = sel => root.querySelector(sel);
+  const store = root.dataset.store;
+  const noun = root.dataset.noun;
+  const query = $('.q'), hidePast = $('.hide-past'), hideApplied = $('.hide-applied');
+  const syncNote = $('.sync-note'), saveNote = $('.save-note');
+  const groups = [...root.querySelectorAll('.group')].map(section => ({section, cards: [...section.querySelectorAll('article')]}));
+  // Filter chips (Audriana's tab only): within a group any pressed value matches; across groups all must match.
+  const chips = [...root.querySelectorAll('[data-chip-group]')];
+  function chipOk(card) {
+    const byGroup = {};
+    for (const c of chips) if (c.getAttribute('aria-pressed') === 'true') (byGroup[c.dataset.chipGroup] ||= []).push(c.dataset.chipValue);
+    return Object.entries(byGroup).every(([g, vals]) => vals.includes(card.dataset[g]));
+  }
+  // Deadline warnings (Audriana's tab only): computed in the browser so they stay current between sweeps.
+  const warnDays = Number(root.dataset.warn || 0);
+  const allCards = groups.flatMap(g => g.cards);
+  const storageKey = store + '-applied-v1';
+  const dismissedKey = store + '-dismissed-v1';
+  function readStore(key) {
+    try {
+      const saved = JSON.parse(localStorage.getItem(key) || '{}');
+      if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
+    } catch { saveNote.hidden = false; }
+    return {};
+  }
+  function writeStore(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch { saveNote.hidden = false; }
+  }
+  let applied = readStore(storageKey);
+  let dismissed = readStore(dismissedKey);
+  let shared = false;
+  async function pushMark(url, at) {
+    if (!shared) return;
+    try {
+      const r = await fetch('/api/applied', {method: 'POST', headers: {'content-type': 'application/json'},
+                                             body: JSON.stringify({url, at})});
+      if (!r.ok) throw new Error(r.status);
+      syncNote.textContent = 'Saved · synced across devices';
+    } catch {
+      syncNote.textContent = 'Saved on this device. Sync failed — it will retry next time you mark one.';
     }
-    section.hidden = cards.every(card => card.hidden || card.parentElement === graveyardJobs);
   }
-  document.querySelector('#count').textContent = count === 0
-    ? 'No listings match these filters.'
-    : count + (count === 1 ? ' listing' : ' listings');
-}
-document.querySelector('#tools').hidden = false;
-query.addEventListener('input', filter);
-hidePast.addEventListener('change', filter);
-hideApplied.addEventListener('change', filter);
-filter();
-
-// Load shared marks, merge with this device's, and upload any this device has that the server doesn't.
-(async () => {
-  try {
-    const r = await fetch('/api/applied', {cache: 'no-store'});
-    if (!r.ok) throw new Error(r.status);
-    const server = await r.json();
-    shared = true;
-    const localOnly = Object.keys(applied).filter(u => !Object.hasOwn(server, u));
-    applied = {...applied, ...server};
-    for (const [u, at] of Object.entries(server)) if (at === null) delete applied[u];
-    saveLocal();
-    refreshers.forEach(fn => fn());
-    updateProgress();
+  const urlOf = card => card.querySelector('h3 a').getAttribute('href');
+  function updateProgress() {
+    const total = allCards.filter(card => Object.hasOwn(applied, urlOf(card))).length;
+    $('.progress').textContent = total + (total === 1 ? ' application marked' : ' applications marked');
+  }
+  const graveyard = $('.graveyard');
+  const graveyardJobs = $('.graveyard-jobs');
+  function updateGraveyard() {
+    const count = graveyardJobs.childElementCount;
+    $('.graveyard-title').textContent = noun + ' Graveyard (' + count + ')';
+    $('.graveyard-empty').hidden = count > 0;
+  }
+  const refreshers = [];
+  for (const card of allCards) {
+    const position = document.createComment('Original card position');
+    card.before(position);
+    const heading = card.querySelector('h3');
+    const url = urlOf(card);
+    const details = document.createElement('div');
+    while (heading.nextSibling) details.append(heading.nextSibling);
+    const date = document.createElement('p');
+    date.className = 'applied-date';
+    const actions = document.createElement('div');
+    actions.className = 'card-actions';
+    const toggle = document.createElement('button'); toggle.type = 'button';
+    const mark = document.createElement('button'); mark.type = 'button';
+    const dismiss = document.createElement('button'); dismiss.type = 'button';
+    actions.append(mark, dismiss, toggle);
+    card.append(date, details, actions);
+    function showDetails(show) {
+      details.hidden = !show;
+      toggle.textContent = show ? 'Hide details' : 'Show details';
+      toggle.setAttribute('aria-expanded', String(show));
+    }
+    function refreshCard() {
+      const done = Object.hasOwn(applied, url);
+      card.classList.toggle('applied', done);
+      date.hidden = !done;
+      date.textContent = done ? 'Applied on ' + appliedDate.format(new Date(applied[url])) : '';
+      mark.textContent = done ? 'Undo applied' : 'Mark as applied';
+      const buried = Object.hasOwn(dismissed, url);
+      mark.hidden = buried;
+      toggle.hidden = buried || !done;
+      dismiss.textContent = buried ? 'Restore' : 'Not relevant to me';
+      showDetails(buried || !done);
+    }
+    refreshers.push(refreshCard);
+    toggle.addEventListener('click', () => showDetails(details.hidden));
+    mark.addEventListener('click', () => {
+      let at = null;
+      if (Object.hasOwn(applied, url)) delete applied[url];
+      else { at = new Date().toISOString(); applied[url] = at; }
+      writeStore(storageKey, applied);
+      pushMark(url, at);
+      refreshCard(); updateProgress(); filter();
+    });
+    function restore() {
+      delete dismissed[url];
+      writeStore(dismissedKey, dismissed);
+      position.after(card);
+      if (undoCard === restore) closePopup();
+      refreshCard(); updateGraveyard(); filter();
+      (card.hidden ? query : dismiss).focus();
+    }
+    dismiss.addEventListener('click', () => {
+      if (Object.hasOwn(dismissed, url)) { restore(); return; }
+      dismissed[url] = true;
+      writeStore(dismissedKey, dismissed);
+      graveyardJobs.append(card);
+      refreshCard(); updateGraveyard(); filter();
+      undoCard = restore;
+      popup.hidden = false;
+      popupMessage.textContent = noun === 'Job' ? 'Fuck that job anyways.' : 'Fuck that one anyways.';
+      undoDismissal.focus();
+    });
+    if (Object.hasOwn(dismissed, url)) graveyardJobs.append(card);
+    refreshCard();
+  }
+  graveyard.hidden = allCards.length === 0;
+  updateGraveyard();
+  updateProgress();
+  function filter() {
+    const terms = query.value.toLowerCase().trim().split(/\s+/);
+    let count = 0;
+    for (const {section, cards} of groups) {
+      for (const card of cards) {
+        const deadline = card.dataset.deadline;
+        const past = Boolean(deadline && deadline < today);
+        const isApplied = card.classList.contains('applied');
+        card.querySelector('.past').hidden = !past;
+        if (card.parentElement === graveyardJobs) { card.hidden = false; continue; }
+        card.hidden = (hidePast.checked && past) || (hideApplied.checked && isApplied) || !chipOk(card) ||
+          !terms.every(term => card.textContent.toLowerCase().includes(term));
+        if (!card.hidden) count++;
+      }
+      section.hidden = cards.every(card => card.hidden || card.parentElement === graveyardJobs);
+    }
+    $('.count').textContent = allCards.length === 0 ? '' : count === 0
+      ? 'No listings match these filters.'
+      : count + (count === 1 ? ' listing' : ' listings');
+  }
+  if (allCards.length) $('.tools').hidden = false;
+  if (warnDays) for (const card of allCards) {
+    const d = card.dataset.deadline;
+    const left = d ? Math.round((Date.parse(d) - Date.parse(today)) / 86400000) : null;
+    const soon = left !== null && left >= 0 && left <= warnDays;
+    card.dataset.soon = soon ? 'yes' : 'no';
+    card.classList.toggle('is-soon', soon);
+    const w = card.querySelector('.dl-warn');
+    if (w) { w.hidden = !soon; w.textContent = soon ? '⚠ ' + (left === 0 ? 'Due today' : left + (left === 1 ? ' day left' : ' days left')) : ''; }
+    const dd = card.querySelector('dd.dl');
+    if (dd) dd.classList.toggle('soon', soon);
+  }
+  for (const c of chips) c.addEventListener('click', () => {
+    c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true'));
     filter();
-    for (const u of localOnly) await pushMark(u, applied[u]);
-    syncNote.textContent = 'Applied marks sync across your devices.';
-  } catch {
-    syncNote.textContent = 'Applied marks are saved in this browser.';
-  }
-})();
-
+  });
+  query.addEventListener('input', filter);
+  hidePast.addEventListener('change', filter);
+  hideApplied.addEventListener('change', filter);
+  filter();
+  // Merge shared marks with this device's, and upload any this device has that the server doesn't.
+  (async () => {
+    try {
+      const server = await serverMarks;
+      shared = true;
+      const mine = new Set(allCards.map(urlOf));
+      const localOnly = Object.keys(applied).filter(u => mine.has(u) && !Object.hasOwn(server, u));
+      applied = {...applied, ...server};
+      for (const [u, at] of Object.entries(server)) if (at === null) delete applied[u];
+      writeStore(storageKey, applied);
+      refreshers.forEach(fn => fn());
+      updateProgress(); filter();
+      for (const u of localOnly) await pushMark(u, applied[u]);
+      syncNote.textContent = 'Applied marks sync across your devices.';
+    } catch {
+      syncNote.textContent = 'Applied marks are saved in this browser.';
+    }
+  })();
+}
+document.querySelectorAll('.panel').forEach(initPanel);
 const allowSparkles = window.matchMedia('(prefers-reduced-motion: no-preference)');
 let lastSpark = -Infinity;
 window.addEventListener('pointermove', event => {

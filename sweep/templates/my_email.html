@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+<body style="margin:0;padding:0;background:#f3ede0;">
+{% macro chip(v) -%}
+{%- set c = {'apply': ('#4a1d3f','#fbf7ee'), 'track': ('#e9dfc4','#4a1d3f'), 'skip': ('#e2e5ea','#475569')}[v] -%}
+<span style="display:inline-block;font-size:11px;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;background:{{ c[0] }};color:{{ c[1] }};padding:2px 8px;border-radius:10px;">{{ v }}</span>
+{%- endmacro %}
+{% macro item(i) %}
+  <tr><td style="padding:12px 28px 6px;">
+    <div style="border:1px solid #e6dcc6;border-left:4px solid {{ '#a8822e' if i.soon else '#4a1d3f' }};border-radius:8px;padding:12px 14px;background:#ffffff;">
+      <div>{{ chip(i.verdict) }}{% if i.soon %} <span style="font-size:11px;font-weight:bold;color:#7a5a12;background:#f6e7bd;padding:2px 8px;border-radius:10px;">⚠ Deadline in {{ i.days_left }} day{{ '' if i.days_left == 1 else 's' }}</span>{% endif %}{% if i.student and i.student.summer_2027 %} <span style="font-size:11px;color:#4a1d3f;border:1px solid #cdb9c6;padding:1px 7px;border-radius:10px;">Summer 2027</span>{% endif %}{% if i.law_firm %} <span style="font-size:11px;color:#334155;border:1px solid #cbd5e1;padding:1px 7px;border-radius:10px;">Law firm</span>{% endif %}</div>
+      <a href="{{ i.url }}" style="display:block;margin-top:6px;font-family:Georgia,serif;font-size:17px;font-weight:bold;color:#4a1d3f;text-decoration:none;">{{ i.title }}</a>
+      <div style="font-size:14px;color:#334155;margin-top:2px;"><b>{{ i.employer }}</b> · {{ i.location }} · {{ i.arrangement }}</div>
+      <div style="font-size:13px;color:#334155;margin-top:4px;">{{ i.salary }} · <span style="color:{{ '#7a5a12' if i.soon else '#334155' }};font-weight:{{ 'bold' if i.soon else 'normal' }};">Deadline: {{ i.deadline or i.deadline_text or 'No deadline stated' }}</span></div>
+      {% if i.reason %}<div style="font-size:13px;color:#4a1d3f;margin-top:6px;"><b>Verdict:</b> {{ i.reason }}</div>{% endif %}
+      <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:6px;font-size:13px;color:#334155;line-height:1.45;">
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Duties</td><td style="padding:2px 0;">{{ i.duties }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Required</td><td style="padding:2px 0;">{{ i.required }}{% if i.preferred %}<br><span style="color:#64748b;">Preferred:</span> {{ i.preferred }}{% endif %}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Eligible now</td><td style="padding:2px 0;">{{ i.eligibility_now }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Résumé match</td><td style="padding:2px 0;">{{ i.resume_match }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Gaps / risks</td><td style="padding:2px 0;">{{ i.gaps_risks }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Pre-JD counts</td><td style="padding:2px 0;">{{ i.pre_jd_counts }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">JD / bar / clearance</td><td style="padding:2px 0;">{{ i.credentials }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Career value</td><td style="padding:2px 0;">{{ i.career_value }}</td></tr>
+        {% if i.student %}
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Pay · schedule</td><td style="padding:2px 0;">{{ i.student.pay }} · {{ i.student.schedule }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Dates · hours</td><td style="padding:2px 0;">{{ i.student.dates_hours }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Academic credit</td><td style="padding:2px 0;">{{ i.student.credit }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Class year</td><td style="padding:2px 0;">{{ i.student.class_year }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Restrictions</td><td style="padding:2px 0;">{{ i.student.restrictions }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">With State job + courses</td><td style="padding:2px 0;">{{ i.student.coexist }}</td></tr>
+        <tr><td style="vertical-align:top;padding:2px 8px 2px 0;color:#64748b;white-space:nowrap;">Leave / housing</td><td style="padding:2px 0;">{{ i.student.leave_housing }}</td></tr>
+        {% endif %}
+      </table>
+      <div style="margin-top:8px;"><a href="{{ i.url }}" style="font-size:13px;font-weight:bold;color:#4a1d3f;">Apply directly →</a></div>
+    </div>
+  </td></tr>
+{% endmacro %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3ede0;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="680" cellpadding="0" cellspacing="0" style="max-width:680px;width:100%;background:#fbf7ee;border-radius:10px;font-family:Arial,Helvetica,sans-serif;color:#334155;">
+  <tr><td style="padding:28px 28px 10px;border-bottom:3px solid #4a1d3f;">
+    <div style="font-family:Georgia,serif;font-size:24px;font-weight:bold;color:#4a1d3f;">{{ title }}</div>
+    <div style="font-size:14px;color:#475569;margin-top:4px;">{{ date_long }} · {{ lists.apply|length }} Apply · {{ lists.track|length }} Track · {{ lists.skip|length }} Skip</div>
+    {% if tab_link %}<div style="margin:14px 0 6px;"><a href="{{ tab_link }}" style="display:inline-block;background:#4a1d3f;color:#fbf7ee;font-weight:bold;font-size:14px;text-decoration:none;padding:9px 16px;border-radius:999px;">Open your tab</a></div>{% endif %}
+  </td></tr>
+  {% if soon %}
+  <tr><td style="padding:16px 28px 4px;">
+    <div style="background:#f6e7bd;border:1px solid #d9bd72;border-radius:8px;padding:10px 14px;font-size:14px;color:#5b430c;">
+      <b>⚠ Deadlines within {{ warn }} days</b><br>
+      {% for i in soon %}{{ i.days_left }} day{{ '' if i.days_left == 1 else 's' }} — <a href="{{ i.url }}" style="color:#5b430c;">{{ i.title }}</a>, {{ i.employer }}<br>{% endfor %}
+    </div>
+  </td></tr>
+  {% endif %}
+  {% for tr in tracks %}
+  <tr><td style="padding:22px 28px 2px;">
+    <div style="font-family:Georgia,serif;font-size:18px;font-weight:bold;color:#4a1d3f;border-bottom:1px solid #d8cdb4;padding-bottom:5px;">{{ tr.label }}</div>
+    {% if not tr.strong %}<div style="font-size:14px;color:#475569;margin-top:8px;">No strong new matches this run.</div>{% endif %}
+  </td></tr>
+  {% if tr.jobs %}<tr><td style="padding:8px 28px 0;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:#64748b;">Jobs</td></tr>{% for i in tr.jobs %}{{ item(i) }}{% endfor %}{% endif %}
+  {% if tr.students %}<tr><td style="padding:12px 28px 0;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:#64748b;">Student opportunities</td></tr>{% for i in tr.students %}{{ item(i) }}{% endfor %}{% endif %}
+  {% endfor %}
+  <tr><td style="padding:24px 28px 8px;">
+    <div style="font-family:Georgia,serif;font-size:18px;font-weight:bold;color:#4a1d3f;border-bottom:1px solid #d8cdb4;padding-bottom:5px;">Summary</div>
+    {% for v in ['apply', 'track', 'skip'] %}
+    <div style="font-size:14px;margin-top:10px;">{{ chip(v) }}
+      {% if lists[v] %}{% for i in lists[v] %}<br><a href="{{ i.url }}" style="color:#4a1d3f;">{{ i.title }}</a> — {{ i.employer }}{% if v == 'skip' and i.reason %} <span style="color:#64748b;">({{ i.reason }})</span>{% endif %}{% endfor %}{% else %} <span style="color:#64748b;">none</span>{% endif %}
+    </div>
+    {% endfor %}
+  </td></tr>
+  <tr><td style="padding:18px 28px 26px;font-size:12px;color:#94a3b8;">
+    Every link goes to the employer's own posting and was checked when this email was sent. Listings are only reported once. Only you get this email.
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
