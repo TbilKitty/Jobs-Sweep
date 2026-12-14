@@ -33,8 +33,27 @@ ITEM_SCHEMA = """Return ONLY a JSON array (no prose, no code fences). One elemen
         never a generic careers page),
  "location": "City, ST" or "Remote (MD residence OK)" etc.,
  "arrangement": "in person" | "hybrid" | "remote" | "not stated",
- "salary": pay exactly as listed, or "Not stated",
+ "salary": pay exactly as listed (full posted range), or "Not stated",
  "salary_max": top of range as a yearly number, or null,
+ "paid": "paid" | "unpaid" | "unknown"   (volunteer, academic-credit-only, or "outside funding possible" = "unpaid"),
+ "employment": "permanent" | "temporary" | "internship" | "fellowship",
+ "full_time": true/false/null,
+ "benefits": "Yes" | "No" | "Not stated",
+ "likely_start": the realistic STARTING figure as a number — the published hiring/starting range's lower end, or the
+                 stated pay; never the classification maximum; null if unknown,
+ "pay_unit": "year" | "hour" | "week" | "month" | "total" (total = whole-program stipend),
+ "pay_basis": a few words on where likely_start came from, e.g. "posted hiring range minimum",
+ "deadline_time": the deadline time and timezone exactly as published (e.g. "11:59 PM ET"), or "",
+ "immediate_review": true if the posting says applications are reviewed immediately / on a rolling basis as received,
+ "materials": required application materials (résumé, cover letter, writing sample, transcript, references, ...),
+ "eligibility_uncertainties": what must be resolved before applying ("None" if nothing),
+ "completable": can she realistically finish the application before the deadline — "Yes", "Tight" or "Unlikely" + why,
+ "eligible": "yes" | "no" | "uncertain",
+ "unpaid_pipeline": null unless this is a qualifying UNPAID LAW-FIRM placement; then
+   {"evidence": evidence supporting the hiring pathway, "anticipated_position": the paid role it could lead to,
+    "offer_likelihood": "customary" | "possible" | "speculative", "practice_relevance": ..., "converted_pay": compensation
+    expected if converted, "requirements": graduation / bar / GPA / class-rank requirements,
+    "cost": financial and scheduling cost of participating, "conversion": "Strong" | "Plausible" | "Weak" | "Unknown"},
  "deadline": application deadline MM/DD/YYYY, or "" if none,
  "deadline_text": "" or e.g. "Rolling", "Open until filled", "Priority review 01/15/2027",
  "posted": posted date MM/DD/YYYY or "",
@@ -88,6 +107,9 @@ WHERE TO LOOK
 Law firms to check directly:
 {chr(10).join('- ' + f for f in m.get('target_firms', []))}
 
+UNPAID OPPORTUNITIES
+{m['unpaid_rule']}
+
 EXCLUDE ENTIRELY
 {m['exclude']}
 Also skip anything already reported: {json.dumps(already[:200])}
@@ -102,8 +124,9 @@ RULES
 
 def _verdict_prompt(m: dict, items: list[dict]) -> str:
     slim = [{k: it.get(k) for k in ("title", "employer", "track_label", "kind", "location", "arrangement", "salary",
-                                    "deadline", "duties", "required", "eligibility_now", "gaps_risks", "credentials",
-                                    "career_value", "student")} | {"i": i} for i, it in enumerate(items)]
+                                    "paid", "deadline", "duties", "required", "eligibility_now", "gaps_risks",
+                                    "credentials", "career_value", "student", "unpaid_pipeline")} | {"i": i}
+            for i, it in enumerate(items)]
     return f"""You are reviewing opportunities for this candidate. Be honest and strict.
 
 CANDIDATE
@@ -114,6 +137,8 @@ LOCATION
 
 EXCLUDE ENTIRELY (drop these — do not return them)
 {m['exclude']}
+{m['unpaid_rule']}
+An unpaid law-firm pipeline may be "apply" ONLY if its conversion assessment is Strong or Plausible.
 
 OPPORTUNITIES
 {json.dumps(slim, ensure_ascii=False)}
@@ -123,6 +148,26 @@ For each opportunity you keep, choose:
 - "track": promising but not yet — eligibility window, deadline later, or worth watching.
 - "skip": real and open, but a poor trade-off (commute, diversion from her tracks, GPA cutoff, credentials).
 Return ONLY a JSON array: {{"i": <index>, "verdict": "apply"|"track"|"skip", "reason": "<= 20 words"}}"""
+
+
+UNPAID_WORDS = re.compile(r"\b(unpaid|volunteer|uncompensated|no compensation|without compensation|academic credit only|"
+                          r"for academic credit|credit only|outside funding)\b", re.I)
+PIPELINE_OK = ("Strong", "Plausible")
+
+
+def is_unpaid(j: dict) -> bool:
+    if str(j.get("paid") or "").lower() == "unpaid":
+        return True
+    s = j.get("student") if isinstance(j.get("student"), dict) else {}
+    text = " ".join(str(x or "") for x in (j.get("salary"), (s or {}).get("pay"), j.get("title")))
+    return bool(UNPAID_WORDS.search(text)) and not re.search(r"\$\s?\d", str(j.get("salary") or ""))
+
+
+def pipeline_ok(j: dict) -> bool:
+    """An unpaid placement survives only as a law-firm pipeline with Strong or Plausible conversion evidence."""
+    p = j.get("unpaid_pipeline") if isinstance(j.get("unpaid_pipeline"), dict) else None
+    return bool(j.get("law_firm")) and bool(p) and str(p.get("conversion", "")).capitalize() in PIPELINE_OK \
+        and bool(str(p.get("evidence") or "").strip())
 
 
 def rule_problems(j: dict, cfg: dict, today: dt.date) -> list[str]:
@@ -137,6 +182,8 @@ def rule_problems(j: dict, cfg: dict, today: dt.date) -> list[str]:
         p.append("aggregator link")
     if GENERIC_PATHS.search(urlparse(url).path or "/"):
         p.append("generic careers page")
+    if is_unpaid(j) and not pipeline_ok(j):
+        p.append("unpaid (not a qualifying law-firm pipeline)")
     deadline = _parse_date(j.get("deadline") or "")
     if deadline:
         if deadline < today:
@@ -153,7 +200,8 @@ def _clean(j: dict, key: str, label: str) -> dict:
     out = {k: (str(j.get(k)).strip() if j.get(k) is not None else "") for k in (
         "title", "employer", "url", "location", "arrangement", "salary", "deadline", "deadline_text", "posted",
         "duties", "required", "preferred", "eligibility_now", "resume_match", "gaps_risks", "pre_jd_counts",
-        "credentials", "career_value")}
+        "credentials", "career_value", "paid", "employment", "benefits", "pay_unit", "pay_basis", "deadline_time",
+        "materials", "eligibility_uncertainties", "completable", "eligible")}
     student = None
     if s:
         student = {k: str(s.get(k) or "").strip() for k in (
@@ -165,7 +213,19 @@ def _clean(j: dict, key: str, label: str) -> dict:
         "kind": "student" if (j.get("kind") == "student" or student) else "job",
         "law_firm": bool(j.get("law_firm")),
         "student": student,
+        "full_time": j.get("full_time") if isinstance(j.get("full_time"), bool) else None,
+        "immediate_review": bool(j.get("immediate_review")),
+        "likely_start": j.get("likely_start") if isinstance(j.get("likely_start"), (int, float)) else None,
+        "unpaid_pipeline": None,
+        "found": dt.date.today().isoformat(),
     })
+    pp = j.get("unpaid_pipeline")
+    if isinstance(pp, dict) and is_unpaid(j):
+        out["unpaid_pipeline"] = {k: str(pp.get(k) or "").strip() for k in (
+            "evidence", "anticipated_position", "offer_likelihood", "practice_relevance", "converted_pay",
+            "requirements", "cost", "conversion")}
+        out["unpaid_pipeline"]["conversion"] = out["unpaid_pipeline"]["conversion"].capitalize() or "Unknown"
+        out["paid"] = "unpaid"
     d = _parse_date(out["deadline"])
     out["deadline_iso"] = d.isoformat() if d else ""
     out["salary"] = out["salary"] or "Not stated"
@@ -217,6 +277,8 @@ def judge(cfg: dict, items: list[dict]) -> list[dict]:
         except (KeyError, IndexError, ValueError, TypeError):
             continue
         it["verdict"] = v.get("verdict") if v.get("verdict") in VERDICTS else "track"
+        if it["verdict"] == "apply" and is_unpaid(it) and not pipeline_ok(it):
+            it["verdict"] = "track"
         it["reason"] = str(v.get("reason") or "").strip()
         kept.append(it)
     return kept
@@ -224,7 +286,20 @@ def judge(cfg: dict, items: list[dict]) -> list[dict]:
 
 # ── archive (the tab) ────────────────────────────────────────
 def load_archive() -> dict:
-    return json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else {"runs": []}
+    a = json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else {"runs": []}
+    return apply_unpaid_rule(a)
+
+
+def apply_unpaid_rule(archive: dict) -> dict:
+    """Unpaid items that aren't qualifying law-firm pipelines are kept in the data (history) but marked excluded,
+    so they never appear in active views or get a lens."""
+    for r in archive.get("runs", []):
+        for i in r["items"]:
+            if is_unpaid(i) and not pipeline_ok(i):
+                i["excluded"] = "unpaid"
+            elif i.get("excluded") == "unpaid":
+                i.pop("excluded")
+    return archive
 
 
 def known(archive: dict) -> list[dict]:

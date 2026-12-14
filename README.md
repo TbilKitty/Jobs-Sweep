@@ -34,6 +34,16 @@ Employer research is cached in `data/lens_research.json` and shared, so an emplo
 cover-letter advice is generated per person and never reused. It runs after both emails go out, up to `max_per_run`
 cards per person (settings under `lens:` in `config.yaml`), so older open cards are filled over the next few runs.
 
+## Views, filters and pay rules
+
+Both tabs have the same sub-tabs — **Recommended**, **Highest Pay**, **Deadline Soonest**, **Newest** — which re-order the
+same cards (no copies), so applied and dismissed marks are shared across views. Filters (track, jobs vs. student, work
+arrangement, status, eligible now, deadline ≤ 14 days, location, paid only, minimum annual / hourly pay) work in every
+view. Highest Pay ranks permanent jobs by realistic starting salary (published hiring range first, never the maximum)
+separately from internships and temporary placements; hourly pay is annualized only for confirmed full-time year-round
+jobs and labelled "est.". Passed deadlines move to a "Closed" section. Unpaid opportunities are excluded unless they are
+law-firm placements with credible evidence of a paid hiring pathway (labelled "UNPAID LAW-FIRM PIPELINE").
+
 ## One-time setup (about 20 minutes)
 
 1. **Create the repository.** On github.com, click **New repository**, name it `job-sweep`, choose **Private**, and click **Create**.

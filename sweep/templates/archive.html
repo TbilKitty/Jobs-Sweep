@@ -64,6 +64,57 @@ article .applied-date{color:var(--maroon);font-weight:700}
 .tabs button{font:inherit;font-weight:700;cursor:pointer;padding:10px 16px;border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;background:#fff3cf;color:var(--muted);margin-bottom:-2px}
 .tabs button[aria-selected=true]{background:var(--paper);color:var(--maroon);border-bottom:2px solid var(--paper)}
 .tabs .count{font-weight:400;font-size:13px;margin-left:4px}
+/* ── Sub-tabs, filters and view emphasis (same structure in both tabs; colours per tab) */
+.views{display:flex;flex-wrap:wrap;gap:4px;margin:18px 0 10px;padding:4px;border-radius:12px;background:#f6e5bf;width:max-content;max-width:100%}
+.views button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;border:0;border-radius:9px;padding:7px 14px;background:transparent;color:var(--muted)}
+.views button[aria-selected=true]{background:var(--maroon);color:#fff1bb}
+.fbar{display:grid;gap:8px;margin:6px 0 4px}
+.frow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.frow > .flabel{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);min-width:72px}
+.fchip{font:inherit;font-size:13px;font-weight:650;cursor:pointer;padding:4px 11px;border-radius:999px;border:1px solid #ab7785;background:#fff7da;color:var(--maroon)}
+.fchip[aria-pressed=true]{background:var(--maroon);color:#fff1bb;border-color:var(--maroon)}
+.frow select,.frow input[type=number]{font:inherit;font-size:13px;border:1px solid #ab7785;border-radius:8px;padding:4px 8px;background:#fff;color:var(--ink)}
+.frow input[type=number]{width:110px}
+.frow label{font-size:13px;color:var(--ink);display:flex;gap:6px;align-items:center}
+.view-list h3.bucket{font:700 13px/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--maroon);margin:22px 0 8px;padding-bottom:5px;border-bottom:2px solid var(--line)}
+.view-list h3.bucket.urgent{color:#b42318;border-bottom-color:#f1b0a8}
+.view-list h3.bucket.pipe{margin-top:34px;color:#5b4636;border-top:3px double #c9b08a;padding-top:12px}
+.view-list .bucket-note{margin:-4px 0 8px;font-size:13px;color:var(--muted)}
+.panel[data-view] .group{display:none}
+.panel[data-view=recommended] .group{display:block}
+.panel[data-view=recommended] .view-list{display:none}
+.emph{display:none;margin:8px 0 2px;padding:8px 10px;border-radius:8px;background:#fff6dc;border:1px solid #edd9a6;font-size:13.5px}
+.panel[data-view=pay] .emph-pay,.panel[data-view=deadline] .emph-dl{display:block}
+.emph .big{font-size:17px;font-weight:800;color:var(--maroon)}
+.emph .row{display:flex;flex-wrap:wrap;gap:4px 10px;color:var(--muted)}
+.emph .row b{color:var(--ink);font-weight:650}
+.emph .days{font-size:16px;font-weight:800;color:var(--maroon)}
+.emph .urgent-tag{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.08em;background:#b42318;color:#fff;padding:2px 7px;border-radius:5px;margin-right:6px}
+.emph p{margin:3px 0;font-size:13px}
+.emph .k{color:var(--muted)}
+.pipeline{margin:8px 0;padding:9px 11px;border:2px dashed #b38b4f;border-radius:8px;background:#fffaf0;font-size:13px}
+.pipeline .plabel{font-weight:900;letter-spacing:.08em;color:#7a4f12;font-size:12px}
+.pipeline dl{display:grid;grid-template-columns:max-content 1fr;gap:2px 10px;margin:6px 0 0}
+.pipeline dt{color:var(--muted)} .pipeline dd{margin:0}
+.conv{font-weight:800}
+.closed-box{margin-top:24px;padding:12px 16px;border:1px solid var(--line);border-radius:12px}
+.closed-box summary{cursor:pointer;font-weight:700}
+.closed-box .grid{margin-top:12px}
+#panel-mine .views{background:#efe6d4}
+#panel-mine .views button{color:#64748b}
+#panel-mine .views button[aria-selected=true]{background:#4a1d3f;color:#fbf7ee}
+#panel-mine .fchip{border-color:#cdbfcb;background:#fffdf8;color:#4a1d3f}
+#panel-mine .fchip[aria-pressed=true]{background:#4a1d3f;color:#fbf7ee;border-color:#4a1d3f}
+#panel-mine .fchip.gold[aria-pressed=true]{background:#a8822e;border-color:#a8822e;color:#fff}
+#panel-mine .frow > .flabel{color:#64748b}
+#panel-mine .frow select,#panel-mine .frow input[type=number]{border-color:#cdbfcb;color:#334155}
+#panel-mine .frow label{color:#334155}
+#panel-mine .view-list h3.bucket{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;text-transform:none;letter-spacing:0;font-size:18px;color:#4a1d3f;border-bottom-color:#e4dccb}
+#panel-mine .view-list h3.bucket.urgent{color:#9a3412}
+#panel-mine .emph{background:#f6ecd0;border-color:#e3d2a3}
+#panel-mine .emph .big,#panel-mine .emph .days{color:#4a1d3f}
+#panel-mine .emph .row b{color:#334155}
+#panel-mine .closed-box{border-color:#e4dccb;background:#fffdf8}
 /* ── Mission & Cover-Letter Lens (both tabs; each tab sets its own colours below) */
 .lens{--l-accent:var(--maroon);--l-ink:var(--ink);--l-muted:var(--muted);--l-bg:#fffaf0;--l-line:var(--line);--l-gold:#8a6410;
   margin-top:10px;border:1px solid var(--l-line);border-radius:10px;background:var(--l-bg);font-size:13.5px}
@@ -127,6 +178,7 @@ article .applied-date{color:var(--maroon);font-weight:700}
 #panel-mine .st-apply{background:var(--a-plum);color:var(--a-ivory)}
 #panel-mine .st-track{background:#eadfc2;color:#5b430c}
 #panel-mine .st-skip{background:#e2e8f0;color:#475569}
+#panel-mine .st-pipe{background:#fff3d6;color:#7a4f12;border:1px dashed #b38b4f}
 #panel-mine .tag{font-size:11.5px;color:var(--a-plum);border:1px solid #d9cad5;padding:1px 7px;border-radius:6px}
 #panel-mine .tag.summer{border-color:var(--a-gold);color:#7a5a12}
 #panel-mine .dl-warn{font-size:11.5px;font-weight:800;background:var(--a-gold-bg);color:#6b4e0e;border:1px solid #dcc180;padding:1px 8px;border-radius:6px}
@@ -159,6 +211,56 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <button type="button" role="tab" id="tab-jobs" aria-controls="panel-jobs" aria-selected="true">David's Job Sweep</button>
 <button type="button" role="tab" id="tab-mine" aria-controls="panel-mine" aria-selected="false" tabindex="-1">{{ my_title }}<span class="count">({{ my_count }})</span></button>
 </div>
+{% macro view_bar(pid) %}
+<div class="views" role="tablist" aria-label="Sort views">
+<button type="button" role="tab" data-view="recommended" aria-selected="true">Recommended</button>
+<button type="button" role="tab" data-view="pay" aria-selected="false" tabindex="-1">Highest Pay</button>
+<button type="button" role="tab" data-view="deadline" aria-selected="false" tabindex="-1">Deadline Soonest</button>
+<button type="button" role="tab" data-view="newest" aria-selected="false" tabindex="-1">Newest</button>
+</div>
+{% endmacro %}
+{% macro filter_bar(pid, regions, tracks, statuses) %}
+<div class="fbar" aria-label="Filters">
+{% if tracks %}<div class="frow"><span class="flabel">Track</span>{% for k, label in tracks %}<button type="button" class="fchip" data-chip-group="track" data-chip-value="{{ k }}" aria-pressed="false">{{ label }}</button>{% endfor %}</div>{% endif %}
+<div class="frow"><span class="flabel">Type</span><button type="button" class="fchip" data-chip-group="kind" data-chip-value="job" aria-pressed="false">Jobs</button><button type="button" class="fchip" data-chip-group="kind" data-chip-value="student" aria-pressed="false">Student opportunities</button>{% if pid == 'mine' %}<button type="button" class="fchip gold" data-chip-group="summer" data-chip-value="yes" aria-pressed="false">Summer 2027</button>{% endif %}</div>
+<div class="frow"><span class="flabel">Work</span><button type="button" class="fchip" data-chip-group="arr" data-chip-value="remote" aria-pressed="false">Remote</button><button type="button" class="fchip" data-chip-group="arr" data-chip-value="hybrid" aria-pressed="false">Hybrid</button><button type="button" class="fchip" data-chip-group="arr" data-chip-value="in-person" aria-pressed="false">In person</button></div>
+<div class="frow"><span class="flabel">Status</span>{% for v, label in statuses %}<button type="button" class="fchip" data-chip-group="status" data-chip-value="{{ v }}" aria-pressed="false">{{ label }}</button>{% endfor %}<button type="button" class="fchip" data-chip-group="eligible" data-chip-value="yes" aria-pressed="false">Eligible now</button><button type="button" class="fchip gold" data-chip-group="soon" data-chip-value="yes" aria-pressed="false">Deadline ≤ 14 days</button></div>
+<div class="frow"><span class="flabel">Location</span>{% for r in regions %}<button type="button" class="fchip" data-chip-group="region" data-chip-value="{{ r }}" aria-pressed="false">{{ r }}</button>{% endfor %}</div>
+<div class="frow"><span class="flabel">Pay</span>
+<select class="paysel" aria-label="Compensation filter"><option value="default" selected>Paid, unknown &amp; qualifying law-firm pipelines (no other unpaid)</option><option value="paid">Paid only</option><option value="disclosed">Paid with amount disclosed</option></select>
+<label>Min. annual (jobs) <input type="number" class="minannual" min="0" step="5000" placeholder="e.g. 70000"></label>
+<label>Min. hourly (student / temporary) <input type="number" class="minhourly" min="0" step="1" placeholder="e.g. 20"></label></div>
+</div>
+{% endmacro %}
+{% macro card_data(v) %} data-pay="{{ '%.2f'|format(v.pay_sort or 0) }}" data-paycat="{{ v.pay_cat }}" data-paid="{{ v.paid }}" data-pipeline="{{ 'yes' if v.pipeline else 'no' }}" data-hourly="{{ '%.2f'|format(v.hourly_equiv or 0) }}" data-dlkind="{{ v.deadline_kind }}" data-found="{{ v.found }}" data-arr="{{ v.arrangement|replace(' ', '-') }}" data-region="{{ v.region }}" data-eligible="{{ v.eligible }}" data-key="{{ v.key }}"{% endmacro %}
+{% macro emphasis(v) %}
+<div class="emph emph-pay">
+{% if v.pipeline %}<div class="big">Unpaid</div><p>{{ v.pay_note }}</p>
+{% else %}<div class="big">{{ v.pay_label }}</div>
+<p><span class="k">Posted:</span> {{ v.pay_posted }}</p>
+{% if v.pay_basis %}<p><span class="k">Sorted by:</span> {{ v.pay_label }} — {{ v.pay_basis }}</p>{% endif %}
+{% if v.pay_note %}<p>{{ v.pay_note }}</p>{% endif %}{% endif %}
+<div class="row"><span><b>{{ 'Temporary / internship' if v.temporary else 'Permanent' }}</b></span><span>Employment: <b>{{ v.employment|capitalize }}</b></span><span>Benefits: <b>{{ v.benefits }}</b></span></div>
+</div>
+<div class="emph emph-dl">
+<div><span class="urgent-tag" hidden>URGENT</span><span class="days"></span></div>
+<p><span class="k">Deadline:</span> {% if v.deadline_iso %}{{ v.deadline_iso }}{% if v.deadline_time %} · {{ v.deadline_time }}{% endif %}{% elif v.deadline_kind == 'rolling' %}Rolling{% elif v.deadline_kind in ('ouf', 'ouf_immediate') %}Open until filled{% if v.deadline_kind == 'ouf_immediate' %} — immediate review{% endif %}{% else %}No deadline stated{% endif %}</p>
+<p><span class="k">Materials:</span> {{ v.materials or 'Not yet researched — check the posting' }}</p>
+<p><span class="k">Resolve before applying:</span> {{ v.uncertainties or 'Not yet assessed' }}</p>
+<p><span class="k">Completable in time:</span> {{ v.completable or 'Not yet assessed' }}</p>
+</div>
+{% endmacro %}
+{% macro list_shell(noun) %}
+<div class="view-list"></div>
+{% endmacro %}
+{% macro tail(noun) %}
+<details class="closed-box" hidden><summary><span class="closed-title">Closed — deadline passed (0)</span></summary><p class="bucket-note">Kept for your records. Listings move here automatically once their deadline passes.</p><div class="grid closed-list"></div></details>
+<details class="graveyard" hidden>
+<summary><span aria-hidden="true">🪦</span> <span class="graveyard-title">{{ noun }} Graveyard (0)</span></summary>
+<p class="graveyard-empty">No dismissed {{ noun|lower }}s yet.</p>
+<div class="grid graveyard-jobs"></div>
+</details>
+{% endmacro %}
 {% macro lens_panel(card, who_name, pending) %}
 {% set L = card.lens %}
 {% if L %}<details class="lens"><summary>Mission &amp; Cover-Letter Lens <span class="conf {{ L.confidence|replace(' ', '-') }}" title="Confidence in this analysis">{{ L.confidence }}</span></summary><div class="lens-body">
@@ -177,17 +279,20 @@ article .applied-date{color:var(--maroon);font-weight:700}
 {% elif pending %}<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>{% endif %}
 {% endmacro %}
 {% macro panel(pid, list, latest_id, noun) %}
+{{ view_bar(pid) }}
+{{ filter_bar(pid, david_regions, [], [('fit', 'Fit'), ('stretch', 'Stretch')]) }}
 <div class="tools" hidden>
 <label class="search">Search listings <input type="search" class="q" placeholder="Title, employer, location, or keyword"></label>
-<label class="toggle"><input type="checkbox" class="hide-past"> Hide passed deadlines</label>
 <label class="toggle"><input type="checkbox" class="hide-applied"> Hide applied</label>
 </div>
 <p class="progress" role="status"></p>
 <p class="sync-note" role="status"></p>
 <p class="save-note" role="status" hidden>Saving is unavailable in this browser. Changes will last until you reload this page.</p>
 <p class="count" role="status"></p>
-{% for g in list %}<section class="group"><h2 id="{{ g.id }}">{{ g.title }}{% if g.id == latest_id %}<span class="new-run">New</span>{% endif %}</h2><div class="grid">{% for j in g.jobs %}<article data-deadline="{{ j.deadline }}">
+{{ list_shell(noun) }}
+{% for g in list %}<section class="group"><h2 id="{{ g.id }}">{{ g.title }}{% if g.id == latest_id %}<span class="new-run">New</span>{% endif %}</h2><div class="grid">{% for j in g.jobs %}{% set v = dviews[j.url] %}<article data-deadline="{{ j.deadline }}" data-kind="job" data-status="{{ 'stretch' if j.stretch else 'fit' }}"{{ card_data(v) }}>
 <h3><a href="{{ j.url }}">{{ j.title }}</a></h3>
+{{ emphasis(v) }}
 <p class="employer">{{ j.employer }} <span>· {{ j.location }}</span></p>
 <p class="salary">{{ j.salary }}</p>
 <p class="status"><strong>Recorded status</strong> · {{ j.status }}</p>
@@ -197,11 +302,7 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 {% endfor %}</div></section>
-{% endfor %}<details class="graveyard" hidden>
-<summary><span aria-hidden="true">🪦</span> <span class="graveyard-title">{{ noun }} Graveyard (0)</span></summary>
-<p class="graveyard-empty">No dismissed {{ noun|lower }}s yet.</p>
-<div class="grid graveyard-jobs"></div>
-</details>
+{% endfor %}{{ tail(noun) }}
 {% endmacro %}
 <div id="panel-jobs" class="panel" role="tabpanel" aria-labelledby="tab-jobs" data-store="job-sweep" data-noun="Job">
 {{ panel('jobs', groups, latest_id, 'Job') }}
@@ -211,28 +312,35 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p>Government contracts · Tax · Policy development · Legislative — jobs and student opportunities, Tuesdays and Thursdays.</p></div>
 {% if not my_runs %}<p class="empty-tab">Nothing here yet. Opportunities appear after the next Tuesday or Thursday sweep.</p>{% endif %}
 {% if my_runs %}
-<div class="a-filters" aria-label="Filters">
-<div class="a-row"><span>Track</span>{% for k, label in my_tracks %}<button type="button" class="chip-btn" data-chip-group="track" data-chip-value="{{ k }}" aria-pressed="false">{{ label }}</button>{% endfor %}</div>
-<div class="a-row"><span>Student</span><button type="button" class="chip-btn gold" data-chip-group="summer" data-chip-value="yes" aria-pressed="false">Summer 2027</button><button type="button" class="chip-btn" data-chip-group="kind" data-chip-value="student" aria-pressed="false">All student opportunities</button><button type="button" class="chip-btn" data-chip-group="kind" data-chip-value="job" aria-pressed="false">Jobs only</button></div>
-<div class="a-row"><span>Status</span><button type="button" class="chip-btn" data-chip-group="status" data-chip-value="apply" aria-pressed="false">Apply</button><button type="button" class="chip-btn" data-chip-group="status" data-chip-value="track" aria-pressed="false">Track</button><button type="button" class="chip-btn" data-chip-group="status" data-chip-value="skip" aria-pressed="false">Skip</button><button type="button" class="chip-btn gold" data-chip-group="soon" data-chip-value="yes" aria-pressed="false">Deadline ≤ {{ my_warn }} days</button></div>
-</div>
+{{ view_bar('mine') }}
+{{ filter_bar('mine', my_regions, my_tracks, [('apply', 'Apply'), ('track', 'Track'), ('skip', 'Skip')]) }}
 {% endif %}
 <div class="tools" hidden>
 <label class="search">Search <input type="search" class="q" placeholder="Title, employer, duties, or keyword"></label>
-<label class="toggle"><input type="checkbox" class="hide-past"> Hide passed deadlines</label>
 <label class="toggle"><input type="checkbox" class="hide-applied"> Hide applied</label>
 </div>
 <p class="progress" role="status"></p>
 <p class="sync-note" role="status"></p>
 <p class="save-note" role="status" hidden>Saving is unavailable in this browser. Changes will last until you reload this page.</p>
 <p class="count" role="status"></p>
+{{ list_shell('Opportunity') }}
 {% for r in my_runs %}<section class="group"><h2 class="run" id="{{ r.id }}">{{ r.title }}{% if r.id == my_latest_id %}<span class="new-run">New</span>{% endif %}</h2><div class="grid">
-{% for i in r["items"] %}<article data-deadline="{{ i.deadline_iso }}" data-track="{{ i.track }}" data-status="{{ i.verdict }}" data-kind="{{ i.kind }}" data-summer="{{ 'yes' if i.student and i.student.summer_2027 else 'no' }}" class="is-{{ i.verdict }}">
-<div class="tags"><span class="st st-{{ i.verdict }}">{{ i.verdict }}</span><span class="tag">{{ i.track_label }}</span>{% if i.kind == 'student' %}<span class="tag">Student</span>{% endif %}{% if i.student and i.student.summer_2027 %}<span class="tag summer">Summer 2027</span>{% endif %}{% if i.law_firm %}<span class="tag">Law firm</span>{% endif %}<span class="dl-warn" hidden></span></div>
+{% for i in r["items"] %}{% set v = aviews[i.url] %}<article{{ card_data(v) }} data-deadline="{{ i.deadline_iso }}" data-track="{{ i.track }}" data-status="{{ i.verdict }}" data-kind="{{ i.kind }}" data-summer="{{ 'yes' if i.student and i.student.summer_2027 else 'no' }}" class="is-{{ i.verdict }}">
+<div class="tags">{% if i.unpaid_pipeline %}<span class="st st-pipe">Unpaid law-firm pipeline</span>{% endif %}<span class="st st-{{ i.verdict }}">{{ i.verdict }}</span><span class="tag">{{ i.track_label }}</span>{% if i.kind == 'student' %}<span class="tag">Student</span>{% endif %}{% if i.student and i.student.summer_2027 %}<span class="tag summer">Summer 2027</span>{% endif %}{% if i.law_firm %}<span class="tag">Law firm</span>{% endif %}<span class="dl-warn" hidden></span></div>
 <h3><a href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a></h3>
-<p class="employer">{{ i.employer }} <span>· {{ i.location }}{% if i.arrangement and i.arrangement != 'not stated' %} · {{ i.arrangement|capitalize }}{% endif %}</span></p>
+{{ emphasis(v) }}
+<p class="employer">{{ i.employer }} <span>· {{ i.location }}{% if v.arrangement and v.arrangement != 'not stated' %} · {{ v.arrangement|capitalize }}{% endif %}</span></p>
+{% if i.unpaid_pipeline %}{% set P = i.unpaid_pipeline %}<div class="pipeline"><div class="plabel">UNPAID LAW-FIRM PIPELINE</div><dl>
+<dt>Conversion</dt><dd class="conv">{{ P.conversion }}</dd>
+<dt>Pathway evidence</dt><dd>{{ P.evidence }}</dd>
+<dt>Anticipated paid role</dt><dd>{{ P.anticipated_position }}</dd>
+<dt>Offer is</dt><dd>{{ P.offer_likelihood|capitalize }}</dd>
+<dt>Practice relevance</dt><dd>{{ P.practice_relevance }}</dd>
+<dt>Pay if converted</dt><dd>{{ P.converted_pay }}</dd>
+<dt>Requirements</dt><dd>{{ P.requirements }}</dd>
+<dt>Cost to participate</dt><dd>{{ P.cost }}</dd></dl></div>{% endif %}
 <dl class="facts">
-<dt>Pay</dt><dd class="money">{{ (i.student.pay if i.student and i.student.pay else i.salary) or 'Not stated' }}</dd>
+<dt>Pay</dt><dd class="money">{{ v.pay_label if v.pay_cat != 'unknown' else ((i.student.pay if i.student and i.student.pay else i.salary) or 'Not stated') }}</dd>
 <dt>Deadline</dt><dd class="dl">{{ i.deadline or i.deadline_text or 'No deadline stated' }}</dd>
 <dt>Eligible now</dt><dd>{{ i.eligibility_now }}</dd>
 <dt>Fit</dt><dd>{{ i.resume_match }}</dd>
@@ -258,11 +366,7 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 {% endfor %}</div></section>
-{% endfor %}<details class="graveyard" hidden>
-<summary><span aria-hidden="true">🪦</span> <span class="graveyard-title">Opportunity Graveyard (0)</span></summary>
-<p class="graveyard-empty">No dismissed opportunities yet.</p>
-<div class="grid graveyard-jobs"></div>
-</details>
+{% endfor %}{{ tail('Opportunity') }}
 </div>
 <div id="dismissal-popup" class="card-actions" hidden>
 <span role="status" id="dismissal-message"></span>
@@ -327,33 +431,28 @@ function initPanel(root) {
   const $ = sel => root.querySelector(sel);
   const store = root.dataset.store;
   const noun = root.dataset.noun;
-  const query = $('.q'), hidePast = $('.hide-past'), hideApplied = $('.hide-applied');
+  const query = $('.q'), hideApplied = $('.hide-applied');
   const syncNote = $('.sync-note'), saveNote = $('.save-note');
   const groups = [...root.querySelectorAll('.group')].map(section => ({section, cards: [...section.querySelectorAll('article')]}));
-  // Filter chips (Audriana's tab only): within a group any pressed value matches; across groups all must match.
-  const chips = [...root.querySelectorAll('[data-chip-group]')];
-  function chipOk(card) {
-    const byGroup = {};
-    for (const c of chips) if (c.getAttribute('aria-pressed') === 'true') (byGroup[c.dataset.chipGroup] ||= []).push(c.dataset.chipValue);
-    return Object.entries(byGroup).every(([g, vals]) => vals.includes(card.dataset[g]));
-  }
-  // Deadline warnings (Audriana's tab only): computed in the browser so they stay current between sweeps.
-  const warnDays = Number(root.dataset.warn || 0);
   const allCards = groups.flatMap(g => g.cards);
+  const viewList = $('.view-list');
+  const closedBox = $('.closed-box'), closedList = $('.closed-list');
+  const graveyard = $('.graveyard'), graveyardJobs = $('.graveyard-jobs');
   const storageKey = store + '-applied-v1';
   const dismissedKey = store + '-dismissed-v1';
-  function readStore(key) {
+  const viewKey = store + '-view-v1';
+  function readStore(key, fallback = {}) {
     try {
-      const saved = JSON.parse(localStorage.getItem(key) || '{}');
-      if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
+      const saved = JSON.parse(localStorage.getItem(key) || 'null');
+      if (saved !== null) return saved;
     } catch { saveNote.hidden = false; }
-    return {};
+    return fallback;
   }
   function writeStore(key, value) {
     try { localStorage.setItem(key, JSON.stringify(value)); } catch { saveNote.hidden = false; }
   }
-  let applied = readStore(storageKey);
-  let dismissed = readStore(dismissedKey);
+  let applied = readStore(storageKey); if (typeof applied !== 'object' || Array.isArray(applied)) applied = {};
+  let dismissed = readStore(dismissedKey); if (typeof dismissed !== 'object' || Array.isArray(dismissed)) dismissed = {};
   let shared = false;
   async function pushMark(url, at) {
     if (!shared) return;
@@ -367,21 +466,45 @@ function initPanel(root) {
     }
   }
   const urlOf = card => card.querySelector('h3 a').getAttribute('href');
+
+  // ── per-card deadline facts (computed in the browser so they stay current between sweeps)
+  const DAY = 86400000;
+  const warnDays = Number(root.dataset.warn || 14);
+  for (const card of allCards) {
+    const d = card.dataset.deadline;
+    const left = d ? Math.round((Date.parse(d) - Date.parse(today)) / DAY) : null;
+    card._left = left;
+    card._past = left !== null && left < 0;
+    const soon = left !== null && left >= 0 && left <= warnDays;
+    card.dataset.soon = soon ? 'yes' : 'no';
+    card.classList.toggle('is-soon', soon);
+    const w = card.querySelector('.dl-warn');
+    if (w) { w.hidden = !soon; w.textContent = soon ? '⚠ ' + (left === 0 ? 'Due today' : left + (left === 1 ? ' day left' : ' days left')) : ''; }
+    const dd = card.querySelector('dd.dl');
+    if (dd) dd.classList.toggle('soon', soon);
+    const days = card.querySelector('.emph-dl .days');
+    if (days) days.textContent = left === null ? ({rolling: 'Rolling', ouf: 'Open until filled', ouf_immediate: 'Open until filled · immediate review'}[card.dataset.dlkind] || 'No deadline stated')
+      : left < 0 ? 'Deadline passed' : left === 0 ? 'Due today' : left + (left === 1 ? ' calendar day left' : ' calendar days left');
+    const urgent = card.querySelector('.emph-dl .urgent-tag');
+    if (urgent) urgent.hidden = !(left !== null && left >= 0 && left <= 2);
+  }
+
+  // ── applied / dismissed buttons (one set of cards; every view moves these same elements)
   function updateProgress() {
     const total = allCards.filter(card => Object.hasOwn(applied, urlOf(card))).length;
     $('.progress').textContent = total + (total === 1 ? ' application marked' : ' applications marked');
   }
-  const graveyard = $('.graveyard');
-  const graveyardJobs = $('.graveyard-jobs');
   function updateGraveyard() {
     const count = graveyardJobs.childElementCount;
     $('.graveyard-title').textContent = noun + ' Graveyard (' + count + ')';
     $('.graveyard-empty').hidden = count > 0;
   }
   const refreshers = [];
+  const homes = new Map();   // each card's place in the Recommended view
   for (const card of allCards) {
     const position = document.createComment('Original card position');
     card.before(position);
+    homes.set(card, position);
     const heading = card.querySelector('h3');
     const url = urlOf(card);
     const details = document.createElement('div');
@@ -425,68 +548,154 @@ function initPanel(root) {
     function restore() {
       delete dismissed[url];
       writeStore(dismissedKey, dismissed);
-      position.after(card);
       if (undoCard === restore) closePopup();
-      refreshCard(); updateGraveyard(); filter();
+      refreshCard(); place(); updateGraveyard(); filter();
       (card.hidden ? query : dismiss).focus();
     }
     dismiss.addEventListener('click', () => {
       if (Object.hasOwn(dismissed, url)) { restore(); return; }
       dismissed[url] = true;
       writeStore(dismissedKey, dismissed);
-      graveyardJobs.append(card);
-      refreshCard(); updateGraveyard(); filter();
+      refreshCard(); place(); updateGraveyard(); filter();
       undoCard = restore;
       popup.hidden = false;
       popupMessage.textContent = noun === 'Job' ? 'Fuck that job anyways.' : 'Fuck that one anyways.';
       undoDismissal.focus();
     });
-    if (Object.hasOwn(dismissed, url)) graveyardJobs.append(card);
     refreshCard();
   }
-  graveyard.hidden = allCards.length === 0;
-  updateGraveyard();
-  updateProgress();
+
+  // ── views: Recommended keeps the curated order; the others re-order the SAME card elements into buckets
+  const views = [...root.querySelectorAll('.views [data-view]')];
+  let view = readStore(viewKey, 'recommended');
+  if (!views.some(b => b.dataset.view === view)) view = 'recommended';
+  const num = (c, k) => Number(c.dataset[k] || 0);
+  const PAY_BUCKETS = [
+    ['perm', 'Permanent jobs — by likely starting salary', 'Annual figures; hourly pay is annualized only for full-time, year-round jobs and marked “est.”'],
+    ['perm_other', 'Permanent jobs — hourly or monthly pay, not annualized', 'Full-time, year-round status isn’t confirmed in the posting, so these aren’t converted to an annual figure.'],
+    ['temp', 'Internships & temporary placements — by hourly pay', 'Ranked separately from permanent salaries. Hourly equivalents are shown where hours and weeks are known.'],
+    ['temp_total', 'Internships & temporary placements — stipend only', 'Hours not stated, so these are not ranked against hourly pay.'],
+    ['unknown', 'Compensation unknown', ''],
+    ['pipeline', 'Unpaid law-firm pipelines', 'Unpaid — included only because there is credible evidence of a paid hiring pathway.'],
+  ];
+  function dlBucket(c) {
+    const left = c._left, k = c.dataset.dlkind;
+    if (left !== null) return left <= 2 ? 'urgent' : left <= 7 ? 'd7' : left <= 14 ? 'd14' : 'later';
+    return {ouf_immediate: 'oufi', rolling: 'rolling', ouf: 'ouf'}[k] || 'none';
+  }
+  const DL_BUCKETS = [['urgent', 'URGENT — within 72 hours', ''], ['d7', 'Within 7 days', ''], ['d14', 'Within 14 days', ''],
+    ['later', 'Later deadlines', ''], ['oufi', 'Open until filled — immediate review', ''], ['rolling', 'Rolling applications', ''],
+    ['ouf', 'Open until filled', ''], ['none', 'No deadline stated', '']];
+  const fmtFound = new Intl.DateTimeFormat('en-US', {month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'});
+  function bucketsFor(cards) {
+    if (view === 'pay') {
+      return PAY_BUCKETS.map(([k, t, n]) => [k, t, n, cards.filter(c => c.dataset.paycat === k)
+        .sort((a, b) => k === 'unknown' || k === 'pipeline' ? 0 : num(b, 'pay') - num(a, 'pay'))]);
+    }
+    if (view === 'deadline') {
+      return DL_BUCKETS.map(([k, t, n]) => [k, t, n, cards.filter(c => dlBucket(c) === k)
+        .sort((a, b) => (a.dataset.deadline || '').localeCompare(b.dataset.deadline || ''))]);
+    }
+    const sorted = [...cards].sort((a, b) => (b.dataset.found || '').localeCompare(a.dataset.found || ''));
+    const byDay = new Map();
+    for (const c of sorted) {
+      const d = c.dataset.found || '';
+      if (!byDay.has(d)) byDay.set(d, []);
+      byDay.get(d).push(c);
+    }
+    return [...byDay].map(([d, cs]) => [d || 'undated', d ? 'Found ' + fmtFound.format(new Date(d)) : 'Date found not recorded', '', cs]);
+  }
+  function place() {
+    root.dataset.view = view;
+    for (const b of views) { const on = b.dataset.view === view; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; }
+    const active = [], seen = new Set();
+    for (const card of allCards) {
+      const u = urlOf(card);
+      if (Object.hasOwn(dismissed, u)) graveyardJobs.append(card);
+      else if (card._past) closedList.append(card);
+      else if (view !== 'recommended' && (seen.has(u) || seen.has(card.dataset.key))) homes.get(card).after(card);   // same posting saved twice: show once
+      else { active.push(card); seen.add(u); seen.add(card.dataset.key); }
+    }
+    viewList.replaceChildren();
+    if (view === 'recommended') {
+      for (const card of active) homes.get(card).after(card);
+    } else {
+      for (const [key, title, note, cards] of bucketsFor(active)) {
+        if (!cards.length) continue;
+        const h = document.createElement('h3');
+        h.className = 'bucket' + (key === 'urgent' ? ' urgent' : key === 'pipeline' ? ' pipe' : '');
+        h.textContent = title;
+        const grid = document.createElement('div');
+        grid.className = 'grid';
+        grid.append(...cards);
+        viewList.append(h);
+        if (note) { const p = document.createElement('p'); p.className = 'bucket-note'; p.textContent = note; viewList.append(p); }
+        viewList.append(grid);
+      }
+    }
+    closedBox.hidden = closedList.childElementCount === 0;
+    $('.closed-title').textContent = 'Closed — deadline passed (' + closedList.childElementCount + ')';
+  }
+  for (const b of views) b.addEventListener('click', () => { view = b.dataset.view; writeStore(viewKey, view); place(); filter(); });
+  views.forEach((b, i) => b.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    e.preventDefault();
+    const next = views[(i + (e.key === 'ArrowRight' ? 1 : views.length - 1)) % views.length];
+    next.click(); next.focus();
+  }));
+
+  // ── filters (identical in every view)
+  const chips = [...root.querySelectorAll('[data-chip-group]')];
+  const paySel = $('.paysel'), minAnnual = $('.minannual'), minHourly = $('.minhourly');
+  function chipOk(card) {
+    const byGroup = {};
+    for (const c of chips) if (c.getAttribute('aria-pressed') === 'true') (byGroup[c.dataset.chipGroup] ||= []).push(c.dataset.chipValue);
+    return Object.entries(byGroup).every(([g, vals]) => vals.includes(card.dataset[g]));
+  }
+  function payOk(card) {
+    const paid = card.dataset.paid, pipe = card.dataset.pipeline === 'yes', cat = card.dataset.paycat;
+    const mode = paySel ? paySel.value : 'default';
+    if (paid === 'unpaid' && !pipe) return false;                     // never: unpaid that isn't a qualifying pipeline
+    if (mode === 'paid' && paid !== 'paid') return false;
+    if (mode === 'disclosed' && !['perm', 'perm_other', 'temp', 'temp_total'].includes(cat)) return false;
+    const ma = Number(minAnnual && minAnnual.value || 0), mh = Number(minHourly && minHourly.value || 0);
+    if (ma && card.dataset.kind !== 'student' && !(cat === 'perm' && num(card, 'pay') >= ma)) return false;
+    if (mh && (card.dataset.kind === 'student' || cat.startsWith('temp')) && !(num(card, 'hourly') >= mh)) return false;
+    return true;
+  }
   function filter() {
     const terms = query.value.toLowerCase().trim().split(/\s+/);
     let count = 0;
-    for (const {section, cards} of groups) {
-      for (const card of cards) {
-        const deadline = card.dataset.deadline;
-        const past = Boolean(deadline && deadline < today);
-        const isApplied = card.classList.contains('applied');
-        card.querySelector('.past').hidden = !past;
-        if (card.parentElement === graveyardJobs) { card.hidden = false; continue; }
-        card.hidden = (hidePast.checked && past) || (hideApplied.checked && isApplied) || !chipOk(card) ||
-          !terms.every(term => card.textContent.toLowerCase().includes(term));
-        if (!card.hidden) count++;
-      }
-      section.hidden = cards.every(card => card.hidden || card.parentElement === graveyardJobs);
+    for (const card of allCards) {
+      card.querySelector('.past').hidden = !card._past;
+      if (card.parentElement === graveyardJobs || card.parentElement === closedList) { card.hidden = false; continue; }
+      card.hidden = (hideApplied.checked && card.classList.contains('applied')) || !chipOk(card) || !payOk(card) ||
+        !terms.every(term => card.textContent.toLowerCase().includes(term));
+      if (!card.hidden) count++;
+    }
+    for (const {section, cards} of groups) section.hidden = cards.every(c => c.hidden || c.parentElement !== section.querySelector('.grid'));
+    // hide empty bucket headings in the sorted views
+    for (const grid of viewList.querySelectorAll('.grid')) {
+      const empty = [...grid.children].every(c => c.hidden);
+      grid.hidden = empty;
+      let el = grid.previousElementSibling;
+      while (el && el.tagName !== 'DIV') { el.hidden = empty; el = el.previousElementSibling; }
     }
     $('.count').textContent = allCards.length === 0 ? '' : count === 0
       ? 'No listings match these filters.'
       : count + (count === 1 ? ' listing' : ' listings');
   }
-  if (allCards.length) $('.tools').hidden = false;
-  if (warnDays) for (const card of allCards) {
-    const d = card.dataset.deadline;
-    const left = d ? Math.round((Date.parse(d) - Date.parse(today)) / 86400000) : null;
-    const soon = left !== null && left >= 0 && left <= warnDays;
-    card.dataset.soon = soon ? 'yes' : 'no';
-    card.classList.toggle('is-soon', soon);
-    const w = card.querySelector('.dl-warn');
-    if (w) { w.hidden = !soon; w.textContent = soon ? '⚠ ' + (left === 0 ? 'Due today' : left + (left === 1 ? ' day left' : ' days left')) : ''; }
-    const dd = card.querySelector('dd.dl');
-    if (dd) dd.classList.toggle('soon', soon);
-  }
   for (const c of chips) c.addEventListener('click', () => {
     c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true'));
     filter();
   });
+  for (const el of [paySel, minAnnual, minHourly]) if (el) el.addEventListener('input', filter);
+  if (allCards.length) $('.tools').hidden = false;
   query.addEventListener('input', filter);
-  hidePast.addEventListener('change', filter);
   hideApplied.addEventListener('change', filter);
-  filter();
+  graveyard.hidden = allCards.length === 0;
+  place(); updateGraveyard(); updateProgress(); filter();
+
   // Merge shared marks with this device's, and upload any this device has that the server doesn't.
   (async () => {
     try {

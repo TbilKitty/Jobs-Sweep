@@ -86,6 +86,16 @@ def _conf(v: str) -> str:
     return v if v in CONFIDENCE else "uncertain"
 
 
+def _facts(f) -> dict:
+    f = f if isinstance(f, dict) else {}
+    out = {k: str(f.get(k) or "").strip() for k in (
+        "pay_posted", "pay_unit", "pay_basis", "employment", "benefits", "arrangement", "deadline_time", "materials")}
+    out["likely_start"] = f.get("likely_start") if isinstance(f.get("likely_start"), (int, float)) else None
+    out["full_time"] = f.get("full_time") if isinstance(f.get("full_time"), bool) else None
+    out["immediate_review"] = bool(f.get("immediate_review"))
+    return out
+
+
 # ── stage 1: shared research ─────────────────────────────────
 def _research_prompt(jobs: list[dict], known: dict) -> str:
     listing = []
@@ -114,7 +124,17 @@ Return ONLY a JSON array, one element per job:
  "office_role": "1-2 sentences: how this division / practice group / committee / program serves the broader mission",
  "details": [{{"text": "one concrete initiative, responsibility, publication, mandate or priority", "url": "official source"}}],  (1-3 items)
  "sources": [{{"title": "...", "url": "official page supporting the mission and priorities"}}],  (1-4 items)
- "confidence": "officially stated" | "reasonably inferred" | "uncertain"}}
+ "confidence": "officially stated" | "reasonably inferred" | "uncertain",
+ "facts": {{  (from the POSTING itself)
+   "pay_posted": pay exactly as posted, "likely_start": realistic starting figure as a number (the published hiring /
+   starting range's lower end, or stated pay — never the classification maximum), or null,
+   "pay_unit": "year" | "hour" | "week" | "month" | "total", "pay_basis": a few words on where likely_start came from,
+   "employment": "permanent" | "temporary" | "term" | "internship" | "fellowship", "full_time": true/false/null,
+   "benefits": "Yes" | "No" | "Not stated",
+   "arrangement": "in person" | "hybrid" | "remote" | "not stated",
+   "deadline_time": deadline time and timezone exactly as published, or "",
+   "immediate_review": true if applications are reviewed immediately / as received,
+   "materials": required application materials}}}}
 Use "officially stated" only when the mission and priorities come straight from the employer's own materials.
 Never invent a URL or a program. If you cannot find official material, say so and use "uncertain"."""
 
@@ -150,6 +170,7 @@ def research(cfg: dict, jobs: list[dict], cache: dict, notes: list[str]) -> None
                 "confidence": _conf(r.get("confidence")) if sources else "uncertain",
                 "employer": j["employer"],
                 "researched": dt.date.today().isoformat(),
+                "facts": _facts(r.get("facts")),
             }
             if not rec["mission"]:
                 continue
@@ -165,6 +186,7 @@ def _guidance_prompt(name: str, profile: str, extra: str, jobs: list[dict], cach
     for i, j in enumerate(jobs):
         r = cache["jobs"][j["url"]]
         items.append({"i": i, "title": j["title"], "employer": j["employer"],
+                      "deadline": j.get("deadline") or j.get("status") or "", "materials": r.get("facts", {}).get("materials", ""),
                       "duties": j.get("duties") or j.get("summary") or "",
                       "requirements": j.get("required") or "", "sweep_fit_note": j.get("fit") or j.get("resume_match") or "", "mission": r["mission"], "ethos": r["ethos"],
                       "office_role": r["office_role"], "employer_details": [d["text"] for d in r["details"]]})
@@ -189,6 +211,9 @@ Return ONLY a JSON array, one element per job:
  "detail_index": index into employer_details that this refers to, or null,
  "concern": "the qualification gap, ideological tension, career-direction question or credibility issue to address honestly — and how",
  "avoid": "framing to avoid: generic, unsupported, exaggerated or institutionally mismatched",
+ "eligible": "yes" | "no" | "uncertain"  ({name}'s eligibility to apply now),
+ "eligibility_uncertainties": "what {name} must resolve before applying, or 'None'",
+ "completable": "Yes" | "Tight" | "Unlikely" + a few words — can {name} realistically finish the application before the deadline (deadline: see job),
  "confidence": "officially stated" | "reasonably inferred" | "uncertain"  (how well-supported this guidance is)}}"""
 
 
@@ -227,6 +252,11 @@ def guidance(cfg: dict, who: str, name: str, profile: str, extra: str, jobs: lis
                 "points": pts, "detail": str(g.get("detail") or "").strip(), "detail_url": detail_url,
                 "concern": str(g.get("concern") or "").strip(), "avoid": str(g.get("avoid") or "").strip(),
                 "sources": r["sources"], "mission_confidence": r["confidence"], "confidence": conf,
+                "facts": r.get("facts") or {},
+                "eligible": str(g.get("eligible") or "").strip().lower() if str(g.get("eligible") or "").strip().lower()
+                            in ("yes", "no", "uncertain") else "uncertain",
+                "eligibility_uncertainties": str(g.get("eligibility_uncertainties") or "").strip(),
+                "completable": str(g.get("completable") or "").strip(),
                 "generated": dt.date.today().isoformat(),
             }
     return out
@@ -253,6 +283,8 @@ def open_audriana_cards(archive: dict, today: dt.date, max_age: int) -> list[dic
     for r in sorted(archive.get("runs", []), key=lambda r: r["date"], reverse=True):
         recent = (today - dt.date.fromisoformat(r["date"])).days <= max_age
         for c in r["items"]:
+            if c.get("excluded"):
+                continue
             d = c.get("deadline_iso") or ""
             if (d and d >= today.isoformat()) or (not d and recent):
                 out.append(c)

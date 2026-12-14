@@ -201,6 +201,19 @@ my_sweep:
     tax or government-contracts practices (Baltimore/Annapolis offices first); government contractors;
     universities; advocacy organizations.
 
+  unpaid_rule: |
+    EXCLUDE every unpaid or volunteer opportunity — including academic-credit-only placements and ones that only
+    mention possible outside funding — with government agencies, legislative offices, courts, nonprofits, advocacy
+    organizations, think tanks, universities, corporate legal departments, government contractors, and accounting or
+    consulting firms. The ONLY unpaid exception is a LAW FIRM placement that meets ALL of these:
+    1. the firm has an established practice relevant to her goals; 2. the placement is substantive legal work;
+    3. the firm employs associates or law clerks in that practice; 4. there is CREDIBLE EVIDENCE the placement could
+    lead to a paid clerkship, associate position, postgraduate fellowship or other employment; 5. she meets the stated
+    eligibility; 6. it complies with law-school, employment and professional-responsibility requirements.
+    Credible evidence: the posting discusses future employment; it is part of the firm's recruiting pipeline; former
+    externs/clerks became paid employees; the firm regularly hires graduating students; direct work with attorneys in a
+    practice that anticipates hiring; the firm calls it an evaluation or feeder program.
+    Being a law firm is NOT evidence by itself. No evidence → exclude it.
   exclude: |
     Closed or stale postings; internal-only positions she cannot apply for; routine clerical work; generic grants
     or procurement administration; routine accounting; unrelated litigation; generic business development or

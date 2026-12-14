@@ -61,8 +61,12 @@ def add_run(archive: dict, jobs: list[dict], day: dt.date, save: bool = True) ->
 
 def _my_runs(mine: dict) -> list[dict]:
     """Audriana's runs, newest first, each with a readable title. Kept entirely separate from David's groups."""
-    runs = sorted((r for r in mine.get("runs", []) if r["items"]), key=lambda r: r["date"], reverse=True)
-    return [dict(r, title=f"Sweep · {ap_date(dt.date.fromisoformat(r['date']))}") for r in runs]
+    runs = []
+    for r in sorted(mine.get("runs", []), key=lambda r: r["date"], reverse=True):
+        items = [i for i in r["items"] if not i.get("excluded")]   # e.g. unpaid, non-pipeline placements
+        if items:
+            runs.append(dict(r, items=items, title=f"Sweep · {ap_date(dt.date.fromisoformat(r['date']))}"))
+    return runs
 
 
 def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: Path = OUT,
@@ -85,8 +89,15 @@ def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: P
     groups = [g for g in sweeps + curated if g["jobs"]]
     newest = sweeps[0] if sweeps else None
     latest = {"id": newest["id"], "short": ap_date(dt.date.fromisoformat(newest["date"]))} if newest else None
+    # Sort keys and display facts for the sub-tabs (one card each; the page re-orders them per view)
+    from . import views
+    dviews = {j["url"]: views.derive(j, "david", g.get("date", "")) for g in groups for j in g["jobs"]}
+    aviews = {i["url"]: views.derive(i, "audriana", i.get("found") or r["date"]) for r in my_runs for i in r["items"]}
+    order = [n for n, _ in views.REGIONS] + ["Other"]
+    present = lambda vs: [r for r in order if any(v["region"] == r for v in vs.values())]
     env = Environment(loader=FileSystemLoader(ROOT / "sweep" / "templates"), autoescape=select_autoescape(["html"]))
     html = env.get_template("archive.html").render(
+        dviews=dviews, aviews=aviews, david_regions=present(dviews), my_regions=present(aviews),
         groups=groups, latest=latest, my_runs=my_runs, my_latest_id=(my_runs[0]["id"] if my_runs else ""),
         my_count=sum(len(r["items"]) for r in my_runs),
         my_title=my_cfg.get("tab_title", "Audriana's Opportunities"),
