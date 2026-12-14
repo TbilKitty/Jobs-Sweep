@@ -107,17 +107,20 @@ def send(cfg: dict, subject: str, html: str, text: str, to: list[str] | None = N
     print(f"Sent to {to} cc {cc}")
 
 
-def run_mine(cfg: dict, now: dt.datetime, dry_run: bool, notes: list[str]):
-    """N's internship sweep. Never raises, so it can't affect David's run."""
+def run_mine(cfg: dict, now: dt.datetime, dry_run: bool, problems: list[str]):
+    """Audriana's sweep. Never raises, so it can't affect David's run. Serious problems go into `problems`."""
     if not (cfg.get("my_sweep") or {}).get("enabled"):
         return None
     try:
         _, mine, my_notes = me.run(cfg, now, dry_run,
                                    lambda subj, html, text, to: send(cfg, subj, html, text, to=to))
     except Exception as e:
-        my_notes, mine = [f"N's sweep failed: {e}"], None
+        my_notes, mine = [f"Audriana's sweep failed: {e}"], None
     for n in my_notes:
         print("NOTE:", n)
+    if mine is None or any(n.startswith(("All of Audriana's searches failed", "Audriana's sweep failed",
+                                         "Audriana's email failed")) for n in my_notes):
+        problems.extend(my_notes)
     return mine
 
 
@@ -189,7 +192,7 @@ def main() -> int:
 
     if args.dry_run:
         gid = site.add_run(archive, final, today, save=False) if final else None
-        mine = run_mine(cfg, now, True, notes)
+        mine = run_mine(cfg, now, True, [])
         site.render(archive, now, gid, out=out / "archive-preview.html", mine=mine)
         print("Dry run — nothing sent or saved. See out/email.html, out/my_email.html and out/archive-preview.html")
         return 0
@@ -200,11 +203,12 @@ def main() -> int:
     log.add(final, today.isoformat())
     (ROOT / "data" / "last_run.txt").write_text(f"{now.isoformat()} sent {len(final)} jobs\n")
     # N's own sweep runs after David's email has gone out, then the page is rebuilt with both tabs.
-    mine = run_mine(cfg, now, False, notes)
+    my_problems: list[str] = []
+    mine = run_mine(cfg, now, False, my_problems)
     if mine is not None:
         site.render(archive, now, gid, mine=mine)
-    # Fail the workflow (GitHub emails you) if both sources broke.
-    return 1 if len(notes) >= 2 else 0
+    # Fail the workflow (GitHub emails you) if both of David's sources broke, or Audriana's sweep broke.
+    return 1 if len(notes) >= 2 or my_problems else 0
 
 
 if __name__ == "__main__":

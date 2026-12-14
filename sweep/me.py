@@ -298,12 +298,17 @@ def render_email(cfg: dict, items: list[dict], now: dt.datetime, tab_link: str) 
 
 
 def run(cfg: dict, now: dt.datetime, dry_run: bool, send) -> tuple[list[dict], dict, list[str]]:
-    """Returns (items, archive, notes). Saves the archive/log and sends Audriana's email unless dry_run."""
+    """Returns (items, archive, notes). Saves the archive/log and sends Audriana's email unless dry_run.
+    If every track search fails, nothing is sent or saved and the notes say so."""
     m = cfg["my_sweep"]
     today = now.date()
     archive = load_archive()
     log = SentLog(SENT, known(archive))
     found, notes = search(cfg, today, log)
+    if len(notes) == len(m["tracks"]):
+        # Every track search failed (e.g. the AI model is unavailable): send nothing rather than an empty report.
+        notes.append("All of Audriana's searches failed; no email sent and nothing logged this run.")
+        return [], archive, notes
     try:
         judged = judge(cfg, found)
     except Exception as e:

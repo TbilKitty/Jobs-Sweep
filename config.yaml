@@ -17,7 +17,7 @@ email:
 # Which AI does the state/local/nonprofit search: "openai" or "anthropic".
 # Put the matching key in the repo's secrets (OPENAI_API_KEY or ANTHROPIC_API_KEY).
 ai_provider: "openai"
-openai_model: "gpt-5"
+openai_model: "gpt-6.2-sol"   # gpt-5 was shut down by OpenAI on Dec 11, 2026
 anthropic_model: "claude-sonnet-4-5"
 
 min_salary: 95000          # top of posted range must be at least this
