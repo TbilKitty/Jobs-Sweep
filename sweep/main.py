@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import ai, me, site, usajobs
+from . import ai, lens, me, site, usajobs
 from .checks import SentLog, _parse_date, link_ok, rule_problems
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -124,6 +124,37 @@ def run_mine(cfg: dict, now: dt.datetime, dry_run: bool, problems: list[str]):
     return mine
 
 
+def run_lens(cfg: dict, archive: dict, mine: dict | None, today: dt.date, save: bool) -> None:
+    """Mission & Cover-Letter Lens for open cards in both tabs. Runs after both emails; never raises."""
+    lc = cfg.get("lens") or {}
+    if not lc.get("enabled"):
+        return
+    notes: list[str] = []
+    try:
+        cache = lens._load_cache()
+        age = int(lc.get("max_age_days", 45))
+        c = cfg["candidate"]
+        n = lens.fill(cfg, "david", c["name"], c["profile"], "CAREER DIRECTION\n" + c["fit_rule"],
+                      lens.open_david_cards(archive, today, age), cache, notes, int(lc.get("max_per_run", 20)))
+        print(f"Lens: {n} of David's cards")
+        if mine is not None and cfg.get("my_sweep"):
+            m = cfg["my_sweep"]
+            extra = ("CAREER DIRECTION\nFour tracks: " + ", ".join(t["label"] for t in m["tracks"].values())
+                     + ".\n" + m["location_rule"])
+            n = lens.fill(cfg, "audriana", m["name"], m["profile"], extra,
+                          lens.open_audriana_cards(mine, today, age), cache, notes, int(lc.get("max_per_run", 20)))
+            print(f"Lens: {n} of Audriana's cards")
+        if save:
+            lens._save_cache(cache)
+            site.ARCHIVE.write_text(json.dumps(archive, indent=2, ensure_ascii=False) + "\n")
+            if mine is not None:
+                me.ARCHIVE.write_text(json.dumps(mine, indent=2, ensure_ascii=False) + "\n")
+    except Exception as e:
+        notes.append(f"Lens step failed: {e}")
+    for n in notes:
+        print("NOTE (lens):", n)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -193,6 +224,7 @@ def main() -> int:
     if args.dry_run:
         gid = site.add_run(archive, final, today, save=False) if final else None
         mine = run_mine(cfg, now, True, [])
+        run_lens(cfg, archive, mine, today, save=False)
         site.render(archive, now, gid, out=out / "archive-preview.html", mine=mine)
         print("Dry run — nothing sent or saved. See out/email.html, out/my_email.html and out/archive-preview.html")
         return 0
@@ -205,8 +237,11 @@ def main() -> int:
     # N's own sweep runs after David's email has gone out, then the page is rebuilt with both tabs.
     my_problems: list[str] = []
     mine = run_mine(cfg, now, False, my_problems)
-    if mine is not None:
-        site.render(archive, now, gid, mine=mine)
+    # Both emails are out. Now add the Mission & Cover-Letter Lens to open cards in both tabs, and rebuild the page.
+    if mine is None:
+        mine = me.load_archive()
+    run_lens(cfg, archive, mine, today, save=True)
+    site.render(archive, now, gid, mine=mine)
     # Fail the workflow (GitHub emails you) if both of David's sources broke, or Audriana's sweep broke.
     return 1 if len(notes) >= 2 or my_problems else 0
 

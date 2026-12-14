@@ -64,6 +64,32 @@ article .applied-date{color:var(--maroon);font-weight:700}
 .tabs button{font:inherit;font-weight:700;cursor:pointer;padding:10px 16px;border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;background:#fff3cf;color:var(--muted);margin-bottom:-2px}
 .tabs button[aria-selected=true]{background:var(--paper);color:var(--maroon);border-bottom:2px solid var(--paper)}
 .tabs .count{font-weight:400;font-size:13px;margin-left:4px}
+/* ── Mission & Cover-Letter Lens (both tabs; each tab sets its own colours below) */
+.lens{--l-accent:var(--maroon);--l-ink:var(--ink);--l-muted:var(--muted);--l-bg:#fffaf0;--l-line:var(--line);--l-gold:#8a6410;
+  margin-top:10px;border:1px solid var(--l-line);border-radius:10px;background:var(--l-bg);font-size:13.5px}
+.lens > summary{cursor:pointer;list-style:none;padding:8px 11px;font-weight:700;color:var(--l-accent);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.lens > summary::-webkit-details-marker{display:none}
+.lens > summary::before{content:"▸";font-size:11px;transition:transform .15s}
+.lens[open] > summary::before{transform:rotate(90deg)}
+.lens .conf{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 7px;border-radius:6px;border:1px solid var(--l-line);color:var(--l-muted)}
+.lens .conf.officially-stated{color:#1f5f3a;border-color:#a7cbb2;background:#eef7f0}
+.lens .conf.reasonably-inferred{color:var(--l-gold);border-color:#e0c98f;background:#fbf3dc}
+.lens .conf.uncertain{color:#8a2f2f;border-color:#e2b4b4;background:#fbeeee}
+.lens .lens-body{padding:2px 12px 12px;color:var(--l-ink)}
+.lens h4{margin:12px 0 3px;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--l-muted)}
+.lens h4.for{color:var(--l-accent);border-top:1px solid var(--l-line);padding-top:10px;margin-top:12px}
+.lens p{margin:0;color:var(--l-ink);font-size:13.5px}
+.lens .thesis{font-style:italic;border-left:3px solid var(--l-accent);padding:4px 0 4px 9px;margin:2px 0}
+.lens ol{margin:2px 0 0;padding-left:20px}
+.lens li{margin:2px 0}
+.lens .concern{background:#fbf3dc;border-radius:6px;padding:6px 8px}
+.lens .avoid{color:#7c2d2d}
+.lens .src{display:flex;flex-direction:column;gap:2px}
+.lens .src a{font-size:12.5px;word-break:break-word}
+.lens-pending{margin-top:10px;font-size:12.5px;color:var(--muted);font-style:italic}
+#panel-mine .lens{--l-accent:#4a1d3f;--l-ink:#334155;--l-muted:#64748b;--l-bg:#fbf7ee;--l-line:#e4dccb;--l-gold:#7a5a12}
+#panel-mine .lens .thesis{border-left-color:#a8822e}
+#panel-mine .lens-pending{color:#64748b}
 /* ── Audriana's Opportunities: ivory / plum / muted gold / slate. Scoped to #panel-mine so David's tab is unchanged. */
 #tab-mine[aria-selected=true]{color:#4a1d3f;background:#fbf7ee;border-bottom-color:#fbf7ee}
 #panel-mine{--a-ivory:#fbf7ee;--a-paper:#fffdf8;--a-plum:#4a1d3f;--a-plum-2:#6b3a5c;--a-gold:#a8822e;--a-gold-bg:#f6ecd0;--a-slate:#334155;--a-muted:#64748b;--a-line:#e4dccb;
@@ -133,6 +159,23 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <button type="button" role="tab" id="tab-jobs" aria-controls="panel-jobs" aria-selected="true">David's Job Sweep</button>
 <button type="button" role="tab" id="tab-mine" aria-controls="panel-mine" aria-selected="false" tabindex="-1">{{ my_title }}<span class="count">({{ my_count }})</span></button>
 </div>
+{% macro lens_panel(card, who_name, pending) %}
+{% set L = card.lens %}
+{% if L %}<details class="lens"><summary>Mission &amp; Cover-Letter Lens <span class="conf {{ L.confidence|replace(' ', '-') }}" title="Confidence in this analysis">{{ L.confidence }}</span></summary><div class="lens-body">
+<h4>Official mission <span class="conf {{ L.mission_confidence|replace(' ', '-') }}">{{ L.mission_confidence }}</span></h4><p>{{ L.mission }}</p>
+<h4>Operating ethos</h4><p>{{ L.ethos }}</p>
+{% if L.office_role %}<h4>Office-specific role</h4><p>{{ L.office_role }}</p>{% endif %}
+<h4 class="for">For {{ who_name }}</h4>
+<h4>Candidate alignment</h4><p>{{ L.alignment }}</p>
+<h4>Cover-letter thesis</h4><p class="thesis">{{ L.thesis }}</p>
+<h4>Three points to emphasize</h4><ol>{% for pt in L.points %}<li>{{ pt }}</li>{% endfor %}</ol>
+{% if L.detail %}<h4>Employer-specific detail</h4><p>{{ L.detail }}{% if L.detail_url %} <a href="{{ L.detail_url }}" target="_blank" rel="noopener">source</a>{% endif %}</p>{% endif %}
+{% if L.concern %}<h4>Potential concern</h4><p class="concern">{{ L.concern }}</p>{% endif %}
+{% if L.avoid %}<h4>Avoid</h4><p class="avoid">{{ L.avoid }}</p>{% endif %}
+<h4>Sources</h4><div class="src">{% for src in L.sources %}<a href="{{ src.url }}" target="_blank" rel="noopener">{{ src.title or src.url }}</a>{% else %}<p>No official source found — treat as uncertain.</p>{% endfor %}</div>
+</div></details>
+{% elif pending %}<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>{% endif %}
+{% endmacro %}
 {% macro panel(pid, list, latest_id, noun) %}
 <div class="tools" hidden>
 <label class="search">Search listings <input type="search" class="q" placeholder="Title, employer, location, or keyword"></label>
@@ -150,6 +193,7 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · {{ j.status }}</p>
 {% if j.fit %}<p class="fit{% if j.stretch %} stretch{% endif %}"><strong>{{ 'Stretch' if j.stretch else 'Fit' }}:</strong> {{ j.fit }}</p>{% endif %}
 {% if j.note %}<p>{{ j.note }}</p>{% endif %}
+{{ lens_panel(j, david_name, j.url in lens_pending) }}
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 {% endfor %}</div></section>
@@ -209,6 +253,7 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>{{ i.student.coexist }}</dd>
 <dt>Leave / housing</dt><dd>{{ i.student.leave_housing }}</dd>{% endif %}
 </dl></details>
+{{ lens_panel(i, my_name, i.url in lens_pending) }}
 <p class="apply-link"><a href="{{ i.url }}" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>

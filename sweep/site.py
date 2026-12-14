@@ -71,7 +71,15 @@ def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: P
         from . import me
         mine = me.load_archive()
     my_runs = _my_runs(mine)
-    my_cfg = (yaml.safe_load((ROOT / "config.yaml").read_text()) or {}).get("my_sweep") or {}
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text()) or {}
+    my_cfg = cfg.get("my_sweep") or {}
+    # Open cards still waiting for their Mission & Cover-Letter Lens show a short "researching" note.
+    from . import lens
+    lens_pending: set[str] = set()
+    if (cfg.get("lens") or {}).get("enabled"):
+        age = int(cfg["lens"].get("max_age_days", 45))
+        lens_pending = {c["url"] for c in lens.open_david_cards(archive, now.date(), age) + lens.open_audriana_cards(mine, now.date(), age)
+                        if not c.get("lens")}
     sweeps = sorted((g for g in archive["groups"] if g.get("kind") == "sweep"), key=lambda g: g["date"], reverse=True)
     curated = [g for g in archive["groups"] if g.get("kind") != "sweep"]
     groups = [g for g in sweeps + curated if g["jobs"]]
@@ -83,7 +91,8 @@ def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: P
         my_count=sum(len(r["items"]) for r in my_runs),
         my_title=my_cfg.get("tab_title", "Audriana's Opportunities"),
         my_tracks=[(k, t["label"]) for k, t in (my_cfg.get("tracks") or {}).items()],
-        my_warn=my_cfg.get("deadline_warning_days", 14), latest_id=latest_id or (newest["id"] if newest else ""),
+        my_warn=my_cfg.get("deadline_warning_days", 14), lens_pending=lens_pending,
+        david_name=(cfg.get("candidate") or {}).get("name", "David"), my_name=my_cfg.get("name", "Audriana"), latest_id=latest_id or (newest["id"] if newest else ""),
         updated=f"{ap_date(now.date())}, {now.strftime('%-I:%M %p').lower().replace('am', 'a.m.').replace('pm', 'p.m.')} ET")
     out.parent.mkdir(exist_ok=True)
     out.write_text(html)

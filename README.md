@@ -25,6 +25,15 @@ Settings are under `my_sweep:` in `config.yaml`. It keeps its own log (`data/my_
 and is never combined, deduplicated, ranked or compared with David's results. Turn it off with `enabled: false`,
 or stop the email with `email: false`.
 
+## Mission & Cover-Letter Lens
+
+Every open job card in both tabs gets a collapsible **Mission & Cover-Letter Lens**: official mission, operating ethos,
+the office's role, and, written separately for each person, candidate alignment, a cover-letter thesis, three points,
+an employer-specific detail, the honest concern, what to avoid, official sources and a confidence label.
+Employer research is cached in `data/lens_research.json` and shared, so an employer reads the same in both tabs. The
+cover-letter advice is generated per person and never reused. It runs after both emails go out, up to `max_per_run`
+cards per person (settings under `lens:` in `config.yaml`), so older open cards are filled over the next few runs.
+
 ## One-time setup (about 20 minutes)
 
 1. **Create the repository.** On github.com, click **New repository**, name it `job-sweep`, choose **Private**, and click **Create**.

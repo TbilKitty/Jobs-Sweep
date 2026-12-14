@@ -20,6 +20,17 @@ ai_provider: "openai"
 openai_model: "gpt-6.2-sol"   # gpt-5 was shut down by OpenAI on Dec 11, 2026
 anthropic_model: "claude-sonnet-4-5"
 
+# Mission & Cover-Letter Lens on every open job card, in both tabs. Runs after both emails have gone out.
+# Employer research is shared (so an employer reads the same in both tabs); cover-letter advice is written
+# separately for each person. Each run fills up to max_per_run cards per person, newest first, so older open
+# cards are covered over the next few runs.
+lens:
+  enabled: true
+  max_per_run: 20        # per person
+  max_age_days: 45       # cards with no deadline count as open for this long after they were found
+  research_batch: 4      # jobs per web-research call
+  guidance_batch: 6      # jobs per guidance call
+
 min_salary: 95000          # top of posted range must be at least this
 max_posting_age_days: 21   # for "open until filled" postings
 

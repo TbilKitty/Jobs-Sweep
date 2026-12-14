@@ -64,6 +64,32 @@ article .applied-date{color:var(--maroon);font-weight:700}
 .tabs button{font:inherit;font-weight:700;cursor:pointer;padding:10px 16px;border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;background:#fff3cf;color:var(--muted);margin-bottom:-2px}
 .tabs button[aria-selected=true]{background:var(--paper);color:var(--maroon);border-bottom:2px solid var(--paper)}
 .tabs .count{font-weight:400;font-size:13px;margin-left:4px}
+/* ── Mission & Cover-Letter Lens (both tabs; each tab sets its own colours below) */
+.lens{--l-accent:var(--maroon);--l-ink:var(--ink);--l-muted:var(--muted);--l-bg:#fffaf0;--l-line:var(--line);--l-gold:#8a6410;
+  margin-top:10px;border:1px solid var(--l-line);border-radius:10px;background:var(--l-bg);font-size:13.5px}
+.lens > summary{cursor:pointer;list-style:none;padding:8px 11px;font-weight:700;color:var(--l-accent);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.lens > summary::-webkit-details-marker{display:none}
+.lens > summary::before{content:"▸";font-size:11px;transition:transform .15s}
+.lens[open] > summary::before{transform:rotate(90deg)}
+.lens .conf{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 7px;border-radius:6px;border:1px solid var(--l-line);color:var(--l-muted)}
+.lens .conf.officially-stated{color:#1f5f3a;border-color:#a7cbb2;background:#eef7f0}
+.lens .conf.reasonably-inferred{color:var(--l-gold);border-color:#e0c98f;background:#fbf3dc}
+.lens .conf.uncertain{color:#8a2f2f;border-color:#e2b4b4;background:#fbeeee}
+.lens .lens-body{padding:2px 12px 12px;color:var(--l-ink)}
+.lens h4{margin:12px 0 3px;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--l-muted)}
+.lens h4.for{color:var(--l-accent);border-top:1px solid var(--l-line);padding-top:10px;margin-top:12px}
+.lens p{margin:0;color:var(--l-ink);font-size:13.5px}
+.lens .thesis{font-style:italic;border-left:3px solid var(--l-accent);padding:4px 0 4px 9px;margin:2px 0}
+.lens ol{margin:2px 0 0;padding-left:20px}
+.lens li{margin:2px 0}
+.lens .concern{background:#fbf3dc;border-radius:6px;padding:6px 8px}
+.lens .avoid{color:#7c2d2d}
+.lens .src{display:flex;flex-direction:column;gap:2px}
+.lens .src a{font-size:12.5px;word-break:break-word}
+.lens-pending{margin-top:10px;font-size:12.5px;color:var(--muted);font-style:italic}
+#panel-mine .lens{--l-accent:#4a1d3f;--l-ink:#334155;--l-muted:#64748b;--l-bg:#fbf7ee;--l-line:#e4dccb;--l-gold:#7a5a12}
+#panel-mine .lens .thesis{border-left-color:#a8822e}
+#panel-mine .lens-pending{color:#64748b}
 /* ── Audriana's Opportunities: ivory / plum / muted gold / slate. Scoped to #panel-mine so David's tab is unchanged. */
 #tab-mine[aria-selected=true]{color:#4a1d3f;background:#fbf7ee;border-bottom-color:#fbf7ee}
 #panel-mine{--a-ivory:#fbf7ee;--a-paper:#fffdf8;--a-plum:#4a1d3f;--a-plum-2:#6b3a5c;--a-gold:#a8822e;--a-gold-bg:#f6ecd0;--a-slate:#334155;--a-muted:#64748b;--a-line:#e4dccb;
@@ -134,6 +160,7 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <button type="button" role="tab" id="tab-mine" aria-controls="panel-mine" aria-selected="false" tabindex="-1">Audriana&#39;s Opportunities<span class="count">(26)</span></button>
 </div>
 
+
 <div id="panel-jobs" class="panel" role="tabpanel" aria-labelledby="tab-jobs" data-store="job-sweep" data-noun="Job">
 
 <div class="tools" hidden>
@@ -152,6 +179,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/20/2026</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-15">
@@ -160,6 +191,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$143,913 – $187,093 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/15/2026</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -170,6 +205,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/15/2026</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2027-01-04">
@@ -178,6 +217,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$147,945 – $197,200 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 01/04/2027</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -188,6 +231,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/15/2026</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-23">
@@ -196,6 +243,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$121,785 – $158,322 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/23/2026</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -206,6 +257,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/22/2026</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-16">
@@ -214,6 +269,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$152,377 – $272,407 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/16/2026</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -224,6 +283,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/17/2026</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-17">
@@ -232,6 +295,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$169,279 – $197,200 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/17/2026</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -242,6 +309,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/16/2026</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-28">
@@ -251,6 +322,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/28/2026</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-17">
@@ -259,6 +334,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$169,279 – $197,200 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/17/2026</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -270,6 +349,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/16/2026</p>
 <p class="fit"><strong>Fit:</strong> Media relations aligns with his PR, press releases, executive updates, director-level communications leadership.</p>
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-21">
@@ -278,6 +361,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$147,945 – $197,200 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/21/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> Director-level marketing leadership, multi-channel campaigns; gap: federal GS-15 scale and large-team government experience.</p>
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -289,6 +376,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/18/2026</p>
 <p class="fit"><strong>Fit:</strong> Led media/PR, public engagement, events, and web content at RBFF and Conte’s; managed staff and budgets.</p>
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 </div></section>
@@ -299,6 +390,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 01/04/2027</p>
 <p class="fit"><strong>Fit:</strong> Retail and conventions leadership matches multi-location retail marketing, large events, budgets, and staff supervision experience.</p>
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-14">
@@ -307,6 +402,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$71,805.00 - $113,243.00 Annually</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/14/2026</p>
 <p class="fit"><strong>Fit:</strong> Supports communications operations and PIO duties; fits 10+ years PR/media, events, and government partnership experience.</p>
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -318,6 +417,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/07/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> Director-level comms leadership; PR/media and stakeholder engagement, but lacks federal/NASA science communications experience.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-07">
@@ -326,6 +429,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$106,437 – $172,980 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/07/2026</p>
 <p class="fit"><strong>Fit:</strong> Press releases, media relations, web content, leadership engagements; 16 years marketing/communications translating complex info.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -336,6 +443,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/16/2026</p>
 <p class="fit"><strong>Fit:</strong> PIO-level media and stakeholder communications; museum outreach parallels events, PR, newsletters, web content experience.</p>
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-03">
@@ -345,6 +456,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/03/2026</p>
 <p class="fit"><strong>Fit:</strong> Agency-wide comms, social, campaigns align with director experience in email/social, PR, community engagement.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-04">
@@ -353,6 +468,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$32.27 - $41.75/hour, with potential growth to $50.90/hour</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/04/2026</p>
 <p class="fit"><strong>Fit:</strong> Leads program communications; strategy, press materials, stakeholder updates match director experience and public-sector member communications.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -364,6 +483,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/15/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> Stakeholder engagement and communications background; gap: AML/financial crimes subject-matter depth and Treasury/federal experience.</p>
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-11">
@@ -373,6 +496,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/11/2026</p>
 <p class="fit"><strong>Fit:</strong> Public engagement lead experience: meetings, outreach, CRM; transportation/outdoor background (Conte’s, DC Bike Ride) aligns strongly.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-14">
@@ -381,6 +508,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$71,805.00 - $113,243.00 Annually</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/14/2026</p>
 <p class="fit"><strong>Fit:</strong> Directed communications ops: budgets, procurement, staffing coordination; transportation relevance; managed $800K spend and supervised staff.</p>
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -392,6 +523,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/08/2026</p>
 <p class="fit"><strong>Fit:</strong> Director-level marketing experience with e-commerce, product launches, Google Ads, email/CRM; manages major product portfolios</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-27">
@@ -400,6 +535,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$67,508.74 - $118,799.46 Annually</p>
 <p class="status"><strong>Recorded status</strong> · Closes 11/27/2026</p>
 <p class="fit"><strong>Fit:</strong> Alexandria-based marketing director; led community engagement, partnerships and public communications; transportation events experience (DC Bike Ride)</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -411,6 +550,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/08/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> Strong comms, digital, analytics; stretch for FCC data-domain specialization and OEA technical policy context.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-07">
@@ -419,6 +562,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$99,442.00 - $128,645.00/year (potential growth to $156,822.00/year)</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/07/2026</p>
 <p class="fit"><strong>Fit:</strong> Proven director leading strategic communications, media, digital, stakeholder engagement; aligns with public engagement leadership.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -429,6 +576,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/11/2026</p>
 <p class="fit"><strong>Fit:</strong> Led outreach, social, events; strong public communications background fits animal services engagement and resident education.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-11">
@@ -437,6 +588,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$64,296.44 - $113,149.40 Annually</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/11/2026</p>
 <p class="fit"><strong>Fit:</strong> Transportation/environment communications and outreach; DC-area experience, community engagement, events align with his background.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -448,6 +603,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/02/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> Public affairs GS‑14; strong media relations/press experience; lacks financial crimes subject-matter depth.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-02">
@@ -456,6 +615,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$143,913 – $187,093 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/02/2026</p>
 <p class="fit"><strong>Fit:</strong> Deputy comms leadership aligns; led teams, PR, digital, events, budgets at national brands.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -466,6 +629,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/25/2026</p>
 <p class="fit"><strong>Fit:</strong> Seasoned comms/marketing lead; email, web content, PR expertise matches GS‑13 health comms.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-30">
@@ -474,6 +641,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$102,415 – $187,093 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 11/30/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> Stakeholder engagement role; strong outreach/partnerships background; lacks financial crimes/industry policy experience.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -484,6 +655,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 12/11/2026</p>
 <p class="fit"><strong>Fit:</strong> Infrastructure comms; translates complex initiatives, public engagement, web/social, email; managed community messaging and events.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-20">
@@ -493,6 +668,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/20/2026</p>
 <p class="fit"><strong>Fit:</strong> Leads community engagement; events, CRM segmentation, stakeholder databases, public meetings align with resume.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -501,6 +680,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$67,600.00 - $108,160.00 Annually</p>
 <p class="status"><strong>Recorded status</strong> · Open until filled (posted 10/29/2026)</p>
 <p class="fit"><strong>Fit:</strong> PIO duties match: press releases, media events, social/web oversight, brand consistency, spokesperson experience.</p>
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -512,6 +695,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/30/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> Director-level comms, media/PR, stakeholder engagement; GS‑15 federal grade is a stretch.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-19">
@@ -520,6 +707,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$121,785 – $158,322 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 11/19/2026</p>
 <p class="fit"><strong>Fit:</strong> Director-level media/PR, stakeholder outreach, events; aligns with GS‑13 Public Affairs Specialist duties.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -530,6 +721,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/30/2026</p>
 <p class="fit"><strong>Fit:</strong> Web/content management, data workflows, CRM automation; aligns with digital platforms owner in sports/tourism.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-20">
@@ -539,6 +734,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/20/2026</p>
 <p class="fit"><strong>Fit:</strong> Media relations and PIO-style work; authored releases, managed crises, coordinated digital channels.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-12-01">
@@ -547,6 +746,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">Hiring Range: $130,000 - $145,000/annually</p>
 <p class="status"><strong>Recorded status</strong> · Closes 12/01/2026</p>
 <p class="fit"><strong>Fit:</strong> Director-level strategic communications, media liaison, plain-language content; led teams and complex programs across technical domains.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -558,6 +761,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Open until filled (posted 11/09/2026)</p>
 <p class="fit"><strong>Fit:</strong> 16 years comms; led media/PR, speeches, newsletters, social, events; managed editorial calendars and stakeholder engagement.</p>
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -566,6 +773,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$86,320.00 - $110,937.00 Annually</p>
 <p class="status"><strong>Recorded status</strong> · Open until filled (posted 11/09/2026)</p>
 <p class="fit"><strong>Fit:</strong> Outdoor recreation comms background; media relations, rapid response, integrated plans, public engagement; managed staff and budgets.</p>
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -576,6 +787,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/20/2026</p>
 <p class="fit"><strong>Fit:</strong> CRM-driven stakeholder communications, public meetings, accessible materials; transportation/cycling events and community outreach experience.</p>
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-12">
@@ -584,6 +799,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$132,000 - $150,000</p>
 <p class="status"><strong>Recorded status</strong> · Closes 11/12/2026</p>
 <p class="fit stretch"><strong>Stretch:</strong> No Medicaid/healthcare policy background; otherwise strong comms leadership, media relations, stakeholder engagement, supervision.</p>
+
+
+
+
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -595,6 +814,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · No deadline recorded</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -603,6 +826,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$120,000 - $150,000 + incentive</p>
 <p class="status"><strong>Recorded status</strong> · No deadline recorded</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -613,6 +840,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · No deadline recorded</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -621,6 +852,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$164,785 (fixed)</p>
 <p class="status"><strong>Recorded status</strong> · No deadline recorded</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -631,6 +866,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · No deadline recorded</p>
 
 <p>Original link opens the employer’s careers page.</p>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -639,6 +878,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="salary">$95,000 - $120,000</p>
 <p class="status"><strong>Recorded status</strong> · No deadline recorded</p>
 
+
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
 
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -649,6 +892,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · No deadline recorded</p>
 
 
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-19">
@@ -656,6 +903,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="employer">Patent and Trademark Office <span>· Alexandria, VA</span></p>
 <p class="salary">$121,785 – $158,322 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 11/19/2026</p>
+
+
+
+
 
 
 <p class="past" hidden>Listed deadline passed</p>
@@ -668,6 +919,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/16/2026</p>
 
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-17">
@@ -677,6 +932,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Closes 11/17/2026</p>
 
 
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-20">
@@ -684,6 +943,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="employer">National Gallery of Art <span>· Washington, DC</span></p>
 <p class="salary">$85,447 - $111,087 per year</p>
 <p class="status"><strong>Recorded status</strong> · Closes 11/20/2026</p>
+
+
+
+
 
 
 <p class="past" hidden>Listed deadline passed</p>
@@ -696,6 +959,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Listed open until filled</p>
 
 <p>Campaign strategy, CRM, analytics, and vendor leadership.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -705,6 +972,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Listed open, no close date posted</p>
 
 <p>Public-private partnerships and workforce development. Requires five years of related experience.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -714,6 +985,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Listed open until filled. Oct. 23 priority date passed.</p>
 
 <p>Media, digital content, and outreach. Confirm pay above $95,000.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -723,6 +998,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · No close date found</p>
 
 <p>Accepts sales or relationship management. Involves major-gift solicitation.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -732,6 +1011,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Open until filled</p>
 
 <p>Foundation partnerships and proposal strategy. Requires a track record of fund development.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 </div></section>
@@ -742,6 +1025,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · No close date found</p>
 
 <p>Leads communications and marketing for Innovation &amp; Commercial Partnerships. Original link is to DiversityJobs.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-16">
@@ -751,6 +1038,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Nov. 16, 2026</p>
 
 <p>Board communications, sponsorships, and events. Requires five years of related management.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 </div></section>
@@ -761,6 +1052,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Nov. 10, 2026 · 11:59 p.m. ET</p>
 
 <p>Requires a portfolio showing user or community research and communications design.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-10">
@@ -770,6 +1065,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Nov. 10, 2026 · 11:59 p.m. ET</p>
 
 <p>Nonprofit partnerships, outreach, and substantial grant oversight. Requires three years of supervision.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-15">
@@ -779,6 +1078,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Nov. 15, 2026 · 11:59 p.m. ET</p>
 
 <p>Requires direct experience closing five-figure gifts.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="2026-11-19">
@@ -788,6 +1091,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Nov. 19, 2026 · 11:59 p.m. ET</p>
 
 <p>Community partnerships and program oversight. Requires five years in community development.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -797,6 +1104,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Board lists Nov. 24. Notice says open until filled.</p>
 
 <p>Business attraction, retention, and redevelopment. Requires seven years of related experience.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 </div></section>
@@ -807,6 +1118,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · No deadline posted. Status unconfirmed.</p>
 
 <p>Media inquiries, talking points, and stakeholder communications. Original link is to LinkedIn.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -816,6 +1131,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · 2024 continuous posting. No Apply button found.</p>
 
 <p>Strong digital marketing fit. Confirm a current recruitment before preparing an application.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 </div></section>
@@ -826,6 +1145,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Continuous</p>
 
 <p>Budgets, staffing, business retention, and county partnerships.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -835,6 +1158,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Open until filled. Nov. 3 priority date passed.</p>
 
 <p>Business outreach, retention, and financing. Requires direct business-support experience.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -844,6 +1171,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Open until filled. Nov. 8 priority date passed.</p>
 
 <p>Events and community building overlap. Calls for higher-education experience.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -853,6 +1184,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Listed open until filled. Oct. 15 priority date passed.</p>
 
 <p>Fundraising and donor cultivation for the Do Good initiative.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -862,6 +1197,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Listed open until filled. Oct. 15 priority date passed.</p>
 
 <p>Personally solicits and closes principal gifts. Oversees donor strategy.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 <article data-deadline="">
@@ -871,6 +1210,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <p class="status"><strong>Recorded status</strong> · Open until filled</p>
 
 <p>Requires five years in planned giving or trust and estate law.</p>
+
+
+
+
 <p class="past" hidden>Listed deadline passed</p>
 </article>
 </div></section>
@@ -923,6 +1266,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>Offers direct exposure to vendor protests and countywide procurement policy alongside hands-on solicitation work.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.governmentjobs.com/careers/howardcounty/jobs/5564509-0/contract-analyst-administrative-analyst-i-county-administration-purchasing" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -947,6 +1294,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>Adds buyer-side solicitation drafting and exposure to Maryland’s procurement approval process, useful for future acquisition counsel or procurement policy work.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.jobapscloud.com/MD/sup/bulpreview.asp?R1=26&amp;R2=003003&amp;R3=0017&amp;b=" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -976,6 +1327,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — 40 hours per week would require leave or a break from full-time State employment.</dd>
 <dt>Leave / housing</dt><dd>State leave likely; temporary housing unlikely if her Maryland address is accepted and she can attend occasional events.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950751002" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1000,6 +1355,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>Moves her from responding to government solicitations to helping draft and evaluate them on the buyer side. Local disputes, audits, and compliance training build a foundation for procurement counsel work.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://baltimorecity.wd1.myworkdayjobs.com/en-US/External/job/Contract-Specialist--NCS----MONSE_R0019623" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1029,6 +1388,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>Maybe — eight hours a week is manageable in principle, but the DC hours and travel must fit around State work and classes.</dd>
 <dt>Leave / housing</dt><dd>Flex time or partial leave may be needed for on-site hours; temporary housing unlikely.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.justice.gov/legal-careers/job/law-student-volunteer-office-justice-programs-bureau-justice-assistance-bja-0" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1058,6 +1421,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>Maybe — only if the three office days and remaining hours can be arranged around State work and classes, with any required employer approval.</dd>
 <dt>Leave / housing</dt><dd>Partial leave or an adjusted State schedule may be needed; temporary housing is unlikely for a Baltimore-area candidate.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://mdagcareers.ttcportals.com/jobs/18268819-law-clerk-state-department-of-assessments-and-taxation-summer-2027" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1082,6 +1449,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>The strongest local route into legislative development: she would move from analyzing and testifying on state bills to helping shape and advance a municipal legislative agenda.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://baltimorecity.wd1.myworkdayjobs.com/en-US/external/job/City-Hall/Legislative-Officer--Operations-Assistant-III--NCS----Mayor-s-Office-of-Government-Relations_R0021196" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1106,6 +1477,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>The strongest match for hands-on Maryland bill amendments, fiscal-note review, and agency testimony. Compare total compensation and contract security before leaving a permanent State role.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://energy.maryland.gov/SiteAssets/Pages/InsideMEA/jobs/Legislative%20Affairs%20and%20Policy%20Manager%20(contractual).pdf" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1135,6 +1510,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>Maybe at the 16-hour minimum if the office and her State employer can accommodate the schedule; not realistic at full-time without leave.</dd>
 <dt>Leave / housing</dt><dd>Some leave or adjusted State hours likely; temporary housing depends on the number of days required in Washington.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://careers.employment.senate.gov/job/spring-2027-law-clerk-washington-dc-washington-district-of-columbia-1355" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1164,6 +1543,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>Maybe — only if the employer confirms workable hours and OPD approves the arrangement; on-site hours and travel may make leave necessary.</dd>
 <dt>Leave / housing</dt><dd>Some leave or flex time likely; temporary housing depends on how many DC office days are required.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.justice.gov/legal-careers/job/law-student-volunteer-38" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1193,6 +1576,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — the full-time summer commitment and required presence in the DC area would conflict with continued full-time State work and make a full course load impractical.</dd>
 <dt>Leave / housing</dt><dd>State leave would likely be needed. The program expects interns to live in the DC area; temporary housing may be necessary and is not provided. ([pgpf.org](https://www.pgpf.org/programs-and-projects/engaging-young-americans/fiscal-internship/?utm_source=openai))</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.pgpf.org/programs-and-projects/engaging-young-americans/fiscal-internship/" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1222,6 +1609,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>Maybe — depends on hours, worksite expectations, school scheduling, and approval from her State employer.</dd>
 <dt>Leave / housing</dt><dd>Leave may be needed if hours overlap; temporary housing is optional if the summer commute is manageable.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.transportation.gov/mission/administrations/general-counsel/jobs-internships" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1251,6 +1642,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — the onsite 35-hour minimum conflicts with maintaining full-time State work and a full course load.</dd>
 <dt>Leave / housing</dt><dd>Leave likely required; temporary DC-area housing optional if the daily summer commute is manageable.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.justice.gov/legal-careers/job/law-student-volunteer-civil-division-commercial-litigation-branch-fraud-section" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1280,6 +1675,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — 30–40 onsite hours per week plus the commute would conflict with full-time State employment and make a full course load impractical.</dd>
 <dt>Leave / housing</dt><dd>State leave would likely be needed. Temporary DC housing is optional if the summer commute is manageable.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.justice.gov/legal-careers/job/law-student-volunteer-civil-division-tax-litigation-branch-trial-and-appellate" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1309,6 +1708,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — the full-time placement would require release from her normal State work schedule.</dd>
 <dt>Leave / housing</dt><dd>State leave or reduced hours likely; temporary housing unlikely.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://mdagcareers.ttcportals.com/jobs/18330014-law-clerk-maryland-department-of-health-summer-2027" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1338,6 +1741,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — a separate full-time clerkship is unlikely to fit alongside full-time State work and a full course load.</dd>
 <dt>Leave / housing</dt><dd>Leave or reduced State hours likely needed; temporary housing unlikely.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://mdagcareers.ttcportals.com/jobs/18163927-law-clerk-office-of-the-general-counsel-summer-2027" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1367,6 +1774,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — a second full-time role is not realistic alongside full-time State employment and a full course load.</dd>
 <dt>Leave / housing</dt><dd>State leave or reduced hours likely; temporary housing unlikely.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://mdagcareers.ttcportals.com/jobs/18287555-law-clerk-office-of-equity-policy-and-engagement-summer-2027" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1396,6 +1807,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>Maybe — plausible only with approved flexibility or leave from State work, especially if most internship hours fall on weekdays.</dd>
 <dt>Leave / housing</dt><dd>Some State leave or reduced hours likely. No temporary housing expected for Baltimore; assess the commute if placed on Capitol Hill.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://oampluspublic.senate.gov/public/login/1ee6a5db-3b02-4b96-bc01-b97612a96f39" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1425,6 +1840,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — the 40-hour minimum is incompatible with a separate full-time job and a full course load.</dd>
 <dt>Leave / housing</dt><dd>Leave from State employment likely needed; temporary housing optional if the Washington commute is manageable.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.justice.gov/legal-careers/job/unpaid-law-student-volunteer-summer-national-courts-section" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1449,6 +1868,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>Builds practical FAR/DFARS and OCI experience while letting her remain in Maryland. The role supports negotiations and administration rather than serving as counsel.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://jobs.saic.com/jobs/18569046-contracts-analyst" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1473,6 +1896,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>Builds hands-on experience implementing civil-rights statutes and seeing where enforcement procedures succeed or fail. Better preparation for regulatory implementation than for tax or procurement policy.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.jobapscloud.com/MD/sup/bulpreview.asp?R1=26&amp;R2=001741&amp;R3=0003&amp;b=" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1502,6 +1929,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — the committee&#39;s full-time daytime schedule conflicts with full-time State work, and in-session hours could affect evening class attendance.</dd>
 <dt>Leave / housing</dt><dd>State leave likely; temporary Washington-area housing may be useful if daily travel would interfere with classes.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://careers.employment.senate.gov/job/spring-2027-legislative-internship-surface-transportation-paid-washington-district-of-columbia-1448" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1531,6 +1962,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No under her current schedule — even the 24-hour onsite minimum would likely require reduced State hours or leave, as well as coordination with the law school.</dd>
 <dt>Leave / housing</dt><dd>Leave or a reduced State schedule likely; temporary housing optional depending on onsite days and commute.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://oig.hhs.gov/documents/careers/11993/2027_Summer_OIG_Health_Care_Fraud_and_Abuse_Legal_Internship_Announcement.pdf" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1560,6 +1995,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>With State job</dt><dd>No — the five-day hybrid schedule still conflicts with maintaining a separate full-time job and full course load.</dd>
 <dt>Leave / housing</dt><dd>Leave or reduced State hours likely needed; temporary housing probably unnecessary.</dd>
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://mdagcareers.ttcportals.com/jobs/18330015-law-clerk-transactional-department-of-housing-and-community-development-summer-2027" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1584,6 +2023,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>Direct responsibility for federal revenue proposals, policy publications, and congressional engagement makes the three-day DC commute worth considering if it fits her evening class schedule. The role builds a federal tax-policy career rather than transactional tax practice. ([thirdway.recruitee.com](https://thirdway.recruitee.com/o/senior-policy-advisor-tax-and-fiscal-policy?utm_source=openai))</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://thirdway.recruitee.com/o/senior-policy-advisor-tax-and-fiscal-policy" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
@@ -1608,6 +2051,10 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <dt>Career value</dt><dd>The lower pay and recurring DC commute are tradeoffs, but evaluating live federal tax and spending proposals under the Director of Federal Tax Policy is unusually direct preparation for a legislative tax or fiscal policy career.</dd>
 
 </dl></details>
+
+
+<p class="lens-pending">Mission &amp; Cover-Letter Lens: researching — added in an upcoming sweep.</p>
+
 <p class="apply-link"><a href="https://www.cbpp.org/careers/research-assistant-or-research-associate-federal-fiscal-policy-0" target="_blank" rel="noopener">Apply directly →</a></p>
 <p class="past" hidden>Listed deadline passed</p>
 </article>
