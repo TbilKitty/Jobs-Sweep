@@ -913,7 +913,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-20",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "The Defense Information Systems Agency provides, operates, and secures shared information technology and communications so U.S. military forces, national leaders, and mission partners can carry out operations worldwide. ([media.defense.gov](https://media.defense.gov/2023/Oct/02/2003312499/-1/-1/0/STRATEGIC_CYBERSPACE_OPERATIONS_GUIDE.PDF?utm_source=openai#page=142))",
+            "ethos": "DISA treats continuity and security as core requirements for shared military infrastructure. Its FY 2025–2029 strategy calls for a resilient, redundant network backbone and sets a target for DISA’s portion of the defense network to meet the department’s zero-trust reference architecture by the fourth quarter of FY 2027. ([disa.mil](https://www.disa.mil/-/media/Files/DISA/About/DISA-Next-Strategy-2025-2029.ashx#page=6))",
+            "office_role": "The posting places this job at Cyber Defense Command headquarters, a U.S. Cyber Command component that coordinates the operation and defense of the department’s global network. The strategic engagements function supports that mission by coordinating work with government, industry, and foreign partners, briefing leadership, and evaluating whether engagements meet command goals. ([dcdc.mil](https://www.dcdc.mil/About-Us/?utm_source=openai))",
+            "alignment": "Rodgers’s member communications, event registration, and executive updates are relevant to the coordination and briefing side of DISA’s strategic engagements work. The connection to DISA’s mission is through supporting partner engagements, not through experience operating or defending military networks.",
+            "thesis": "If he meets the GS-13 specialized-experience requirement, Rodgers can make a case based on coordinating engagements, preparing leadership updates, and using data to improve outreach.",
+            "points": [
+              "Supported NRECA member communications and registration for 12 courses and six major events.",
+              "Prepared board and executive updates and worked on a 50-state annual conference at the Recreational Boating & Fishing Foundation.",
+              "Managed an $800,000 TV and Google Ads budget at Nielsen, with 8x return on ad spend reported for Google Ads."
+            ],
+            "detail": "Reference the command’s use of performance measures and lessons from past engagements; use the Google Ads result to demonstrate measurement discipline, not as evidence that he has evaluated government or international engagements.",
+            "detail_url": "https://www.usajobs.gov/job/896158400",
+            "concern": "The record does not show defense, interagency, or foreign-partner engagement. Read the specialized-experience criteria before investing time: pursue the role only if the posting accepts his type of engagement work and the day-to-day responsibilities fit his outreach direction.",
+            "avoid": "Do not present CRM or digital marketing as cyber-defense experience, or equate advertising return with command readiness or strategic engagement effectiveness.",
+            "sources": [
+              {
+                "title": "DISA Next Strategy, FY 2025–2029",
+                "url": "https://www.disa.mil/-/media/Files/DISA/About/DISA-Next-Strategy-2025-2029.ashx"
+              },
+              {
+                "title": "Strategic Cyberspace Operations Guide — DISA mission",
+                "url": "https://media.defense.gov/2023/Oct/02/2003312499/-1/-1/0/STRATEGIC_CYBERSPACE_OPERATIONS_GUIDE.PDF#page=142"
+              },
+              {
+                "title": "Cyber Defense Command — Mission and Vision",
+                "url": "https://www.dcdc.mil/About-Us/Mission-and-Vision/"
+              },
+              {
+                "title": "U.S. Cyber Command — Components and the DCDC–DISA leadership relationship",
+                "url": "https://www.cybercom.mil/Components.aspx"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$121,785 - $158,322 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of the advertised GG-13 salary range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "11:59 pm Eastern Time",
+              "materials": "Submit a résumé of no more than two pages with job titles, duties, month/year dates, and weekly hours. Complete the initial eligibility questionnaire and any applicable assessment questionnaire; submit transcripts, SF-50, veterans’ preference documentation, or priority-placement forms as applicable. ([usajobs.gov](https://www.usajobs.gov/job/896158400))",
+              "likely_start": 121785,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the announcement’s hiring path, any citizenship or clearance conditions, and whether his documented duties meet GS-13 specialized experience.",
+            "completable": "Yes — if still open and federal résumé details are ready.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Strategic Security Policy Advisor, GS-14",
@@ -926,7 +980,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-15",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "ODNI leads and integrates the U.S. Intelligence Community so the President and other national security decision-makers receive timely, accurate, and objective intelligence. It also sets community-wide priorities and oversees the National Intelligence Program. ([archive.dni.gov](https://archive.dni.gov/index.php/who-we-are/organizations?utm_source=openai))",
+            "ethos": "ODNI’s mandate emphasizes analysis independent of political considerations and coordination across agencies. Its ODNI 2.0 restructuring put those priorities into practice by directing the office to consolidate duplicative functions and focus on intelligence integration, strategic guidance, and oversight. ([uscode.house.gov](https://uscode.house.gov/us/usc/t50/s3024/?utm_source=openai))",
+            "office_role": "The National Counterintelligence and Security Center’s Security Directorate supports the DNI’s government-wide role as Security Executive Agent by developing personnel security policy and standards and advancing clearance reform. The advisor turns those responsibilities into long-term policy and tracks the directorate’s responses to congressional directives.",
+            "alignment": "Rodgers’s executive updates and workflow rollout experience offer limited overlap with the Security Directorate’s briefing and implementation work. They do not establish alignment with ODNI’s core intelligence mission or the office’s responsibility for government-wide personnel-security policy.",
+            "thesis": "Rodgers offers transferable executive communications and workflow experience, but his record does not support a hiring case for a GS-14 personnel-security policy advisor.",
+            "points": [
+              "Prepared board and executive updates at the Recreational Boating & Fishing Foundation.",
+              "Led a CRM migration and lifecycle automation rollout at Nielsen.",
+              "Handled database segmentation and web and data workflows in his consulting practice."
+            ],
+            "detail": "Use Executive Order 13467 as a fit check: it identifies government-wide investigations and adjudications as central to the office’s work, not incidental duties that communications experience can substitute for.",
+            "detail_url": "https://archive.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent",
+            "concern": "The profile does not show personnel vetting, clearance reform, policy development, or management of congressional directives. Skip this role in favor of communications or public engagement roles; if he applies, he must write all four essays without AI or consultant assistance.",
+            "avoid": "Do not analogize CRM records to clearance adjudication or board updates to congressional briefings.",
+            "sources": [
+              {
+                "title": "ODNI Organization",
+                "url": "https://archive.dni.gov/index.php/who-we-are/organizations"
+              },
+              {
+                "title": "50 U.S.C. § 3024 — Responsibilities and authorities of the Director of National Intelligence",
+                "url": "https://uscode.house.gov/us/usc/t50/s3024/"
+              },
+              {
+                "title": "ODNI 2.0 launch announcement",
+                "url": "https://archive.dni.gov/index.php/newsroom/press-releases/press-releases-2025/4100-pr-24-25"
+              },
+              {
+                "title": "NCSC — Security Executive Agent",
+                "url": "https://archive.dni.gov/index.php/ncsc-how-we-work/ncsc-security-executive-agent"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$143,913 - $187,093 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted GS-14 minimum; transfer pay may differ",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Resume of no more than two pages; narrative cover letter; four self-written essay responses, each no more than 200 words, without AI or consultant assistance; and, for federal employees, the most recent official SF-50 dated within 52 weeks of closing. Reference 27-13128205-DNI/NCSC on each document and submit attachments in Word or PDF.",
+              "likely_start": 143913,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm who may apply, any citizenship and clearance conditions, and the exact GS-14 specialized-experience requirement; the profile does not establish qualifying policy experience.",
+            "completable": "Tight — if still open, four unaided essays plus a letter and federal résumé.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Group Chief, GS-15",
@@ -939,7 +1047,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-15",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "ODNI leads and integrates the U.S. Intelligence Community so the President and other national security decision-makers receive timely, accurate, and objective intelligence. It also sets community-wide priorities and oversees the National Intelligence Program. ([archive.dni.gov](https://archive.dni.gov/index.php/who-we-are/organizations?utm_source=openai))",
+            "ethos": "ODNI’s mandate emphasizes analysis independent of political considerations and coordination across agencies. Its ODNI 2.0 restructuring put those priorities into practice by directing the office to consolidate duplicative functions and focus on intelligence integration, strategic guidance, and oversight. ([uscode.house.gov](https://uscode.house.gov/us/usc/t50/s3024/?utm_source=openai))",
+            "office_role": "The Office of Legislative Affairs is ODNI’s principal liaison to Congress and coordinates the briefings, testimony, and reports that support congressional oversight. The Group Chief leads the staff responsible for that work and develops ODNI’s legislative strategy on Intelligence Community policy and budget needs.",
+            "alignment": "Rodgers has supervised staff and prepared materials for executives and a board, which overlaps with the mechanics of producing leadership briefings. ODNI’s Office of Legislative Affairs uses those briefings to support congressional oversight, a function his record does not show.",
+            "thesis": "Rodgers’s management and executive writing experience supports a communications leadership candidacy, not this GS-15 legislative strategy role.",
+            "points": [
+              "Supervised marketing and communications staff at Nielsen.",
+              "Prepared board and executive updates at the Recreational Boating & Fishing Foundation.",
+              "Wrote press releases, newsletters, and web content at the foundation."
+            ],
+            "detail": "Use 50 U.S.C. § 3092 as the reason to screen out the role: the statutory duty to keep congressional intelligence committees informed makes congressional reporting central to the job rather than a different audience for ordinary communications.",
+            "detail_url": "https://uscode.house.gov/us/usc/t50/s3092/",
+            "concern": "He has no legislative or lobbying track record, and this job leads congressional liaison and legislative strategy rather than communications or outreach. Do not pursue it; if he applies despite the mismatch, he must write all four essays without AI or consultant assistance.",
+            "avoid": "Do not equate board reporting, media relations, or sponsor relationships with congressional testimony, committee relationships, or legislative strategy.",
+            "sources": [
+              {
+                "title": "ODNI Organization",
+                "url": "https://archive.dni.gov/index.php/who-we-are/organizations"
+              },
+              {
+                "title": "50 U.S.C. § 3024 — Responsibilities and authorities of the Director of National Intelligence",
+                "url": "https://uscode.house.gov/us/usc/t50/s3024/"
+              },
+              {
+                "title": "ODNI 2.0 launch announcement",
+                "url": "https://archive.dni.gov/index.php/newsroom/press-releases/press-releases-2025/4100-pr-24-25"
+              },
+              {
+                "title": "ODNI Accountability — Legislative Branch",
+                "url": "https://archive.dni.gov/index.php/how-we-work/accountability"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,279 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted GS-15 minimum; transfer pay may differ",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Resume of no more than two pages; narrative cover letter; four self-written essay responses, each no more than 200 words, without AI or consultant assistance; and, for federal employees, the most recent official SF-50 dated within 52 weeks of closing. Reference 27-13128709-DNI-OLA-OLA on each document and submit attachments in Word or PDF.",
+              "likely_start": 169279,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm the hiring path, any citizenship and clearance conditions, and required GS-15 specialized experience; the profile does not establish qualifying legislative affairs experience.",
+            "completable": "Tight — if still open, four unaided essays plus a letter and federal résumé.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "PROGRAM SPECIALIST, GS-15",
@@ -952,7 +1114,57 @@
           "stretch": false,
           "note": "",
           "deadline": "2027-01-04",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "DCSA helps ensure that the federal workforce and cleared contractors can be trusted and that the government’s technologies, services, and supply chains are protected. It does this through personnel vetting, engagement with cleared industry, security training, and counterintelligence and insider-threat support.",
+            "ethos": "DCSA’s 2025–2030 Strategic Plan calls for integrating security services across the agency and using data to track the quality, cost, and timeliness of personnel and facility vetting. Its FY26–FY28 execution plan makes service delivery measurable through executive escalation channels and a customer-satisfaction dashboard.",
+            "office_role": "The Office of Customer Success gives federal agencies and cleared industry a point of contact for security services that span multiple DCSA components. The Customer Executive owns assigned accounts, coordinates onboarding and technical support, and resolves service-delivery problems across those components.",
+            "alignment": "Rodgers’s CRM migration and member-facing work are relevant to how DCSA’s Office of Customer Success organizes customer needs and coordinates follow-through. That is a connection to the office’s service-delivery approach, not experience in vetting or serving cleared industry.",
+            "thesis": "Rodgers’s CRM and member engagement work is relevant to customer operations, but it does not establish the account ownership or security service-delivery experience needed to make a strong GS-15 case.",
+            "points": [
+              "Led Nielsen’s CRM migration and implemented lifecycle automation.",
+              "Supported NRECA member communications, registration, and database segmentation.",
+              "Directed marketing for 21 Conte’s Bike Shop locations and two e-commerce sites."
+            ],
+            "detail": "Reference the FY26–FY28 execution plan’s CRM capability for turning customer needs into agency requirements; connect it to his experience leading a migration, without claiming that he designed an enterprise requirements process.",
+            "detail_url": "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf#page=3",
+            "concern": "The role owns accounts and coordinates onboarding, technical support, and service recovery across security components. His record does not establish that scope, and this GS-15 job is not squarely communications or outreach, so deprioritize it.",
+            "avoid": "Do not frame multi-location marketing as federal account ownership or a CRM rollout as responsibility for security service delivery.",
+            "sources": [
+              {
+                "title": "DCSA 2025–2030 Strategic Plan",
+                "url": "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%202025-2030%20Strategic%20Plan%20Rev%201.pdf"
+              },
+              {
+                "title": "DCSA Strategic Execution Plan, FY26–FY28",
+                "url": "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA%20Strategic%20Execution%20Plan.pdf"
+              },
+              {
+                "title": "DCSA agency mission fact sheet",
+                "url": "https://www.dcsa.mil/Portals/128/Documents/about/err/DCSA-Fact%20Sheet_Jan2025_vFinal.pdf#page=1"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$147,945 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lowest posted GG-15 rate across locations; locality determines pay",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Resume of no more than two pages with employment dates, schedule, weekly hours, and duties; completed online screening and assessment questionnaire; and proof of eligibility for the hiring authority claimed. Current and former civilian federal employees must submit their latest SF-50 or equivalent personnel record. Applicants claiming veterans’ eligibility must provide applicable discharge and preference documents, such as DD-214, SF-15 and a VA letter, or certification of expected discharge.",
+              "likely_start": 147945,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm an applicable hiring authority, any citizenship or clearance conditions, and whether his documented experience meets the GS-15 specialized-experience criteria.",
+            "completable": "Yes — if still open and hiring-authority documentation is ready.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Director (Digital Transformation), MC-301-3A, GS-15",
@@ -965,7 +1177,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-15",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "MCC uses time-limited U.S. foreign assistance grants to reduce poverty through economic growth in selected developing countries. It partners with countries that demonstrate sound governance, economic freedom, and investment in their people.",
+            "ethos": "MCC uses public policy indicators to select partners, then works with them to identify what most limits growth and lets local entities lead implementation. It tracks results against measurable targets and uses independent evaluations to test what worked and inform future investments.",
+            "office_role": "Within the Department of Compact Operations, the Energy and Digital Economy Practice Group helps country teams design and oversee digital investments that support economic growth. The director advises on standalone projects and digital components of other investments, including connectivity, digital identity, payments, and data exchange, and looks for ways to coordinate them with energy projects.",
+            "alignment": "Rodgers’s online marketplace launch and CRM migration show experience putting customer-facing digital tools into use. That is relevant to implementation in a limited sense, but it does not establish experience with MCC’s poverty-reduction mission or the practice group’s digital infrastructure investments.",
+            "thesis": "Rodgers can show that he has led digital adoption in marketing settings, but that record does not support a GS-15 case for directing international digital economy investments.",
+            "points": [
+              "Launched an online marketplace at Conte’s Bike Shop.",
+              "Led a CRM migration with lifecycle automation at Nielsen.",
+              "Supported web and data workflows in his marketing and communications consulting practice."
+            ],
+            "detail": "Use MCC’s FY 2027 budget justification, specifically its priority of building trusted digital and data infrastructure, to distinguish the practice group’s investment work from the customer-facing digital platforms Rodgers has managed.",
+            "detail_url": "https://www.mcc.gov/resources/doc/cbj-fy2027/",
+            "concern": "The record does not show international development, digital infrastructure investment design, or contractor oversight as a contracting officer’s representative. Skip this role: despite the title, it is not a digital communications position.",
+            "avoid": "Do not describe CRM, e-commerce, or marketing automation as national digital infrastructure, foreign-assistance delivery, or federal acquisition experience.",
+            "sources": [
+              {
+                "title": "About MCC",
+                "url": "https://www.mcc.gov/about/"
+              },
+              {
+                "title": "Policy for Monitoring and Evaluation of Compact and Threshold Programs",
+                "url": "https://www.mcc.gov/resources/doc/policy-for-monitoring-and-evaluation/"
+              },
+              {
+                "title": "Department of Compact Operations",
+                "url": "https://www.mcc.gov/about/org-unit/dept-dco/"
+              },
+              {
+                "title": "MCC Congressional Budget Justification for FY 2027",
+                "url": "https://www.mcc.gov/resources/doc/cbj-fy2027/"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,286 - $218,089 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted MCC pay band 3A minimum; no separate starting range stated",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Resume of no more than two pages and completed occupational questionnaire. As applicable, submit CTAP/ICTAP proof with the latest rated performance appraisal and qualifying notice; veterans’ preference or special-appointment documentation; an SF-50 and appointment statement for current or former political appointees; and transcripts if education is required or used to qualify. Unofficial transcripts are accepted at application; official transcripts are required before appointment if selected.",
+              "likely_start": 169286,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the hiring path and GS-15 specialized-experience criteria; the profile does not establish qualifying digital investment or development experience.",
+            "completable": "Yes — if still open and the federal résumé is ready.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "PROGRAM ANALYST, GS-13",
@@ -978,7 +1244,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-23",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "The Marine Corps organizes, trains, and equips expeditionary forces to operate with the Navy, including forces that can secure or defend forward naval bases and carry out land operations in support of naval campaigns. ([uscode.house.gov](https://uscode.house.gov/us/usc/t10/subtitleC.html))",
+            "ethos": "The Corps treats preventing avoidable losses as part of maintaining readiness. Its 2025 reorganization brought safety and analytics into one directorate to use data and early intervention to prevent fatalities, reduce losses, and improve safety on and off duty. ([marines.mil](https://www.marines.mil/News/Messages/Messages-Display/Article/4311346/establishment-of-the-risk-management-directorate-rmd/?utm_source=openai))",
+            "office_role": "The flyer does not name the division, but its duties and a separate official announcement with the same application contact point to the Division of Analytics & Performance Optimization within the Risk Management Directorate. The division combines analytics and cross-functional research to inform senior leaders; this analyst would track and share research in progress and evaluate whether programs meet their goals. ([usajobs.gov](https://www.usajobs.gov/job/895695500))",
+            "alignment": "David Rodgers’s closest connection to the Risk Management Directorate is his experience using campaign performance data and preparing updates for executives and board members. That translates to communicating findings to decision-makers, not to conducting safety research or evaluating readiness programs.",
+            "thesis": "If Rodgers can document the required specialized experience, his case is that he can organize work across teams, track results, and communicate them clearly to senior leaders.",
+            "points": [
+              "Managed Nielsen Automotive Group’s $800K TV and Google Ads budget; the marketing work recorded 8x ROAS.",
+              "Managed a CRM migration with lifecycle automation at Nielsen Automotive Group.",
+              "Prepared board and executive updates at the Recreational Boating & Fishing Foundation."
+            ],
+            "detail": "Reference [MARADMIN 446/25](https://www.marines.mil/News/Messages/Messages-Display/Article/4311346/establishment-of-the-risk-management-directorate-rmd/), which put safety and analytics in distinct divisions within one directorate. Use it to explain why communicating research findings matters to prevention, without claiming the flyer confirms the division assignment.",
+            "detail_url": "https://www.marines.mil/News/Messages/Messages-Display/Article/4311346/establishment-of-the-risk-management-directorate-rmd/",
+            "concern": "This is a program-analysis role, not public affairs. The résumé supports campaign measurement and executive reporting but does not establish research evaluation or safety analytics; apply only if his actual duties satisfy the flyer’s specialized-experience standard.",
+            "avoid": "Equating ROAS with safety-program effectiveness or claiming military readiness, mishap prevention, or research credentials.",
+            "sources": [
+              {
+                "title": "10 U.S.C. § 8063 — United States Marine Corps: composition and functions",
+                "url": "https://uscode.house.gov/us/usc/t10/subtitleC.html"
+              },
+              {
+                "title": "Marine Corps Force Design",
+                "url": "https://www.marines.mil/Force-Design/"
+              },
+              {
+                "title": "MARADMIN 446/25 — Establishment of the Risk Management Directorate",
+                "url": "https://www.marines.mil/News/Messages/Messages-Display/Article/4311346/establishment-of-the-risk-management-directorate-rmd/"
+              },
+              {
+                "title": "Headquarters Marine Corps — Division of Analytics & Performance Optimization",
+                "url": "https://www.hqmc.marines.mil/Agencies/Risk-Management-Directorate/Division-of-Analytics-and-Performance-Optimization/"
+              }
+            ],
+            "mission_confidence": "reasonably inferred",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$121,785 - $158,322 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of posted GS-13 range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "",
+              "materials": "Email a resume of no more than two pages and any applicable supporting documents to jeremy.fesi@usmc.mil. Include proof of claimed credentials or education, veterans' preference documentation if claimed, and a signed statement of service if on active duty. The position allows only discretionary, situational telework; HR reviews applications as vacancies arise, not necessarily as received. ([usajobs.gov](https://www.usajobs.gov/job/895695500))",
+              "likely_start": 121785,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the flyer’s hiring eligibility and GS-13 specialized-experience criteria; determine whether documented duties meet them and include any required supporting records.",
+            "completable": "Yes — a two-page résumé and email packet are manageable if the required records are in hand before December 23.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "International Trade Analyst, GS-15",
@@ -991,7 +1311,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-22",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "The U.S. International Trade Commission decides cases involving alleged import injury or infringement of U.S. intellectual property rights. It also gives the President and Congress independent analysis of trade, tariffs, and competitiveness and maintains the Harmonized Tariff Schedule of the United States. ([usitc.gov](https://www.usitc.gov/press_room/about_usitc.htm))",
+            "ethos": "The Commission prioritizes impartial findings that can withstand public and judicial scrutiny. Its strategic plan calls for transparent proceedings, due process, and public access to supporting data where disclosure is permitted. ([usitc.gov](https://www.usitc.gov/documents/usitc_strategic_plan_2026-2030.pdf))",
+            "office_role": "The Office of Industry and Competitiveness Analysis gives policymakers qualitative and quantitative analysis of how trade rules and market conditions affect U.S. goods and services industries. The GS-15 analyst would lead research on issues that cut across industries and represent the government in interagency discussions and trade negotiations. ([usitc.gov](https://www.usitc.gov/offices/industries))",
+            "alignment": "Rodgers’s web-content and communications work aligns with the Commission’s effort to make public information easier to use. It does not establish alignment with the core assignment: independent trade research, cross-industry analysis, and interagency representation.",
+            "thesis": "Rodgers can make complex information accessible to public and executive audiences, but that strength is a case for a Commission communications role, not this GS-15 trade analyst position.",
+            "points": [
+              "Produced web content for TakeMeFishing.org at the Recreational Boating & Fishing Foundation.",
+              "Prepared executive and board updates at the foundation.",
+              "Handled NRECA member communications and supported database segmentation and web/data workflows as a consultant."
+            ],
+            "detail": "Reference the Office of Industry and Competitiveness Analysis’s enhanced interactive graphics for Trade Shifts 2024 as a concrete example of making trade findings usable. Connect it to Rodgers’s public web-content experience, not to authorship of trade analysis.",
+            "detail_url": "https://www.usitc.gov/documents/usitc_fy_2026-2027_app_fy_2025_apr.pdf#page=16",
+            "concern": "Skip this role: the profile does not show trade-policy research, trade negotiations, or leadership of cross-industry analysis, and the GS-15 role is not centered on communications or outreach.",
+            "avoid": "Presenting automotive retail marketing as expertise in automotive rules of origin, tariffs, or international competitiveness.",
+            "sources": [
+              {
+                "title": "About the USITC",
+                "url": "https://www.usitc.gov/press_room/about_usitc.htm"
+              },
+              {
+                "title": "USITC Strategic Plan, FY 2026–2030",
+                "url": "https://www.usitc.gov/documents/usitc_strategic_plan_2026-2030.pdf"
+              },
+              {
+                "title": "Office of Industry and Competitiveness Analysis",
+                "url": "https://www.usitc.gov/offices/industries"
+              },
+              {
+                "title": "USITC FY 2026–2027 Annual Performance Plan and FY 2025 Annual Performance Report",
+                "url": "https://www.usitc.gov/documents/usitc_fy_2026-2027_app_fy_2025_apr.pdf#page=16"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,279 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of posted GS-15 range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Submit a resume and completed occupational questionnaire; complete the separate required online assessment. If claiming veterans' preference, provide the applicable DD-214 or service documentation, SF-15, and supporting evidence. If claiming CTAP/ICTAP, provide the agency notice, latest performance rating, and SF-50. Cover letter optional. Telework is subject to agency policy; no schedule is specified. ([usajobs.gov](https://www.usajobs.gov/job/895886200))",
+              "likely_start": 169279,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the announcement’s applicant eligibility and GS-15 specialized-experience criteria; the supplied profile does not demonstrate the trade-analysis experience described for the role.",
+            "completable": "Tight — allow time before December 22 for both the questionnaire and the separate mandatory online assessment.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Surveillance Analyst, GS-13/14",
@@ -1004,7 +1378,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-16",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "The Commodity Futures Trading Commission regulates U.S. futures, options, and swaps markets so they remain trustworthy, resilient, and competitive and can serve their core purposes of price discovery and risk transfer. ([cftc.gov](https://www.cftc.gov/About/AboutTheCommission))",
+            "ethos": "The CFTC pairs support for responsible market innovation with enforcement against fraud, manipulation, and abusive trading. It invests in proactive detection: the Division of Enforcement brought forensic economics and market surveillance together to support investigations and litigation. ([cftc.gov](https://www.cftc.gov/media/14961/2026AFR/download?utm_source=openai#page=14))",
+            "office_role": "The Surveillance Branch within the Division of Enforcement runs the Commission's market surveillance program. Analysts use trading and market data to distinguish ordinary price movements from possible manipulation and turn their findings into evidence that enforcement staff can use. ([usajobs.gov](https://www.usajobs.gov/job/895456700))",
+            "alignment": "Rodgers has used campaign metrics to assess performance and database segmentation to support member communications. Those are transferable data habits, but neither establishes experience identifying suspicious trading or producing evidence for enforcement.",
+            "thesis": "Rodgers brings experience tracking performance and working with segmented data, but the documented experience does not make a credible hiring case for a derivatives surveillance analyst.",
+            "points": [
+              "Managed Nielsen Automotive Group’s $800K TV and Google Ads budget; the marketing work recorded 8x ROAS.",
+              "Worked on database segmentation and web/data workflows for NRECA as a consultant.",
+              "Managed a CRM migration with lifecycle automation at Nielsen Automotive Group."
+            ],
+            "detail": "Reference the Surveillance and Enforcement Data Analytics Office described in the [CFTC’s Agency Financial Report](https://www.cftc.gov/media/14961/2026AFR/download#page=14). Use its focus on proactive detection to show that the work is investigative, not customer or campaign analytics.",
+            "detail_url": "https://www.cftc.gov/PressRoom/PressReleases/9011-24",
+            "concern": "Skip this role: no derivatives-market analysis, trading surveillance, or enforcement support is documented. An optional cover letter cannot substitute for specialized experience.",
+            "avoid": "Calling customer segmentation forensic analysis or comparing campaign-performance monitoring to detection of price manipulation.",
+            "sources": [
+              {
+                "title": "CFTC — The Commission",
+                "url": "https://www.cftc.gov/About/AboutTheCommission"
+              },
+              {
+                "title": "CFTC FY 2026 Agency Financial Report",
+                "url": "https://www.cftc.gov/media/14961/2026AFR/download"
+              },
+              {
+                "title": "CFTC Division of Enforcement",
+                "url": "https://www.cftc.gov/About/CFTCOrganization/DOE"
+              },
+              {
+                "title": "CFTC Market Surveillance Program",
+                "url": "https://www.cftc.gov/IndustryOversight/MarketSurveillance/CFTCMarketSurveillanceProgram/index.htm"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$152,377 - $272,407 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lowest posted figure; actual start varies by grade, location, and experience",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "11:59 p.m. Eastern Time (EST)",
+              "materials": "Submit an online application and questionnaire with a resume of no more than two pages. Include transcripts if required, military service and preference documentation if claiming veterans' preference, and the applicable agency notices, latest performance rating, and SF-50 if claiming CTAP/ICTAP. A cover letter and performance appraisal are otherwise optional. Telework is subject to agency policy; no schedule is specified. ([usajobs.gov](https://www.usajobs.gov/job/895456700))",
+              "likely_start": 152377,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Check the hiring path and specialized-experience requirements separately for GS-13 and GS-14; the profile does not establish the market-surveillance experience described for the role.",
+            "completable": "Yes — the two-page résumé and questionnaire are manageable if any required records are ready before December 16.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "PROGRAM ANALYST, GS-13",
@@ -1017,7 +1445,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-17",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "Department of the Air Force Headquarters supports the Secretary in organizing, training, equipping, and sustaining the Air Force and Space Force so they can meet the current and future needs of combatant commands. It also turns national defense direction into departmental policy, programs, and budgets. ([uscode.house.gov](https://uscode.house.gov/us/usc/t10/subtitleD.html))",
+            "ethos": "The department's FY 2027 budget testimony treats day-to-day readiness and long-term modernization as parallel obligations: it asks Congress to sustain current operations while investing in future air and space capabilities. Title 10 also makes the Secretary accountable for departmental efficiency, coordination across Defense, and oversight of intelligence activities. ([af.mil](https://www.af.mil/News/Article-Display/Article/4497976/daf-leaders-outline-readiness-modernization-priorities-in-fy27-budget-testimony/?utm_source=openai))",
+            "office_role": "The Concepts, Development and Management Office (SAF/CDM) oversees assigned national security programs that span the Department of Defense and the Intelligence Community. The analyst supports that work through long-range planning, documentation of program and resource decisions, and coordination with service headquarters and other Defense offices. ([af.mil](https://www.af.mil/About-Us/Biographies/Display/Article/4010076/eric-t-kelley/?utm_source=openai))",
+            "alignment": "Rodgers’s budget management, CRM migration, and executive reporting are relevant to the office’s coordination and documentation work. His résumé does not show national-security program planning or resource coordination across Defense organizations.",
+            "thesis": "If his experience meets the announcement’s specialized requirements, Rodgers can make a case for supporting program coordination through budget management, systems implementation, and concise executive reporting.",
+            "points": [
+              "Managed an $800K TV and Google Ads budget at Nielsen Automotive Group.",
+              "Managed Nielsen Automotive Group’s CRM migration with lifecycle automation.",
+              "Prepared executive and board updates at the Recreational Boating & Fishing Foundation."
+            ],
+            "detail": "Reference Headquarters Operating Instruction 65-6 for its assignment of budget planning and funding controls to SAF/CDM for the Air Force Insider Threat Program. Use it to show why documenting resource decisions matters to the office, not to suggest that this vacancy is assigned to that program.",
+            "detail_url": "https://static.e-publishing.af.mil/production/1/saf_aa/publication/hoi65-6/hoi65-6.pdf#page=5",
+            "concern": "The transferable skills are real, but this is a national-security program analyst role, not a communications role. Address the gap directly and deprioritize the application unless his documented duties meet the specialized-experience standard.",
+            "avoid": "Implying a security clearance, intelligence oversight experience, or equivalence between an advertising budget and Defense resource planning.",
+            "sources": [
+              {
+                "title": "10 U.S.C. §§ 9013–9014 — Secretary and Office of the Secretary of the Air Force",
+                "url": "https://uscode.house.gov/us/usc/t10/subtitleD.html"
+              },
+              {
+                "title": "Department of the Air Force FY 2027 budget testimony on readiness and modernization",
+                "url": "https://www.af.mil/News/Article-Display/Article/4497976/daf-leaders-outline-readiness-modernization-priorities-in-fy27-budget-testimony/"
+              },
+              {
+                "title": "U.S. Air Force — Official biography describing SAF/CDM leadership responsibilities",
+                "url": "https://www.af.mil/About-Us/Biographies/Display/Article/4010076/eric-t-kelley/"
+              },
+              {
+                "title": "Headquarters Operating Instruction 65-6 — Insider Threat Program resource management",
+                "url": "https://static.e-publishing.af.mil/production/1/saf_aa/publication/hoi65-6/hoi65-6.pdf#page=5"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$121,785 - $158,322 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of posted GG-13 range; advance in hire may be authorized",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Submit the online questionnaire and a resume of no more than two pages, including employment dates and hours worked per week. Provide applicable eligibility documents, including the latest SF-50 for current or former federal civilian employees and additional SF-50s if needed to establish time in grade. Include transcripts or a current license or registration if required. Telework is subject to agency policy; no schedule is specified. ([usajobs.gov](https://www.usajobs.gov/job/895787600))",
+              "likely_start": 121785,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the hiring path, GS-13 specialized experience, and any clearance or other conditions of employment in the announcement; confirm any applicable federal eligibility records.",
+            "completable": "Yes — if employment dates, hours per week, and any applicable records are ready before December 17.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Senior Program Analyst (Mission Integration & Support), GS-15",
@@ -1030,7 +1512,53 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-17",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "The Office of Management and Budget helps the President carry out policy, budget, management, and regulatory priorities across the executive branch. It coordinates preparation of the President’s budget and oversees how federal agencies execute it.",
+            "ethos": "OMB weighs competing funding requests against evidence of how well agency programs work. Its budget guidance calls for better performance measures, closer coordination across agencies, and fewer unnecessary burdens on the public.",
+            "office_role": "The Office of Integrated Mission Analytics brings together budget, award, performance, and operational data to help OMB leaders see risks and tradeoffs that cut across Resource Management Offices. The Senior Program Analyst leads that analysis without taking over those offices’ policy or program responsibilities.",
+            "alignment": "Rodgers’s responsibility for an $800K marketing budget and campaign performance is a private-sector example of tracking spending alongside results. It does not show the cross-agency budget and implementation analysis central to OMB’s work.",
+            "thesis": "Rodgers can show that he has managed spending against measurable results and briefed leaders, but his record does not support hiring him to lead government-wide mission analytics at GS-15.",
+            "points": [
+              "Managed Nielsen Automotive Group’s $800K TV and Google Ads budget; the marketing work recorded 8x ROAS.",
+              "Managed a CRM migration with lifecycle automation at Nielsen Automotive Group.",
+              "Prepared executive and board updates at the Recreational Boating & Fishing Foundation."
+            ],
+            "detail": "Reference the Office of Integrated Mission Analytics’ work connecting spending with procurement activity, program milestones, audit findings, and corrective actions. Use it to distinguish Rodgers’s campaign measurement from the broader evidence this office needs to advise OMB leaders.",
+            "detail_url": "https://www.usajobs.gov/job/896236700#duties",
+            "concern": "Skip this role: both the GS-15 level and the analytical function fall outside Rodgers’s target. The résumé does not show federal budget execution, procurement or audit analysis, or leadership of cross-agency analytical work.",
+            "avoid": "Treating marketing ROAS as evidence of public-program effectiveness or presenting board updates as government-wide policy advice.",
+            "sources": [
+              {
+                "title": "White House: Office of Management and Budget",
+                "url": "https://www.whitehouse.gov/omb/"
+              },
+              {
+                "title": "OMB Circular A-11, Section 10: Overview of the Budget Process",
+                "url": "https://www.whitehouse.gov/wp-content/uploads/2025/08/a11.pdf#page=42"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,279 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of posted GS-15 range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "",
+              "materials": "Resume (two pages maximum) and online application questionnaire. Submit applicable transcripts, credential or license records, SF-50 or equivalent federal employment documentation, and CTAP/ICTAP/RPL documentation as relevant. Provide a performance appraisal if requested and complete USA Hire assessments if assigned. Cover letter optional.",
+              "likely_start": 169279,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm the vacancy’s hiring path and GS-15 specialized-experience criteria; the profile does not establish experience integrating budget, procurement, performance, and audit evidence across programs.",
+            "completable": "Tight — the résumé and questionnaire are manageable, but leave time for any assigned USA Hire assessments before December 17.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Division Director, GS-15",
@@ -1043,7 +1571,61 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-16",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "Ginnie Mae connects global investors to the U.S. housing market by guaranteeing timely principal and interest payments on securities backed by federally insured or guaranteed mortgages. That guarantee helps keep funding available for affordable government-backed housing programs.",
+            "ethos": "Ginnie Mae pairs access to mortgage funding with oversight of the issuers that use its guarantee. Its FY 2024 annual report documents expanded issuer monitoring and a securitization platform upgrade that lets issuers pool electronic and paper mortgage notes together.",
+            "office_role": "The Office of Securities Operations runs and modernizes the systems that turn eligible mortgage pools into Ginnie Mae-guaranteed securities and supports the organizations that use them. The Division Director oversees platform improvements, contractors, operational controls, and project risk while helping develop mortgage-backed securities products.",
+            "alignment": "Rodgers’s CRM migration and multi-site e-commerce work offer a parallel to the platform modernization and participant-facing tools managed by Ginnie Mae’s Office of Securities Operations. They do not establish experience with mortgage securitization or issuer oversight.",
+            "thesis": "Rodgers offers experience managing a CRM migration, supporting digital commerce, and supervising staff, but his record is better suited to a communications or customer-engagement role than to directing securities operations.",
+            "points": [
+              "Managed a CRM migration with lifecycle automation at Nielsen Automotive Group.",
+              "Directed marketing across 21 Conte’s Bike Shop locations and two e-commerce sites and launched an online marketplace.",
+              "Supervised marketing and communications staff at Nielsen Automotive Group."
+            ],
+            "detail": "Reference the MyGinnieMae portal, which the official user guide identifies as sponsored by the Office of Securities Operations. Use it to explain the limited parallel with delivering digital tools for users, without comparing retail platform controls to securities operations.",
+            "detail_url": "https://www.ginniemae.gov/issuers/issuer_training/Documents/myginniemae_orgadmin_user_guide.pdf#page=2",
+            "concern": "Skip this role: its director title fits Rodgers’s target level in name only. The résumé does not show mortgage-backed securities operations, oversight of contractors in a comparable setting, or responsibility for financial operational controls.",
+            "avoid": "Equating an online marketplace with a securitization platform or claiming issuer oversight, financial risk management, or a formal human-centered design practice.",
+            "sources": [
+              {
+                "title": "Ginnie Mae: Our Mission",
+                "url": "https://www.ginniemae.gov/"
+              },
+              {
+                "title": "12 U.S.C. § 1721(g): Ginnie Mae’s guaranty authority",
+                "url": "https://uscode.house.gov/us/usc/t12/s1721/"
+              },
+              {
+                "title": "Ginnie Mae FY 2024 Annual Report: Issuer oversight and securitization platform modernization",
+                "url": "https://www.ginniemae.gov/s3/sites/default/files/assets/pdfs/annual_report24.pdf#page=46"
+              },
+              {
+                "title": "MyGinnieMae Portal Dictionary: Office of Securities Operations responsibilities",
+                "url": "https://www.ginniemae.gov/s3/sites/default/files/assets/redirects/mgm_portal_dictionary.pdf#page=11"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,279 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of posted GS-15 range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "11:59 PM (ET)",
+              "materials": "Resume (two pages maximum) and vacancy questionnaire responses; complete any assigned USA Hire assessments. Submit veterans’ preference or CTAP/ICTAP documentation if claimed, and transcripts if applicable. Cover letter optional.",
+              "likely_start": 169279,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Check the hiring path and GS-15 specialized-experience requirements; the supplied record does not demonstrate securities operations or comparable financial controls.",
+            "completable": "Tight — the two-page résumé and questionnaire are manageable, but leave time for any assigned USA Hire assessments before December 16.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Space Coordinator, GS-13",
@@ -1056,7 +1638,57 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-28",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "ODNI leads and integrates the U.S. Intelligence Community so the President and other national security decision-makers receive timely, accurate, and objective intelligence. It also sets community-wide priorities and oversees the National Intelligence Program. ([archive.dni.gov](https://archive.dni.gov/index.php/who-we-are/organizations?utm_source=openai))",
+            "ethos": "ODNI’s mandate emphasizes analysis independent of political considerations and coordination across agencies. Its ODNI 2.0 restructuring put those priorities into practice by directing the office to consolidate duplicative functions and focus on intelligence integration, strategic guidance, and oversight. ([uscode.house.gov](https://uscode.house.gov/us/usc/t50/s3024/?utm_source=openai))",
+            "office_role": "The Office of the Chief Operating Officer supports ODNI’s intelligence mission by managing internal operations, including facilities, security, and continuity. The Space Coordinator helps leadership decide how to allocate workspace by analyzing occupancy, forecasting demand, and coordinating relocations and expansions.",
+            "alignment": "David Rodgers's CRM migration and work across 21 retail locations show a transferable ability to coordinate operational changes and use data to inform decisions. That aligns with how the Chief Operating Officer's office supports ODNI internally, but it does not establish experience in intelligence or facilities planning.",
+            "thesis": "David's strongest case is as a candidate who can coordinate operational changes, manage a budget, and brief leadership, but that case depends on whether the announcement accepts his experience in place of direct space-planning work.",
+            "points": [
+              "Managed an $800K marketing budget and led a CRM migration with lifecycle automation at Nielsen Automotive Group.",
+              "Directed marketing across 21 Conte's Bike Shop locations and two e-commerce sites.",
+              "Prepared board and executive updates at the Recreational Boating & Fishing Foundation."
+            ],
+            "detail": "Reference the coordinator's responsibility for recommending workspace reallocations based on current and projected occupancy. Use the CRM migration to illustrate experience coordinating an operational change, while making clear that it was not occupancy forecasting or floor-plan work.",
+            "detail_url": "https://www.usajobs.gov/job/896186600#duties",
+            "concern": "The profile does not show occupancy forecasting, relocation planning, AutoCAD or Revit use, or application of building codes and accessibility standards. This is also a move away from David's stated communications career direction; pursue it only if he genuinely wants facilities work and can document the required specialized experience.",
+            "avoid": "Do not portray multi-location marketing as facilities management, CRM work as occupancy analysis, or executive updates as intelligence experience.",
+            "sources": [
+              {
+                "title": "ODNI: Organization",
+                "url": "https://archive.dni.gov/index.php/who-we-are/organizations"
+              },
+              {
+                "title": "50 U.S.C. § 3024: Responsibilities and authorities of the Director of National Intelligence",
+                "url": "https://uscode.house.gov/us/usc/t50/s3024/"
+              },
+              {
+                "title": "ODNI: Announcement of the ODNI 2.0 restructuring",
+                "url": "https://archive.dni.gov/index.php/newsroom/press-releases/press-releases-2025/4100-pr-24-25"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$121,785 - $158,322 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted GS-13 minimum; one grade below accepted",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Resume (two pages maximum), narrative cover letter, and four original short essays (200 words maximum each; no AI or consultant assistance). Federal employees must include their most recent SF-50, dated within 52 weeks of closing. Reference the announcement number on each document and submit attachments in Word or PDF. Current ODNI cadre employees must apply through JobsDNI.",
+              "likely_start": 121785,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Check the announcement's hiring authorities and GS-13 specialized-experience requirements. Nothing supplied establishes that David is in an eligible applicant group or meets the facilities requirements.",
+            "completable": "Tight — by December 28, 2026, allow time for a two-page resume, a narrative cover letter, and four essays David must write without AI or consultant assistance.",
+            "generated": "2026-12-15"
+          }
         },
         {
           "title": "Chief of Staff, GS-15",
@@ -1069,7 +1701,514 @@
           "stretch": false,
           "note": "",
           "deadline": "2026-12-17",
-          "section": "Federal (MD/DC/NoVA duty stations)"
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "U.S. Customs and Border Protection protects the public and secures U.S. borders while facilitating lawful international travel and trade. Its border responsibilities encompass customs, immigration, and agricultural inspections. ([uscode.house.gov](https://uscode.house.gov/us/usc/119-154/t6/s211/?utm_source=openai))",
+            "ethos": "CBP combines enforcement with trade and travel facilitation: it screens for dangerous goods and agricultural threats, enforces trade rules, and uses programs such as the Automated Commercial Environment to streamline legitimate commerce. It also documents how it investigates employee misconduct and holds personnel accountable. ([cbp.gov](https://www.cbp.gov/sites/default/files/2025-07/25_0702_cbp-snapshot-fy24_0.pdf?utm_source=openai#page=1))",
+            "office_role": "The Office of International Affairs advances CBP’s border security and trade mission by coordinating overseas programs and working with foreign customs authorities, international organizations, and U.S. agencies. The Chief of Staff advises the Assistant Commissioner, coordinates reviews of policy and operational proposals, and supervises division chiefs responsible for carrying out office priorities.",
+            "alignment": "David's strongest connection is to the office's coordination work: he has supported a national member association, prepared executive updates, and supervised staff. Those experiences do not establish alignment with CBP's substantive work in border enforcement, trade facilitation, or international customs cooperation.",
+            "thesis": "David can offer executive communications, staff supervision, and stakeholder coordination, but his record does not make a credible hiring case for this GS-15 Chief of Staff role.",
+            "points": [
+              "Prepared board and executive updates and worked on a 50-state annual conference at the Recreational Boating & Fishing Foundation.",
+              "Supervised marketing and communications staff and managed an $800K budget at Nielsen Automotive Group.",
+              "Supported NRECA member communications and registration for 12 courses and six major events."
+            ],
+            "detail": "If responding to a relevant application prompt, reference the Office of International Affairs' mandate under 6 U.S.C. § 211(i) to maintain international partnerships and information-sharing arrangements. Use it to explain why coordination matters to the office, not to equate association work with customs cooperation. The listed materials do not call for a cover letter.",
+            "detail_url": "https://uscode.house.gov/us/usc/119-154/t6/s211/",
+            "concern": "The role is outside David's stated career direction, and his record does not demonstrate senior policy review, international customs work, or supervision of division chiefs. Recommend skipping it rather than presenting communications management as equivalent to GS-15 chief-of-staff experience.",
+            "avoid": "Do not frame executive updates as policy advice, event coordination as diplomacy, or marketing staff supervision as oversight of division chiefs.",
+            "sources": [
+              {
+                "title": "6 U.S.C. § 211: CBP duties and Office of International Affairs mandate",
+                "url": "https://uscode.house.gov/us/usc/119-154/t6/s211/"
+              },
+              {
+                "title": "CBP Performance and Accountability Report: Office of International Affairs",
+                "url": "https://www.cbp.gov/sites/default/files/documents/CBP_DHS_2014%20PAR_508C.PDF#page=17"
+              },
+              {
+                "title": "CBP: What is the Automated Commercial Environment?",
+                "url": "https://www.help.cbp.gov/s/article/Article-1825"
+              },
+              {
+                "title": "CBP FY 2023 Report on Internal Investigations and Employee Accountability",
+                "url": "https://www.cbp.gov/sites/default/files/2024-11/24_1024_fy23-report-internal-investigations-employee-accountability.pdf"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,279 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Explicitly listed GS-15 Step 1 salary",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (ET)",
+              "materials": "English-language resume (two pages maximum), job questionnaire responses, and USA Hire Competency Based Assessment responses. Submit applicable veterans’ preference, CTAP/ICTAP/RPL, retirement or political-appointment SF-50, and assessment accommodation documents. Other current or former federal employees are encouraged to provide SF-50s. All materials must be in English.",
+              "likely_start": 169279,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Check the announcement's hiring authorities and GS-15 specialized-experience requirements. The supplied profile does not establish that David qualifies, and the career-direction mismatch is separate from formal eligibility.",
+            "completable": "Yes — if eligible, David can prepare the two-page resume and questionnaire by December 17, 2026; confirm the separate USA Hire assessment timing.",
+            "generated": "2026-12-15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweep-2026-12-15",
+      "title": "Job Sweep · Dec. 15, 2026",
+      "kind": "sweep",
+      "date": "2026-12-15",
+      "jobs": [
+        {
+          "title": "Senior Strategic Communications Officer, GS-15",
+          "url": "https://www.usajobs.gov:443/job/896470600",
+          "employer": "Office of the Director of National Intelligence",
+          "location": "McLean, VA",
+          "salary": "$169,279 – $197,200 per year",
+          "status": "Closes 12/29/2026",
+          "fit": "Director-level communications and executive updates transfer, but the résumé shows no intelligence-community communications experience.",
+          "stretch": true,
+          "note": "",
+          "deadline": "2026-12-29",
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "ODNI leads and integrates the U.S. Intelligence Community so the President and other national security decision-makers receive timely, accurate, and objective intelligence. It also sets community-wide priorities and oversees the National Intelligence Program. ([archive.dni.gov](https://archive.dni.gov/index.php/who-we-are/organizations?utm_source=openai))",
+            "ethos": "ODNI’s mandate emphasizes analysis independent of political considerations and coordination across agencies. Its ODNI 2.0 restructuring put those priorities into practice by directing the office to consolidate duplicative functions and focus on intelligence integration, strategic guidance, and oversight. ([uscode.house.gov](https://uscode.house.gov/us/usc/t50/s3024/?utm_source=openai))",
+            "office_role": "The Policy and Capabilities Directorate turns community-wide intelligence priorities into strategy, policy, and technology capabilities. Within it, the Strategic Capabilities Office leads multi-agency technology campaigns, and this officer advises senior leaders and coordinates communications about those efforts across agencies and with outside partners. ([archive.dni.gov](https://archive.dni.gov/index.php/ncsc-what-we-do/327-about/organization/policy-capabilities))",
+            "alignment": "David Rodgers’s board and executive updates at the Recreational Boating & Fishing Foundation are his clearest connection to an office that needs to keep senior leaders informed. His work on a 50-state conference shows experience communicating across a distributed network, but it is not equivalent to coordinating across intelligence agencies.",
+            "thesis": "Rodgers offers director-level communications leadership and experience briefing executives and reaching distributed audiences, a transferable foundation for coordinating communications about complex initiatives.",
+            "points": [
+              "Prepared board and executive updates at the Recreational Boating & Fishing Foundation.",
+              "Supported the foundation’s 50-state annual conference and wrote press releases, newsletters, and TakeMeFishing.org content.",
+              "Supervised marketing and communications staff as Marketing Director at Nielsen Automotive Group."
+            ],
+            "detail": "Reference the Strategic Capabilities Office’s 18–36-month campaigns, focusing on Super Intelligence because it is this position’s principal assignment. Use that detail to explain how Rodgers would approach consistent leadership updates and partner communications over a sustained initiative, not to imply technical expertise. Official office background: https://archive.dni.gov/index.php/ncsc-what-we-do/327-about/organization/policy-capabilities",
+            "detail_url": "https://www.usajobs.gov/job/896470600",
+            "concern": "This is a GS-15 stretch: the résumé does not establish intelligence-community communications, interagency technology campaign work, or specialized experience at the required level. Describe the audiences and responsibilities Rodgers actually handled, and apply only if he can substantiate the announcement’s specialized-experience requirements.",
+            "avoid": "Do not equate a 50-state conference with federal interagency coordination, commercial marketing with intelligence communications, or interest in Super Intelligence with subject-matter expertise.",
+            "sources": [
+              {
+                "title": "ODNI Organization and Mission",
+                "url": "https://archive.dni.gov/index.php/who-we-are/organizations"
+              },
+              {
+                "title": "50 U.S.C. § 3024 — Responsibilities and Authorities of the Director of National Intelligence",
+                "url": "https://uscode.house.gov/us/usc/t50/s3024/"
+              },
+              {
+                "title": "ODNI 2.0 Restructuring Announcement",
+                "url": "https://archive.dni.gov/index.php/newsroom/press-releases/press-releases-2025/4100-pr-24-25"
+              },
+              {
+                "title": "Policy and Capabilities Directorate — What We Do",
+                "url": "https://archive.dni.gov/index.php/ncsc-what-we-do/327-about/organization/policy-capabilities"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,279 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted GS-15 minimum; individual pay varies, and the range does not apply to detailees",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Resume of no more than two pages and a cover letter explaining relevant qualifications. Federal employees must include their latest SF-50, dated within 52 weeks of closing. Put the announcement number in the subject line of each document and use Word or PDF. Current ODNI cadre employees apply through JobsDNI.",
+              "likely_start": 169279,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the announcement’s hiring path, GS-15 specialized-experience criteria, and any applicable citizenship or security requirements. If currently a federal employee, confirm that the latest SF-50 meets the stated date requirement.",
+            "completable": "Tight — verify eligibility first, then tailor the two-page résumé and required letter, put the announcement number in each document’s subject line, and gather the SF-50 if applicable.",
+            "generated": "2026-12-15"
+          }
+        },
+        {
+          "title": "Strategic Communications Specialist, GS-13",
+          "url": "https://www.usajobs.gov:443/job/896294300",
+          "employer": "Customs and Border Protection",
+          "location": "Washington, DC",
+          "salary": "$121,785 – $158,322 per year",
+          "status": "Closes 12/18/2026",
+          "fit": "NRECA member communications, audience segmentation, and executive updates align with strategic communications in an HR office.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-18",
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "U.S. Customs and Border Protection protects the public and secures U.S. borders while facilitating lawful international travel and trade. Its border responsibilities encompass customs, immigration, and agricultural inspections. ([uscode.house.gov](https://uscode.house.gov/us/usc/119-154/t6/s211/?utm_source=openai))",
+            "ethos": "CBP combines enforcement with trade and travel facilitation: it screens for dangerous goods and agricultural threats, enforces trade rules, and uses programs such as the Automated Commercial Environment to streamline legitimate commerce. It also documents how it investigates employee misconduct and holds personnel accountable. ([cbp.gov](https://www.cbp.gov/sites/default/files/2025-07/25_0702_cbp-snapshot-fy24_0.pdf?utm_source=openai#page=1))",
+            "office_role": "The Strategic Partnerships and Communication Division sits within the Office of Human Resources Management, which sets and oversees agency-wide HR policies and programs. The division supports CBP operations by explaining agency priorities to internal and external audiences and evaluating whether its communications reach them effectively. ([cbp.gov](https://www.cbp.gov/sites/default/files/2024-11/24_1024_fy23-report-internal-investigations-employee-accountability.pdf#page=7))",
+            "alignment": "Rodgers’s NRECA member communications and database segmentation show how he gets relevant information to distinct audiences within a large organization’s network. That is a credible connection to the HR communications division’s work explaining agency priorities to employees and external audiences in support of CBP operations.",
+            "thesis": "Rodgers can bring audience segmentation, publication writing, and executive communications experience to the task of explaining agency priorities clearly and assessing whom the messages reach.",
+            "points": [
+              "Handled NRECA member communications and database segmentation as a consultant.",
+              "Supported registration communications and workflows for 12 NRECA courses and six major events.",
+              "Wrote newsletters, press releases, and board and executive updates at the Recreational Boating & Fishing Foundation."
+            ],
+            "detail": "Reference the specialist’s responsibility to assess what policy changes mean for internal and external briefs and publications. Use an NRECA example to show how Rodgers identifies who needs an update and what they need to know, without suggesting that the example involved federal policy.",
+            "detail_url": "https://www.usajobs.gov/job/896294300",
+            "concern": "Member communications transfer to employee communications, but the résumé does not show federal HR policy interpretation or labor relations experience. Make the case through writing and audience judgment rather than claiming policy or union expertise.",
+            "avoid": "Do not frame this as a border-enforcement or lobbying role, and do not imply that association members were employees receiving HR guidance.",
+            "sources": [
+              {
+                "title": "CBP Snapshot — Mission and Operational Responsibilities",
+                "url": "https://www.cbp.gov/sites/default/files/2025-07/25_0702_cbp-snapshot-fy24_0.pdf#page=1"
+              },
+              {
+                "title": "6 U.S.C. § 211 — Establishment and Responsibilities of U.S. Customs and Border Protection",
+                "url": "https://uscode.house.gov/us/usc/119-154/t6/s211/"
+              },
+              {
+                "title": "CBP FY 2023 Report on Internal Investigations and Employee Accountability",
+                "url": "https://www.cbp.gov/sites/default/files/2024-11/24_1024_fy23-report-internal-investigations-employee-accountability.pdf"
+              },
+              {
+                "title": "CBP FY 2024 Trade Fact Sheet",
+                "url": "https://www.cbp.gov/sites/default/files/2025-06/20250625_cbp_trade_fact_sheet_2025_final.pdf"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$121,785 - $158,322 per year",
+              "pay_unit": "year",
+              "pay_basis": "Explicit GS-13 Step 1 starting salary",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (ET)",
+              "materials": "English-language resume of no more than two pages, online application questionnaire, and USA Hire assessment. Submit applicable veterans’ preference, CTAP/ICTAP/RPL, federal appointment or retirement, or assessment accommodation documentation.",
+              "likely_start": 121785,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm that the hiring path is open to him and that his experience meets the announcement’s GS-13 specialized-experience criteria. Identify any supporting eligibility documents that apply.",
+            "completable": "Yes — prioritize the two-page résumé and questionnaire, and reserve time for the USA Hire assessment.",
+            "generated": "2026-12-15"
+          }
+        },
+        {
+          "title": "Trademark Marketing Specialist, GS-14",
+          "url": "https://www.usajobs.gov:443/job/896532900",
+          "employer": "Patent and Trademark Office",
+          "location": "Alexandria, VA",
+          "salary": "$143,913 – $187,093 per year",
+          "status": "Closes 12/18/2026",
+          "fit": "Managed an $800K campaign budget and used audience segmentation, analytics, and partnerships to support outreach.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-18",
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "The USPTO issues U.S. patents, registers federal trademarks, and advances U.S. intellectual property policy at home and abroad. Its goal is to provide timely, dependable intellectual property rights that support innovation and commerce. ([uspto.gov](https://www.uspto.gov/sites/default/files/documents/USPTOFY2026AFR.pdf#page=19))",
+            "ethos": "The USPTO prioritizes consistent examination, a reliable public trademark register, and practical guidance for applicants. Its FY 2026 report documents the removal of 7,345 invalid trademark application and registration records through administrative orders and sanctions. ([uspto.gov](https://www.uspto.gov/about-us/organizational-offices/office-commissioner-trademarks?utm_source=openai))",
+            "office_role": "Trademark Customer Service and Support, within the Office of the Deputy Commissioner for Trademark Examination Policy, helps applicants and the public navigate federal trademark procedures. The marketing specialist extends that work through national campaigns, audience research, and partnerships, and measures whether the campaigns reach their intended audiences. ([uspto.gov](https://www.uspto.gov/about-us/organizational-offices/office-commissioner-trademarks/deputy-examination-policy))",
+            "alignment": "Rodgers’s work on NRECA communications and registration for courses and events is his closest parallel to helping Trademark Customer Service and Support reach people who need practical guidance. His campaign measurement and audience segmentation experience also fit an office that needs to know whether its outreach is reaching intended users.",
+            "thesis": "Rodgers can bring measurable campaign management and audience segmentation to national outreach that helps applicants find and use the USPTO’s trademark resources.",
+            "points": [
+              "Managed an $800,000 TV and Google Ads budget at Nielsen Automotive Group, with a reported 8x return on ad spend.",
+              "Handled NRECA database segmentation and supported registration for 12 courses and six major events.",
+              "Managed marketing across 21 Conte’s Bike Shop locations and two e-commerce sites and launched an online marketplace."
+            ],
+            "detail": "Reference the free, eight-module Trademark Basics Boot Camp as an example of how the USPTO makes its processes easier for small businesses and entrepreneurs to navigate. Use it to explain how Rodgers could segment outreach and measure whether it reaches first-time applicants, without presenting himself as a trademark adviser. Official office background: https://www.uspto.gov/about-us/organizational-offices/office-commissioner-trademarks/deputy-examination-policy",
+            "detail_url": "https://www.uspto.gov/about-us/events/trademark-basics-boot-camp",
+            "concern": "The résumé does not establish trademark program expertise or federal contracting officer’s representative experience. Show what Rodgers actually managed and measured, and distinguish commercial budget oversight from federal contract oversight.",
+            "avoid": "Do not imply trademark-law expertise or federal contracting authority, or present retail ROAS as the right benchmark for public education.",
+            "sources": [
+              {
+                "title": "USPTO FY 2026 Agency Financial Report",
+                "url": "https://www.uspto.gov/sites/default/files/documents/USPTOFY2026AFR.pdf"
+              },
+              {
+                "title": "Office of the Commissioner for Trademarks",
+                "url": "https://www.uspto.gov/about-us/organizational-offices/office-commissioner-trademarks"
+              },
+              {
+                "title": "Deputy Commissioner for Trademark Examination Policy",
+                "url": "https://www.uspto.gov/about-us/organizational-offices/office-commissioner-trademarks/deputy-examination-policy"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$143,913 - $187,093 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted GS-14 range minimum",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (ET)",
+              "materials": "One resume of no more than two pages, with month/year dates and hours worked; two or three professional or academic references with name, phone, and email, including the current supervisor; online questionnaire; and any assigned USA Hire assessments. CTAP/ICTAP claimants must also submit the specified eligibility records.",
+              "likely_start": 143913,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm the hiring path and GS-14 specialized-experience requirements, including whether prior federal contract oversight is required. Confirm that he can provide the requested references, including the current supervisor, or ask the hiring contact how that instruction applies if he is self-employed.",
+            "completable": "Tight — add month/year dates and hours worked to the two-page résumé, line up references, and allow time for any assigned assessments.",
+            "generated": "2026-12-15"
+          }
+        },
+        {
+          "title": "Director of Community Affairs, Operations Officer V (NCS) - Department of Transportation",
+          "url": "https://baltimorecity.wd1.myworkdayjobs.com/en-US/external/job/Charles-L-Benton-Jr-Building/Director-of-Community-Affairs--Operations-Officer-V--NCS----Department-of-Transportation_R0021260",
+          "employer": "City of Baltimore — Department of Transportation",
+          "location": "Baltimore, MD",
+          "salary": "$98,359.00 - $157,302.00 Annually",
+          "status": "Closes 12/18/2026",
+          "fit": "Built cycling communities across 21 locations, promoted DC Bike Ride, and supervised marketing and communications staff.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-18",
+          "section": "Maryland",
+          "lens": {
+            "for": "david",
+            "mission": "Baltimore City DOT connects neighborhoods so they can thrive. It maintains and improves streets, sidewalks, bridges, and other public rights-of-way so people can travel safely, reliably, and efficiently by different modes. ([planning.baltimorecity.gov](https://planning.baltimorecity.gov/sites/default/files/DOT%20Narrative%20Introduction%20FY%202023-2028.pdf#page=1))",
+            "ethos": "The department treats street safety and equitable access as design requirements, not just traffic-management goals. The Complete Streets ordinance requires a connected network for all modes and public input on annual progress, while Toward Zero Baltimore prioritizes preventing roadway deaths and serious injuries. ([codes.baltimorecity.gov](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/26/index.full.html?utm_source=openai))",
+            "office_role": "The Office of Community Affairs leads citywide public participation and brings residents’ concerns to DOT leadership so they can inform project and service decisions. The director coordinates engagement across divisions and establishes processes to track, escalate, and resolve community concerns. ([baltimorecity.wd1.myworkdayjobs.com](https://baltimorecity.wd1.myworkdayjobs.com/en-US/external/job/Charles-L-Benton-Jr-Building/Director-of-Community-Affairs--Operations-Officer-V--NCS----Department-of-Transportation_R0021260?utm_source=openai))",
+            "alignment": "Building cycling communities across Conte’s 21 locations and promoting events such as DC Bike Ride give Rodgers a direct connection to how people experience city streets outside a car. His audience and workflow experience can support Community Affairs’ work gathering residents’ concerns, routing them to the right division, and following up.",
+            "thesis": "Rodgers brings transportation-adjacent community engagement, staff supervision, and experience organizing communications workflows that he can apply to making DOT’s resident engagement more consistent and accountable.",
+            "points": [
+              "Built cycling communities across Conte’s Bike Shop’s 21 locations and promoted events including DC Bike Ride.",
+              "Managed a CRM migration with lifecycle automation and supervised marketing and communications staff at Nielsen Automotive Group.",
+              "Handled NRECA member communications, database segmentation, and web and data workflows."
+            ],
+            "detail": "Reference Baltimore City Code § 40-50, which requires DOT to present its Complete Streets annual report through public meetings and other outreach and solicit input. Use it to show why the role must do more than publicize projects: residents need ways to respond, and DOT needs a way to route and follow up on what it hears. Official code: https://codes.baltimorecity.gov/us/md/cities/baltimore/code/26/index.full.html",
+            "detail_url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/26/40-50",
+            "concern": "Retail community building is not citywide public participation, and Rodgers has not shown experience resolving municipal service concerns. Present his CRM and staff leadership as transferable, and explain how he would listen to residents across travel modes, not just cyclists.",
+            "avoid": "Do not claim to have led municipal outreach, designed streets, delivered safety improvements, or represented all road users through cycling events.",
+            "sources": [
+              {
+                "title": "Baltimore City DOT Capital Improvement Program Narrative — Mission and Programs",
+                "url": "https://planning.baltimorecity.gov/sites/default/files/DOT%20Narrative%20Introduction%20FY%202023-2028.pdf#page=1"
+              },
+              {
+                "title": "Baltimore City Code, Article 26, Subtitle 40 — Complete Streets",
+                "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/26/index.full.html"
+              },
+              {
+                "title": "Baltimore City DOT FY 2026–2031 Capital Improvement Program Presentation",
+                "url": "https://planning.baltimorecity.gov/sites/default/files/BCDOT%20FY26-31%20CIP%20Presentation_Updated%20Jan%2016%202025.pdf"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$98,359.00 - $157,302.00 Annually",
+              "pay_unit": "year",
+              "pay_basis": "Posted salary range only; no separate hiring range or starting rate stated",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "not stated",
+              "deadline_time": "",
+              "materials": "Submit the City’s Workday application. The posting does not list separate required attachments.",
+              "likely_start": null,
+              "full_time": null,
+              "immediate_review": false
+            },
+            "eligible": "yes",
+            "eligibility_uncertainties": "None apparent from the supplied posting; confirm the City’s minimum qualifications in Workday.",
+            "completable": "Yes — complete the Workday application; no separate attachments are listed.",
+            "generated": "2026-12-15"
+          }
+        },
+        {
+          "title": "Manager, Media and Marketing",
+          "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?cws=39&org=INSTITUTEDA&rid=3870",
+          "employer": "Institute for Defense Analyses",
+          "location": "Alexandria, VA",
+          "salary": "$110,397 - $176,635",
+          "status": "Closes 01/04/2027",
+          "fit": "Press releases, executive communications, integrated campaigns, and performance reporting align with the media and marketing remit.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2027-01-04",
+          "section": "Nonprofits, Associations & Universities (DMV)",
+          "lens": {
+            "for": "david",
+            "mission": "The Institute for Defense Analyses helps U.S. government leaders make decisions on national security and science policy by providing objective scientific and technical analysis through three federally funded research and development centers. ([ida.org](https://www.ida.org/-/media/corporate/files/general/about-ida_one-pager.ashx?hash=50FD87A21DB30B7E25F40616E20DBEC4&la=en#page=2))",
+            "ethos": "IDA prioritizes independent, evidence-based advice over commercial or shareholder interests. Its research centers pair access to sensitive government information with obligations to protect that information and avoid conflicts of interest. ([ida.org](https://www.ida.org/-/media/corporate/files/general/about-ida_one-pager.ashx?hash=50FD87A21DB30B7E25F40616E20DBEC4&la=en#page=2))",
+            "office_role": "Corporate Communications explains IDA’s technical research to sponsors, policymakers, journalists, and the public. Its media and marketing function handles press inquiries, prepares researchers for interviews, and promotes work that has cleared sponsor and security review. ([phh.tbe.taleo.net](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?cws=39&org=INSTITUTEDA&rid=3870))",
+            "alignment": "Rodgers’s press releases, public web content, and executive updates at the Recreational Boating & Fishing Foundation show experience writing for both public and leadership audiences. That experience transfers to Corporate Communications at an institute whose credibility rests on independent analysis and careful handling of what can be released.",
+            "thesis": "Rodgers can bring hands-on media writing, staff supervision, and campaign management to IDA while respecting the distinction between making approved research accessible and promoting a commercial product.",
+            "points": [
+              "Wrote press releases, newsletters, and TakeMeFishing.org content at the Recreational Boating & Fishing Foundation.",
+              "Prepared board and executive updates at the foundation.",
+              "Supervised marketing and communications staff and managed an $800,000 media budget at Nielsen Automotive Group."
+            ],
+            "detail": "Reference IDA’s requirement that public-facing material clear sponsor, public-release, and security reviews before distribution. Use it to explain that the goal is to communicate approved findings clearly and accurately, not to maximize coverage at the expense of review. Official institutional background: https://www.ida.org/-/media/corporate/files/general/about-ida_one-pager.ashx?hash=50FD87A21DB30B7E25F40616E20DBEC4&la=en#page=2",
+            "detail_url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?cws=39&org=INSTITUTEDA&rid=3870",
+            "concern": "The résumé does not show defense research communications, security review, or clearance experience. Lead with writing and staff leadership, acknowledge the review process as a new operating context, and use this argument in the résumé or interview rather than treating a cover letter as required.",
+            "avoid": "Do not suggest that Rodgers has cleared sensitive material for release, advised defense researchers, or would judge research communications by commercial ROAS.",
+            "sources": [
+              {
+                "title": "About IDA — institutional overview and sponsor relationships",
+                "url": "https://www.ida.org/-/media/corporate/files/general/about-ida_one-pager.ashx?hash=50FD87A21DB30B7E25F40616E20DBEC4&la=en#page=2"
+              },
+              {
+                "title": "Federally Funded Research — research independence and handling of sensitive information",
+                "url": "https://www.ida.org/-/media/corporate/files/general/ffrdc_one-pager.ashx?hash=FFA95BE99F9BBB00D14AFEC545CA3C2C&la=en#page=2"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$110,397 - $176,635",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of IDA’s role-specific salary estimate",
+              "employment": "permanent",
+              "benefits": "Not stated",
+              "arrangement": "not stated",
+              "deadline_time": "",
+              "materials": "Complete the online application. The form provides for a résumé upload or LinkedIn profile import and requires candidate sign-off; no cover letter is specified. ([phh.tbe.taleo.net](https://phh.tbe.taleo.net/phh01/ats/careers/v2/applyRequisition?cws=39&org=INSTITUTEDA&rid=3870))",
+              "likely_start": 110397,
+              "full_time": null,
+              "immediate_review": false
+            },
+            "eligible": "yes",
+            "eligibility_uncertainties": "None apparent from the supplied posting; confirm whether the full posting lists any citizenship or clearance requirement.",
+            "completable": "Yes — upload a tailored résumé or import LinkedIn and complete the required sign-off; no cover letter is specified.",
+            "generated": "2026-12-15"
+          }
+        },
+        {
+          "title": "Director, Client Services",
+          "url": "https://jobs.gusto.com/postings/rethink-media-director-client-services-95917e1a-b1d6-473f-98a6-4320fa9fa5f6",
+          "employer": "ReThink Media",
+          "location": "Washington, DC",
+          "salary": "$97,500 - $140,000 per year",
+          "status": "Open until filled (posted 11/25/2026)",
+          "fit": "NRECA consulting and staff supervision transfer, but agency account leadership and new-client development aren’t demonstrated.",
+          "stretch": true,
+          "note": "",
+          "deadline": "",
+          "section": "Nonprofits, Associations & Universities (DMV)",
+          "lens": {
+            "for": "david",
+            "mission": "ReThink Media strengthens advocacy movements by helping organizations communicate together, reach new audiences, and win lasting policy change. Its work spans representative democracy, civil and human rights, and U.S. foreign and security policy. ([rethinkmedia.org](https://rethinkmedia.org/our-values/))",
+            "ethos": "ReThink treats communications research and tools as shared movement resources rather than advantages for individual organizations. Its 2025 annual report documents that it gave 46 organizations access to media monitoring and database tools, putting that approach into practice. ([rethinkmedia.org](https://rethinkmedia.org/our-values/))",
+            "office_role": "Client Services gives mission-aligned organizations dedicated communications help, from audience research and message development to press outreach. The director scopes and staffs those engagements and oversees delivery so individual clients get support alongside ReThink’s coalition work. ([rethinkmedia.org](https://rethinkmedia.org/wp-content/uploads/ReThink-Client-Services-Guide-251210.pdf#page=3))",
+            "alignment": "Rodgers’s NRECA consulting shows that he can help a member-serving organization segment audiences and deliver communications tied to programs and events. His foundation work adds experience communicating across a national network, a useful parallel to ReThink’s shared communications support without implying policy advocacy experience.",
+            "thesis": "Rodgers brings hands-on client delivery, audience segmentation, and staff supervision to ReThink’s Client Services work, with a stronger case for leading delivery than for developing new business.",
+            "points": [
+              "Delivered NRECA member communications and database segmentation as a freelance consultant.",
+              "Supported registration for 12 NRECA courses and six major events and handled web and data workflows.",
+              "Supervised marketing and communications staff at Nielsen Automotive Group."
+            ],
+            "detail": "Reference the Ranked Choice Voting Resource Center engagement, where ReThink researched how election officials get information and used that research to plan conference outreach. In a short application answer, connect that sequence to Rodgers’s NRECA segmentation and event work: identify the audience, then choose the channel and outreach approach. Official guide: https://rethinkmedia.org/wp-content/uploads/ReThink-Client-Services-Guide-251210.pdf#page=3",
+            "detail_url": "https://rethinkmedia.org/blog/client-services-august-spotlight-ranked-choice-voting-resource-center-rcvrc/",
+            "concern": "The résumé shows consulting delivery and staff supervision, but not agency account leadership, new-client development, or a policy advocacy track record. State what Rodgers personally owned for NRECA and why shared communications support interests him, without recasting the job as lobbying or claiming a policy win.",
+            "avoid": "Do not turn NRECA consulting into a claim of managing an agency account portfolio, winning new business, or delivering legislative results. Answer the application questions rather than submitting a cover letter.",
+            "sources": [
+              {
+                "title": "Our Values — mission and approach to movement building",
+                "url": "https://rethinkmedia.org/our-values/"
+              },
+              {
+                "title": "2025 End-of-Year Report",
+                "url": "https://rethinkmedia.org/wp-content/uploads/2025-End-of-Year-Report.pdf"
+              },
+              {
+                "title": "ReThink Client Services Guide",
+                "url": "https://rethinkmedia.org/wp-content/uploads/ReThink-Client-Services-Guide-251210.pdf"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$97,500 - $140,000 per year",
+              "pay_unit": "year",
+              "pay_basis": "Published Washington, DC starting range floor; may vary by location",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "remote",
+              "deadline_time": "",
+              "materials": "Upload a résumé as a PDF with your name in the filename and answer the short application questions in lieu of a cover letter. ([jobs.gusto.com](https://jobs.gusto.com/postings/rethink-media-director-client-services-95917e1a-b1d6-473f-98a6-4320fa9fa5f6))",
+              "likely_start": 97500,
+              "full_time": true,
+              "immediate_review": true
+            },
+            "eligible": "yes",
+            "eligibility_uncertainties": "Confirm that the open-until-filled posting is still accepting applications.",
+            "completable": "Yes — if the posting is active, submit the named résumé PDF and short answers promptly.",
+            "generated": "2026-12-15"
+          }
+        },
+        {
+          "title": "Deputy Director, Communications",
+          "url": "https://protectdemocracy.recruitee.com/o/deputy-director-communications?gh_src=Fast+Forward+job+board",
+          "employer": "Protect Democracy",
+          "location": "Washington, DC",
+          "salary": "$141,000 - $166,000 per year",
+          "status": "Open until filled (posted 12/10/2026)",
+          "fit": "Supervised communications staff and led a CRM migration, demonstrating team management and workflow rollout experience.",
+          "stretch": false,
+          "note": "",
+          "deadline": "",
+          "section": "Nonprofits, Associations & Universities (DMV)",
+          "lens": {
+            "for": "david",
+            "mission": "Protect Democracy works to prevent the United States from becoming more authoritarian and to strengthen institutions that sustain a representative, multiparty democracy. ([protectdemocracy.org](https://protectdemocracy.org/about/))",
+            "ethos": "The organization works across ideological lines to defend free and fair elections and check abuses of power. It pairs litigation, including a challenge that helped secure certification of a lawful North Carolina election result, with policy advocacy and practical tools such as VoteShield for election administrators. ([protectdemocracy.org](https://protectdemocracy.org/about/))",
+            "office_role": "The Communications team brings Protect Democracy’s litigation, policy, and organizing work to public audiences and helps mobilize pro-democracy coalitions. The deputy brings communications into project planning early and coordinates priorities across earned media, editorial, creative, and digital work. ([protectdemocracy.org](https://protectdemocracy.org/about/))",
+            "alignment": "At the Recreational Boating & Fishing Foundation, David Rodgers wrote press releases, newsletters, and web content and prepared updates for executives and the board. That experience is relevant to how Protect Democracy explains litigation, policy, and organizing work to different audiences, but it is not evidence of democracy advocacy or cross-ideological coalition work.",
+            "thesis": "Rodgers’s case for the deputy role is that he combines hands-on public communications with staff supervision and experience leading a change in how a team delivers communications.",
+            "points": [
+              "Supervised marketing and communications staff at Nielsen Automotive Group.",
+              "Led Nielsen’s CRM migration and implemented lifecycle automation.",
+              "Produced press releases, newsletters, and TakeMeFishing.org content and prepared board and executive updates at the Recreational Boating & Fishing Foundation."
+            ],
+            "detail": "Reference The Authoritarian Playbook as an example of how the team helps journalists distinguish authoritarian threats from ordinary political disputes; use it to explain why precise language and editorial judgment matter in this role.",
+            "detail_url": "https://protectdemocracy.org/work/the-authoritarian-playbook/",
+            "concern": "His record does not establish rapid-response political communications or experience working with legal and policy teams. Lead with the staff and workflow experience he can verify, and explain how he would work with subject-matter experts without presenting that as something he has already done.",
+            "avoid": "Do not claim political press relationships, election-protection work, or crisis-response leadership. Avoid a generic statement about caring deeply about democracy in place of engaging with the team’s work.",
+            "sources": [
+              {
+                "title": "About Us — mission and strategy",
+                "url": "https://protectdemocracy.org/about/"
+              },
+              {
+                "title": "Our Impact — litigation, policy, technology, and public engagement",
+                "url": "https://protectdemocracy.org/our-impact/"
+              },
+              {
+                "title": "Campaigns & Coalitions",
+                "url": "https://protectdemocracy.org/news-resources/campaigns-coalitions/"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$141,000 - $166,000 per year",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of the published starting salary range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "remote",
+              "deadline_time": "",
+              "materials": "Complete the online application and upload PDFs of your résumé and cover letter. The form also requires responses about referral source, current location, work authorization, and interview-recording consent; consent itself is optional. ([protectdemocracy.recruitee.com](https://protectdemocracy.recruitee.com/o/deputy-director-communications?gh_src=Fast+Forward+job+board))",
+              "likely_start": 141000,
+              "full_time": null,
+              "immediate_review": false
+            },
+            "eligible": "yes",
+            "eligibility_uncertainties": "Confirm the posting is still accepting applications and answer the work-authorization question accurately.",
+            "completable": "Yes — résumé and tailored letter if still open.",
+            "generated": "2026-12-15"
+          }
         }
       ]
     }
