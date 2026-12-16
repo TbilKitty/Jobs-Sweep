@@ -44,6 +44,14 @@ separately from internships and temporary placements; hourly pay is annualized o
 jobs and labelled "est.". Passed deadlines move to a "Closed" section. Unpaid opportunities are excluded unless they are
 law-firm placements with credible evidence of a paid hiring pathway (labelled "UNPAID LAW-FIRM PIPELINE").
 
+## ✦ Wishing Well
+
+A sub-tab inside Audriana's tab (`…/#wishing-well`): current government-contracts and tax ATTORNEY roles in Maryland,
+DC, Chicago, Boston and Philadelphia, judged against her as of early 2028 (about 5.5 years of federal government contracting, JD
+December 2027, February 2028 bar taken with results pending). Each role shows readiness, gaps to close, steps to take this year, a salary
+ask with its argument and sources, and a remote/hybrid argument. Refreshes once a week after the regular sweep;
+no email. Settings under `my_sweep: wishing_well:` in `config.yaml`.
+
 ## One-time setup (about 20 minutes)
 
 1. **Create the repository.** On github.com, click **New repository**, name it `job-sweep`, choose **Private**, and click **Create**.

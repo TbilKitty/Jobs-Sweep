@@ -31,6 +31,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history, so the save step can bring in commits pushed while the sweep was running
 
       - uses: actions/setup-python@v5
         with:
@@ -69,5 +71,22 @@ jobs:
           git config user.name "job-sweep-bot"
           git config user.email "job-sweep-bot@users.noreply.github.com"
           git add data/ site/
-          git diff --cached --quiet || git commit -m "Log jobs sent and update archive $(date -u +%F)"
-          git push
+          if git diff --cached --quiet; then echo "Nothing to save."; exit 0; fi
+          git commit -m "Log jobs sent and update archive $(date -u +%F)"
+          # A sweep takes a while. If someone pushed to main in the meantime, bring those commits in (this run's
+          # data wins any conflict in data files), rebuild the page with the newest code, and try again.
+          for attempt in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            echo "main changed while the sweep was running; bringing in the newer commits (attempt $attempt)."
+            if ! git pull --rebase -X theirs origin main; then
+              git rebase --abort || true
+              echo "::error::Could not combine this run's data with the newer commits on main."
+              exit 1
+            fi
+            python -m sweep.rebuild || echo "::warning::Page rebuild failed; saving the data anyway."
+            git add site/
+            git diff --cached --quiet || git commit -m "Rebuild tracker page with the latest code $(date -u +%F)"
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not save after 5 attempts."
+          exit 1

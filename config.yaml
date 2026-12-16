@@ -128,8 +128,12 @@ my_sweep:
     - Maryland Office of the Public Defender, Legal Analyst / Paralegal II since July 2025: legislative testimony,
       statutory and administrative research, procurement analysis, fiscal and staffing recommendations,
       federal-grant analysis, audit rebuttal, litigation support. Current salary about $67,740.
-    - About four years of government proposal and contracting work: solicitation and SOW interpretation,
-      compliance matrices, procurement analysis, proposals, teaming/consortium agreements, NDAs.
+    - About 4.5 years (as of December 2026) of federal government-contracting work: proposal development,
+      procurement compliance, contract drafting and bid-protest litigation support. Legal research on the FAR, GAO
+      bid-protest decisions and case law; analyzing agency evaluation and procurement decisions; identifying potential
+      protest grounds; preparing evidentiary materials for the NIH CIO-SP4 procurement. Supported the Army MAPS pursuit:
+      teaming agreements and NDAs, contractor due diligence, solicitation analysis, subcontractor-utilization strategy
+      across multiple primes. Also solicitation/SOW interpretation, compliance matrices and consortium agreements.
     - Maryland Tax Court clerkship.
     - Coursework: federal income tax, partnership tax, tax practice and procedure, administrative law, business
       organizations, Data Science for Lawyers. Planned: corporate tax, tax policy, tax research and writing,
@@ -233,3 +237,37 @@ my_sweep:
     - "Exceptional DC/NoVA only: Miller & Chevalier, Caplin & Drysdale, Ivins Phillips & Barker, Crowell & Moring, Wiley Rein, PilieroMazza, Smith Pachter McWhorter"
 
   aggregator_domains: [handshake.com, joinhandshake.com, idealist.org, lawcrossing.com, psjd.org, symplicity.com, talent.com, jooble.org]
+
+  # ✦ WISHING WELL — post-graduation attorney roles to aim for (a sub-tab in Audriana's tab; no email).
+  # Judged against her as of early 2028: ~5.5 years federal government contracting, JD Dec 2027, Feb 2028 bar taken (results pending).
+  wishing_well:
+    enabled: true
+    every_days: 7          # searches at most once a week
+    keep_days: 60          # roles stay on the tab this long unless their deadline passes
+    per_practice: 8
+    places: "Maryland (Baltimore, Annapolis and the rest of the state); Washington, DC; Chicago; Boston; Philadelphia. Nowhere else."
+    practices:
+      govcon:
+        label: "government contracts attorney roles"
+        find: |
+          Government contracts / procurement attorney roles: associate (junior through mid-level) in a government
+          contracts practice, agency counsel or contracts attorney (GS-0905) at acquisition offices, bid-protest and
+          claims attorneys, in-house contracts counsel at government contractors, Assistant Attorney General
+          (procurement / contracts) and state or city procurement counsel.
+        sources: |
+          Law firms with government-contracts practices (Baltimore, DC, Chicago, Boston, Philadelphia offices); USAJOBS
+          0905 attorney postings (GSA, DoD components, NASA, VA, DHS, Army Corps, Navy, Air Force; Boards of Contract
+          Appeals; GAO Procurement Law); Maryland Office of the Attorney General, Maryland DGS, Baltimore City Law
+          Department; DC Office of the Attorney General and Office of Contracting & Procurement; large contractors'
+          own careers sites.
+      tax:
+        label: "tax attorney roles"
+        find: |
+          Tax attorney roles: associate in a tax / tax controversy / SALT / partnership tax / tax policy practice,
+          IRS Office of Chief Counsel attorney, Treasury Office of Tax Policy or Tax Legislative Counsel, DOJ Tax,
+          Tax Court-adjacent roles, state tax counsel (Comptroller of Maryland, DC OTR, Illinois, Massachusetts,
+          Pennsylvania), and Big Four tax attorney / tax controversy roles that hire JDs.
+        sources: |
+          Law firms with tax practices (Baltimore, DC, Chicago, Boston, Philadelphia offices); IRS Chief Counsel and
+          Treasury postings on USAJOBS; Comptroller of Maryland; DC Office of Tax and Revenue; Illinois, Massachusetts
+          and Pennsylvania revenue departments; Big Four firms' own careers sites.

@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import ai, lens, me, site, usajobs
+from . import ai, lens, me, site, usajobs, wish
 from .checks import SentLog, _parse_date, link_ok, rule_problems
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -155,6 +155,14 @@ def run_lens(cfg: dict, archive: dict, mine: dict | None, today: dt.date, save: 
         print("NOTE (lens):", n)
 
 
+def run_wish(cfg: dict, today: dt.date, save: bool) -> None:
+    """Weekly Wishing Well refresh for Audriana's tab. Never raises."""
+    try:
+        wish.refresh(cfg, today, save)
+    except Exception as e:
+        print(f"NOTE (wishing well): failed: {e}")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -225,6 +233,7 @@ def main() -> int:
         gid = site.add_run(archive, final, today, save=False) if final else None
         mine = run_mine(cfg, now, True, [])
         run_lens(cfg, archive, mine, today, save=False)
+        run_wish(cfg, today, save=False)
         site.render(archive, now, gid, out=out / "archive-preview.html", mine=mine)
         print("Dry run — nothing sent or saved. See out/email.html, out/my_email.html and out/archive-preview.html")
         return 0
@@ -241,6 +250,7 @@ def main() -> int:
     if mine is None:
         mine = me.load_archive()
     run_lens(cfg, archive, mine, today, save=True)
+    run_wish(cfg, today, save=True)
     site.render(archive, now, gid, mine=mine)
     # Fail the workflow (GitHub emails you) if both of David's sources broke, or Audriana's sweep broke.
     return 1 if len(notes) >= 2 or my_problems else 0

@@ -95,8 +95,19 @@ def render(archive: dict, now: dt.datetime, latest_id: str | None = None, out: P
     aviews = {i["url"]: views.derive(i, "audriana", i.get("found") or r["date"]) for r in my_runs for i in r["items"]}
     order = [n for n, _ in views.REGIONS] + ["Other"]
     present = lambda vs: [r for r in order if any(v["region"] == r for v in vs.values())]
+    # ✦ Wishing Well (Audriana's tab): readiness first, then the highest ask
+    from . import wish
+    w = wish.load()
+    today_iso = now.date().isoformat()
+    wish_roles = [dict(r, ready_i=wish.READINESS.index(r["readiness"]) if r["readiness"] in wish.READINESS else 1)
+                  for r in w.get("roles", []) if not r.get("deadline_iso") or r["deadline_iso"] >= today_iso]
+    wish_roles.sort(key=lambda r: (r["ready_i"], -(r.get("salary_ask") or r.get("likely_start") or 0)))
+    city_order = ["Maryland", "Washington, DC", "Chicago", "Boston", "Philadelphia", "Other"]
     env = Environment(loader=FileSystemLoader(ROOT / "sweep" / "templates"), autoescape=select_autoescape(["html"]))
     html = env.get_template("archive.html").render(
+        wish_roles=wish_roles, wish_readiness=list(wish.READINESS),
+        wish_cities=[c for c in city_order if any(r["city"] == c for r in wish_roles)],
+        wish_updated=(ap_date(dt.date.fromisoformat(w["updated"])) if w.get("updated") else ""),
         dviews=dviews, aviews=aviews, david_regions=present(dviews), my_regions=present(aviews),
         groups=groups, latest=latest, my_runs=my_runs, my_latest_id=(my_runs[0]["id"] if my_runs else ""),
         my_count=sum(len(r["items"]) for r in my_runs),

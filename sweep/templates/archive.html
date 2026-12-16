@@ -115,6 +115,35 @@ article .applied-date{color:var(--maroon);font-weight:700}
 #panel-mine .emph .big,#panel-mine .emph .days{color:#4a1d3f}
 #panel-mine .emph .row b{color:#334155}
 #panel-mine .closed-box{border-color:#e4dccb;background:#fffdf8}
+/* ── ✦ Wishing Well (inside Audriana's tab) */
+#panel-mine .aud-switch{display:flex;gap:6px;margin:16px 0 4px}
+#panel-mine .aud-switch button{font:600 15px/1 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;cursor:pointer;padding:10px 18px;border-radius:999px;border:1px solid #cdbfcb;background:#fffdf8;color:#4a1d3f}
+#panel-mine .aud-switch button[aria-selected=true]{background:#4a1d3f;color:#fbf7ee;border-color:#4a1d3f}
+#panel-mine .aud-switch button.wishbtn[aria-selected=true]{background:linear-gradient(120deg,#4a1d3f,#7b4a6a 60%,#a8822e);border-color:#a8822e}
+#panel-mine .wish-hero{margin:14px 0 6px;padding:22px 22px 18px;border-radius:16px;background:radial-gradient(120% 140% at 0% 0%,#5a2a4c 0%,#4a1d3f 45%,#2e1428 100%);color:#fbf1dc;position:relative;overflow:hidden}
+#panel-mine .wish-hero::after{content:"✦  ·  ✧  ·  ✦";position:absolute;right:20px;top:14px;color:#d9b45a;letter-spacing:.2em;font-size:14px;opacity:.8}
+#panel-mine .wish-hero h2{font:600 28px/1.15 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;margin:0;color:#fbf1dc}
+#panel-mine .wish-hero p{color:#ead9c0;margin:8px 0 0;max-width:72ch;font-size:14.5px}
+#panel-mine .wish-hero .asof{font-size:12.5px;color:#d9b45a;letter-spacing:.06em;text-transform:uppercase;margin-top:12px}
+#panel-mine .wish-card{background:#fffdf8;border:1px solid #e4dccb;border-top:4px solid #a8822e;border-radius:12px;padding:14px 16px;font-size:14px}
+#panel-mine .wish-card h3{font:600 17px/1.3 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;margin:6px 0 2px}
+#panel-mine .wish-card h3 a{color:#4a1d3f;text-decoration:none}
+#panel-mine .wish-card h3 a:hover{text-decoration:underline}
+#panel-mine .ready{font-size:11.5px;font-weight:800;letter-spacing:.05em;padding:2px 9px;border-radius:999px}
+#panel-mine .ready-0{background:#e7f2e9;color:#1f5f3a}
+#panel-mine .ready-1{background:#f6ecd0;color:#6b4e0e}
+#panel-mine .ready-2{background:#efe4ee;color:#4a1d3f}
+#panel-mine .ask{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 6px}
+#panel-mine .ask > div{background:#fbf7ee;border:1px solid #ece2cc;border-radius:9px;padding:8px 10px}
+#panel-mine .ask .lbl{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#64748b}
+#panel-mine .ask .val{font-weight:800;color:#4a1d3f;font-size:16px}
+#panel-mine .ask .val.gold{color:#7a5a12}
+#panel-mine .wish-card h4{margin:10px 0 2px;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:#64748b}
+#panel-mine .wish-card p{margin:0;color:#334155}
+#panel-mine .wish-card .whyw{font-style:italic;color:#6b3a5c;margin-top:10px}
+#panel-mine .wish-card details{margin-top:8px}
+#panel-mine .wish-card summary{cursor:pointer;font-weight:600;color:#4a1d3f;font-size:13px}
+#panel-mine .wish-empty{margin:16px 0;padding:18px;border:1px dashed #cdbfcb;border-radius:12px;color:#64748b;background:#fffdf8}
 /* ── Mission & Cover-Letter Lens (both tabs; each tab sets its own colours below) */
 .lens{--l-accent:var(--maroon);--l-ink:var(--ink);--l-muted:var(--muted);--l-bg:#fffaf0;--l-line:var(--line);--l-gold:#8a6410;
   margin-top:10px;border:1px solid var(--l-line);border-radius:10px;background:var(--l-bg);font-size:13.5px}
@@ -310,6 +339,11 @@ article .applied-date{color:var(--maroon);font-weight:700}
 <div id="panel-mine" class="panel" role="tabpanel" aria-labelledby="tab-mine" data-store="aud" data-noun="Opportunity" data-warn="{{ my_warn }}" hidden>
 <div class="a-head"><h2>{{ my_title }}</h2>
 <p>Government contracts · Tax · Policy development · Legislative — jobs and student opportunities, Tuesdays and Thursdays.</p></div>
+<div class="aud-switch" role="tablist" aria-label="Audriana's sections">
+<button type="button" role="tab" data-aud="opps" aria-selected="true">Opportunities</button>
+<button type="button" role="tab" class="wishbtn" data-aud="wish" aria-selected="false" tabindex="-1">✦ Wishing Well{% if wish_roles %} ({{ wish_roles|length }}){% endif %}</button>
+</div>
+<div class="aud-opps">
 {% if not my_runs %}<p class="empty-tab">Nothing here yet. Opportunities appear after the next Tuesday or Thursday sweep.</p>{% endif %}
 {% if my_runs %}
 {{ view_bar('mine') }}
@@ -368,6 +402,41 @@ article .applied-date{color:var(--maroon);font-weight:700}
 {% endfor %}</div></section>
 {% endfor %}{{ tail('Opportunity') }}
 </div>
+<div class="aud-wish" hidden>
+<div class="wish-hero"><h2>The Wishing Well</h2>
+<p>Government-contracts and tax attorney roles open right now, the kind that will be waiting after December 2027. Each one is measured against you <em>at graduation</em>, with what to close, what to ask for, and how to make the case for remote or hybrid.</p>
+<p class="asof">Judged as of early 2028 · JD conferred Dec 2027 · Feb 2028 bar taken, results pending · ~5.5 years in federal government contracting{% if wish_updated %} · refreshed {{ wish_updated }}{% endif %}</p></div>
+{% if not wish_roles %}<p class="wish-empty">The first wishes arrive with the next sweep. It refreshes once a week.</p>{% else %}
+<div class="fbar wish-filters">
+<div class="frow"><span class="flabel">Practice</span><button type="button" class="fchip" data-wish-group="practice" data-wish-value="govcon" aria-pressed="false">Government Contracts</button><button type="button" class="fchip" data-wish-group="practice" data-wish-value="tax" aria-pressed="false">Tax</button></div>
+<div class="frow"><span class="flabel">City</span>{% for c in wish_cities %}<button type="button" class="fchip" data-wish-group="city" data-wish-value="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}</div>
+<div class="frow"><span class="flabel">Readiness</span>{% for r in wish_readiness %}<button type="button" class="fchip" data-wish-group="readiness" data-wish-value="{{ loop.index0 }}" aria-pressed="false">{{ r }}</button>{% endfor %}</div>
+</div>
+<p class="wish-count count-w" role="status"></p>
+<div class="grid wish-grid">
+{% for w in wish_roles %}<article class="wish-card" data-practice="{{ w.practice }}" data-city="{{ w.city }}" data-readiness="{{ w.ready_i }}">
+<div class="tags"><span class="ready ready-{{ w.ready_i }}">{{ w.readiness }}</span><span class="tag">{{ 'Government Contracts' if w.practice == 'govcon' else 'Tax' }}</span><span class="tag">{{ w.level|capitalize }}</span></div>
+<h3><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a></h3>
+<p class="employer">{{ w.employer }} <span>· {{ w.location }}{% if w.arrangement and w.arrangement != 'not stated' %} · {{ w.arrangement|capitalize }}{% endif %}</span></p>
+<div class="ask"><div><div class="lbl">Posted pay</div><div class="val">{{ w.salary }}</div></div>
+<div><div class="lbl">Your ask at graduation</div><div class="val gold">{{ w.salary_range or ('$%s'|format('{:,.0f}'.format(w.salary_ask)) if w.salary_ask else 'See argument') }}</div></div></div>
+<h4>You at graduation</h4><p>{{ w.match_at_grad }}</p>
+<h4>Gaps to close</h4><p>{{ w.gaps }}</p>
+<h4>This year, to get closer</h4><p>{{ w.steps_now }}</p>
+<h4>Salary argument</h4><p>{{ w.salary_argument }}{% for src in w.salary_sources %} <a href="{{ src.url }}" target="_blank" rel="noopener">[{{ src.title }}]</a>{% endfor %}</p>
+<h4>Remote / hybrid argument</h4><p>{{ w.work_mode_argument }}</p>
+{% if w.why_wish %}<p class="whyw">✦ {{ w.why_wish }}</p>{% endif %}
+<details><summary>Posting details</summary>
+<h4>Duties</h4><p>{{ w.duties }}</p>
+<h4>Required</h4><p>{{ w.required }}{% if w.years_required %} · {{ w.years_required }}{% endif %}</p>
+{% if w.preferred %}<h4>Preferred</h4><p>{{ w.preferred }}</p>{% endif %}
+<h4>Bar admission</h4><p>{{ w.bar_required or 'Not stated' }}</p>
+<h4>Deadline</h4><p>{{ w.deadline or 'None stated' }}</p>
+</details>
+</article>
+{% endfor %}</div>{% endif %}
+</div>
+</div>
 <div id="dismissal-popup" class="card-actions" hidden>
 <span role="status" id="dismissal-message"></span>
 <button type="button" id="undo-dismissal">JK, put it back!</button>
@@ -388,9 +457,9 @@ function showTab(name) {
 }
 function tabFromHash() {
   const h = location.hash;
-  const mineTab = h === '#opportunities' || h === '#internships' || h.startsWith('#aud-');
+  const mineTab = h === '#opportunities' || h === '#internships' || h === '#wishing-well' || h.startsWith('#aud-');
   showTab(mineTab ? 'mine' : 'jobs');
-  if (h.length > 1 && !['#opportunities', '#internships'].includes(h)) document.getElementById(h.slice(1))?.scrollIntoView();
+  if (h.length > 1 && !['#opportunities', '#internships', '#wishing-well'].includes(h)) document.getElementById(h.slice(1))?.scrollIntoView();
 }
 tabs.jobs.addEventListener('click', () => { history.replaceState(null, '', location.pathname); showTab('jobs'); });
 tabs.mine.addEventListener('click', () => { history.replaceState(null, '', '#opportunities'); showTab('mine'); });
@@ -716,6 +785,38 @@ function initPanel(root) {
   })();
 }
 document.querySelectorAll('.panel').forEach(initPanel);
+// ── Audriana's two sections: Opportunities and ✦ Wishing Well (#wishing-well opens it directly)
+(() => {
+  const root = document.querySelector('#panel-mine');
+  if (!root) return;
+  const btns = [...root.querySelectorAll('.aud-switch [data-aud]')];
+  const parts = {opps: root.querySelector('.aud-opps'), wish: root.querySelector('.aud-wish')};
+  function show(name, push) {
+    for (const b of btns) { const on = b.dataset.aud === name; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; }
+    parts.opps.hidden = name !== 'opps';
+    parts.wish.hidden = name !== 'wish';
+    if (push) history.replaceState(null, '', name === 'wish' ? '#wishing-well' : '#opportunities');
+  }
+  for (const b of btns) b.addEventListener('click', () => show(b.dataset.aud, true));
+  window.addEventListener('hashchange', () => { if (location.hash === '#wishing-well') { showTab('mine'); show('wish'); } });
+  if (location.hash === '#wishing-well') { showTab('mine'); show('wish'); }
+  const cards = [...root.querySelectorAll('.wish-card')];
+  const chips = [...root.querySelectorAll('[data-wish-group]')];
+  const count = root.querySelector('.count-w');
+  function filter() {
+    const by = {};
+    for (const c of chips) if (c.getAttribute('aria-pressed') === 'true') (by[c.dataset.wishGroup] ||= []).push(c.dataset.wishValue);
+    let n = 0;
+    for (const card of cards) {
+      card.hidden = !Object.entries(by).every(([g, v]) => v.includes(card.dataset[g]));
+      if (!card.hidden) n++;
+    }
+    if (count) count.textContent = n === 0 ? 'No roles match these filters.' : n + (n === 1 ? ' role' : ' roles');
+  }
+  for (const c of chips) c.addEventListener('click', () => { c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true')); filter(); });
+  filter();
+})();
+
 const allowSparkles = window.matchMedia('(prefers-reduced-motion: no-preference)');
 let lastSpark = -Infinity;
 window.addEventListener('pointermove', event => {
