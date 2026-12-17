@@ -3482,6 +3482,345 @@
           }
         }
       ]
+    },
+    {
+      "id": "sweep-2026-12-17",
+      "title": "Job Sweep · Dec. 17, 2026",
+      "kind": "sweep",
+      "date": "2026-12-17",
+      "jobs": [
+        {
+          "title": "Customer Experience Strategist, GS-13",
+          "url": "https://www.usajobs.gov:443/job/896880800",
+          "employer": "Washington Headquarters Services",
+          "location": "Alexandria, VA",
+          "salary": "$121,785 – $158,322 per year",
+          "status": "Closes 12/22/2026",
+          "fit": "CRM automation and member engagement transfer, but formal customer experience strategy is not demonstrated.",
+          "stretch": true,
+          "note": "",
+          "deadline": "2026-12-22",
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "Washington Headquarters Services (WHS) provides shared administrative and operational services so defense organizations and other federal partners can carry out their missions. It also operates and maintains the Pentagon Reservation and other designated facilities in the National Capital Region. ([whs.mil](https://www.whs.mil/aboutwhs?utm_source=openai))",
+            "ethos": "WHS centralizes functions such as facilities, contracting, and personnel support to reduce duplicated work across the department. It has used quarterly surveys of the organizations it serves to identify service improvements and incorporated customer experience into its submission to the department’s Annual Performance Plan. ([whs.mil](https://www.whs.mil/aboutwhs?utm_source=openai))",
+            "office_role": "The Planning, Performance, and Integration Office sets common performance standards across WHS and coordinates work across its service lines. The strategist uses feedback and service data to identify where customers run into problems and recommend changes to leadership. ([usajobs.gov](https://www.usajobs.gov/job/896880800))",
+            "alignment": "WHS uses feedback to improve shared services for defense organizations and other federal partners. David Rodgers brings relevant experience from the service user’s side: he supported course and event registration for NRECA members and implemented lifecycle automation during a CRM migration at Nielsen Automotive Group.",
+            "thesis": "David can bring hands-on experience improving service communications and workflows to the Planning, Performance, and Integration Office as it turns customer feedback into recommendations for service teams and leadership.",
+            "points": [
+              "Managed a CRM migration with lifecycle automation at Nielsen Automotive Group.",
+              "Supported NRECA member communications and registration for 12 courses and six major events.",
+              "Handled database segmentation and web and data workflows in his consulting practice."
+            ],
+            "detail": "Reference the WHS customer-experience survey and its commitment to sharing results and follow-up actions with customer organizations. Use it to explain why David would focus not just on collecting feedback, but also on telling service users what changed in response.",
+            "detail_url": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=104467901#page=1",
+            "concern": "Formal customer-experience strategy, journey mapping, service benchmarking, and executive dashboard ownership are not demonstrated. Describe his actual role in the CRM migration and registration workflows, and distinguish that experience from the formal methods he would need to apply at WHS.",
+            "avoid": "Do not relabel CRM automation as an enterprise customer-experience program or imply prior defense or federal performance-management experience.",
+            "sources": [
+              {
+                "title": "About WHS: Mission and organizational history",
+                "url": "https://www.whs.mil/aboutwhs"
+              },
+              {
+                "title": "DoD Directive 5110.04: Washington Headquarters Services",
+                "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/511004p.pdf#page=1"
+              },
+              {
+                "title": "WHS Services and Information: Planning, Performance and Integration",
+                "url": "https://www.whs.mil/services-and-information"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$121,785 - $158,322 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted minimum; GS-13 step 1",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (EST)",
+              "materials": "Online application and questionnaire; PDF resume of no more than two pages with at least 0.5-inch margins and 10-point type, documenting qualifications, employment dates, and weekly hours; USA Hire assessment; and applicable SF-50 or other eligibility, preference, or appointment documentation. Cover letter optional.",
+              "likely_start": 121785,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm that David falls within an eligible hiring area or appointment category and that his resume documents the required GS-13 specialized experience, dates, and weekly hours.",
+            "completable": "Tight — for the December 22, 2026 deadline, prioritize the two-page federal resume, questionnaire, and applicable eligibility documents; check the USA Hire timing and skip the optional letter if needed.",
+            "generated": "2026-12-17"
+          }
+        },
+        {
+          "title": "Creative Services Director, GS-15",
+          "url": "https://www.usajobs.gov:443/job/896881300",
+          "employer": "U.S. Agency for Global Media",
+          "location": "Washington, DC",
+          "salary": "$169,279 – $197,200 per year",
+          "status": "Closes 01/06/2027",
+          "fit": "TV advertising and digital brand leadership transfer, but overseeing creative production across broadcast and streaming is unproven.",
+          "stretch": true,
+          "note": "",
+          "deadline": "2027-01-06",
+          "section": "Federal (MD/DC/NoVA duty stations)",
+          "lens": {
+            "for": "david",
+            "mission": "The U.S. Agency for Global Media uses civilian international broadcasting and digital media to inform and engage audiences worldwide in support of freedom and democracy. ([usagm.gov](https://www.usagm.gov/who-we-are/mission/))",
+            "ethos": "USAGM directs programming toward audiences with limited access to free, balanced news. Its statutory standards require accurate, objective, and comprehensive reporting, and its editorial firewall protects journalists from political interference. ([usagm.gov](https://www.usagm.gov/networks/?utm_source=openai))",
+            "office_role": "Within Voice of America’s Programming Directorate, the Creative Services Unit helps audiences recognize and find VOA programming through a consistent visual identity and promotions tailored to television, podcasts, streaming, and digital platforms. The director advises VOA leadership on brand strategy and oversees creative production, rather than setting newsroom coverage. ([usajobs.gov](https://www.usajobs.gov/job/896881300?utm_source=openai))",
+            "alignment": "USAGM serves audiences with limited access to free, balanced news, and VOA’s Creative Services Unit helps those audiences recognize and find its programming. David’s closest alignment is in making content visible and recognizable through TV advertising, digital brand management, and web content—not in producing or directing journalism.",
+            "thesis": "David offers marketing director experience in TV and digital campaigns, brand management, and staff supervision that could help VOA audiences find its programming without blurring the line between promotion and editorial decisions.",
+            "points": [
+              "Managed an $800,000 marketing budget covering TV and Google Ads at Nielsen Automotive Group.",
+              "Supervised marketing and communications staff at Nielsen Automotive Group.",
+              "Directed marketing for 21 Conte’s Bike Shop locations and two e-commerce sites, with responsibility for email and social channels."
+            ],
+            "detail": "Reference the VOA Charter’s requirement to explain U.S. policies clearly while also airing responsible discussion and opinion about them. Use it to show that David understands the distinction between helping audiences find VOA programming and deciding what its journalists cover.",
+            "detail_url": "https://www.usagm.gov/networks/voa/",
+            "concern": "This is a GS-15 stretch: TV advertising and staff supervision do not establish leadership of a broadcast and streaming creative-production unit or ownership of accessibility standards. State what he actually managed and let the specialized-experience requirements determine whether to apply.",
+            "avoid": "Do not present paid TV advertising as newsroom or broadcast production leadership, claim supervision of an eight-to-ten-person creative unit, or frame VOA’s work as selling U.S. policy.",
+            "sources": [
+              {
+                "title": "USAGM Mission and VOA Charter",
+                "url": "https://www.usagm.gov/who-we-are/mission/"
+              },
+              {
+                "title": "USAGM Editorial Firewall",
+                "url": "https://www.usagm.gov/who-we-are/firewall/"
+              },
+              {
+                "title": "U.S. International Broadcasting Act: Standards and Principles",
+                "url": "https://uscode.house.gov/us/usc/119-124/t22/s6202/"
+              },
+              {
+                "title": "Voice of America: Programming and distribution",
+                "url": "https://www.usagm.gov/networks/voa/"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$169,279 - $197,200 per year",
+              "pay_unit": "year",
+              "pay_basis": "Posted minimum; GS-15 step 1",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "in person",
+              "deadline_time": "11:59 PM (ET)",
+              "materials": "Two-page resume with contact information, education, and detailed work experience, including schedules, dates, and titles; completed occupational questionnaire; and veterans’ preference or ICTAP documentation if claimed.",
+              "likely_start": 169279,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the hiring area and whether David’s documented work meets the vacancy’s GS-15 specialized-experience requirements, particularly for creative-production leadership.",
+            "completable": "Yes — for the January 6, 2027 deadline, the two-page resume and questionnaire are manageable if he confirms eligibility before tailoring them.",
+            "generated": "2026-12-17"
+          }
+        },
+        {
+          "title": "Marketing Communications Manager, Operations Officer III - Baltimore City Department of Information & Technology",
+          "url": "https://baltimorecity.wd1.myworkdayjobs.com/External/job/401-E-Fayette-St/Marketing-Communications-Manager--Operations-Officer-III---Baltimore-City-Department-of-Information---Technology_R0021004",
+          "employer": "City of Baltimore",
+          "location": "Baltimore, MD",
+          "salary": "$83,530.00 - $133,471.00 Annually",
+          "status": "Closes 12/29/2026",
+          "fit": "Led marketing staff, coordinated multi-location campaigns, and managed media relations and community outreach.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-29",
+          "section": "Maryland",
+          "lens": {
+            "for": "david",
+            "mission": "Baltimore City DOT connects neighborhoods so they can thrive. It maintains and improves streets, sidewalks, bridges, and other public rights-of-way so people can travel safely, reliably, and efficiently by different modes. ([planning.baltimorecity.gov](https://planning.baltimorecity.gov/sites/default/files/DOT%20Narrative%20Introduction%20FY%202023-2028.pdf#page=1))",
+            "ethos": "The department treats street safety and equitable access as design requirements, not just traffic-management goals. The Complete Streets ordinance requires a connected network for all modes and public input on annual progress, while Toward Zero Baltimore prioritizes preventing roadway deaths and serious injuries. ([codes.baltimorecity.gov](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/26/index.full.html?utm_source=openai))",
+            "office_role": "This vacancy is in Baltimore City Information & Technology (BCIT), not the transportation department described in the supplied profile. BCIT provides shared technology infrastructure and resident-facing services such as 311; the posting gives a general Operations Officer description and does not specify which programs this manager would handle. ([planning.baltimorecity.gov](https://planning.baltimorecity.gov/sites/default/files/BCIT%20Narrative%20Introduction%20FY22-27.pdf#page=1))",
+            "alignment": "Baltimore City Information & Technology supports services residents need to find and use, including nonemergency 311. David has relevant experience explaining programs to NRECA members, supporting registration, and coordinating communications across 21 Conte’s Bike Shop locations.",
+            "thesis": "David can bring multi-location campaign leadership, audience segmentation, and hands-on web communications experience to help BCIT explain city services clearly to residents.",
+            "points": [
+              "Directed marketing across 21 Conte’s Bike Shop locations and two e-commerce sites.",
+              "Supported NRECA member communications and registration for 12 courses and six major events.",
+              "Managed TakeMeFishing.org web content at the Recreational Boating & Fishing Foundation."
+            ],
+            "detail": "Reference BCIT’s support for nonemergency 311. Use it as an example of where clear public communications matter: residents need to know what the service is for and how to use it. Do not assume this position owns 311 communications.",
+            "detail_url": "https://planning.baltimorecity.gov/sites/default/files/BCIT%20Narrative%20Introduction%20FY22-27.pdf#page=1",
+            "concern": "The posting does not identify the programs this manager would handle, and David has not demonstrated municipal IT communications experience. Show how his member and customer communications transfer to resident-facing services without claiming responsibility for city technology operations.",
+            "avoid": "Do not use Baltimore DOT’s Complete Streets ordinance or roadway safety priorities as BCIT’s mission, or imply that David has managed 311 or emergency dispatch communications.",
+            "sources": [
+              {
+                "title": "Baltimore City DOT: Capital improvement program overview",
+                "url": "https://planning.baltimorecity.gov/sites/default/files/DOT%20Narrative%20Introduction%20FY%202023-2028.pdf#page=1"
+              },
+              {
+                "title": "Baltimore City Code, Article 26: Surveys, Streets, and Highways",
+                "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/26/index.full.html"
+              },
+              {
+                "title": "Baltimore City Information Technology: Agency overview",
+                "url": "https://planning.baltimorecity.gov/sites/default/files/BCIT%20Narrative%20Introduction%20FY22-27.pdf#page=1"
+              },
+              {
+                "title": "City of Baltimore posting: Marketing Communications Manager, Operations Officer III",
+                "url": "https://baltimorecity.wd1.myworkdayjobs.com/External/job/401-E-Fayette-St/Marketing-Communications-Manager--Operations-Officer-III---Baltimore-City-Department-of-Information---Technology_R0021004"
+              }
+            ],
+            "mission_confidence": "uncertain",
+            "confidence": "uncertain",
+            "facts": {
+              "pay_posted": "$83,530.00 - $133,471.00 Annually",
+              "pay_unit": "year",
+              "pay_basis": "Explicit hiring salary: $83,530.00 Annually",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "not stated",
+              "deadline_time": "12:00 AM",
+              "materials": "Completed city application with enough detail about education, training, and experience to establish eligibility; supplemental questions if requested. The posting does not list a separate resume or cover letter requirement.",
+              "likely_start": 83530,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Confirm the Operations Officer III minimum qualifications and whether David’s business degree and documented management experience satisfy the applicable education and experience requirements.",
+            "completable": "Yes — for the December 29, 2026 deadline, prioritize the detailed city application and any supplemental questions; no separate cover letter is listed.",
+            "generated": "2026-12-17"
+          }
+        },
+        {
+          "title": "ESIA Marketing and Communications Director",
+          "url": "https://www.gwu.jobs/postings/130649",
+          "employer": "The George Washington University",
+          "location": "Washington, DC",
+          "salary": "$90,776.20 - $157,907.24",
+          "status": "Closes 12/24/2026",
+          "fit": "Director experience spans brand strategy, digital campaigns, media relations, executive messaging, and major event promotion.",
+          "stretch": false,
+          "note": "",
+          "deadline": "2026-12-24",
+          "section": "Nonprofits, Associations & Universities (DMV)",
+          "lens": {
+            "for": "david",
+            "mission": "The George Washington University prepares graduates for civic-minded leadership and uses its location in the nation’s capital to bring scholars and practitioners together in service of the public good. It advances discovery and creative work with an impact in local communities and around the world. ([trustees.gwu.edu](https://trustees.gwu.edu/governing-documents))",
+            "ethos": "GW’s strategic framework makes student success and research growth its two principal measures of progress. It calls for expanding access to D.C.-based internships, research, and civic engagement, and for tracking retention, graduation, sponsored research, and scholarly output. ([strategicframework.gwu.edu](https://strategicframework.gwu.edu/?utm_source=openai))",
+            "office_role": "The Elliott School’s marketing and communications function brings faculty research and public programming to policy and public audiences while helping prospective students discover its programs. The director reports to GW’s communications and marketing vice president, with an indirect reporting line to the Elliott School dean. ([elliott.gwu.edu](https://elliott.gwu.edu/about))",
+            "alignment": "The Elliott School helps prospective students discover its programs and brings faculty research and public programming to policy and public audiences. At the Recreational Boating & Fishing Foundation, David used press releases, newsletters, and web content to reach public audiences; his NRECA work adds experience communicating with people considering courses and events.",
+            "thesis": "David brings director-level marketing leadership and hands-on editorial experience to help Elliott reach prospective students and make its research and public programming easier to find.",
+            "points": [
+              "Advanced from Marketing Coordinator to Communications Manager at the Recreational Boating & Fishing Foundation, working on press releases, newsletters, and TakeMeFishing.org content.",
+              "Directed marketing for 21 Conte’s Bike Shop locations and two e-commerce sites, including email, social media, and event promotion.",
+              "Supported NRECA member communications and registration for 12 courses and six major events."
+            ],
+            "detail": "Reference Elliott 360, the school’s monthly newsletter. Connect its mix of student, alumni, faculty, and community stories to David’s newsletter and web publishing experience, and explain how he would tailor stories for distinct audiences.",
+            "detail_url": "https://elliott.gwu.edu/news-events",
+            "concern": "David has not demonstrated graduate admissions marketing or academic research communications. Present course-registration work as adjacent experience, not an enrollment result, and explain how he would partner with admissions and faculty to develop accurate, useful content.",
+            "avoid": "Do not claim enrollment gains, faculty communications experience, or international affairs expertise; the case is for communications leadership, not policy credentials.",
+            "sources": [
+              {
+                "title": "GW Board of Trustees: Mission approved March 19, 2026",
+                "url": "https://trustees.gwu.edu/governing-documents"
+              },
+              {
+                "title": "Raising Higher: GW Strategic Framework",
+                "url": "https://strategicframework.gwu.edu/"
+              },
+              {
+                "title": "Elliott School of International Affairs: About and mission",
+                "url": "https://elliott.gwu.edu/about"
+              },
+              {
+                "title": "GW Office of Communications and Marketing",
+                "url": "https://communications.gwu.edu/"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$90,776.20 - $157,907.24",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of published hiring range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "",
+              "materials": "Resume and cover letter; required application questions on current GW employment, introductory employment period status, and salary expectations.",
+              "likely_start": 90776.2,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify the posting’s minimum education and experience requirements, including whether higher-education or admissions experience is required rather than preferred.",
+            "completable": "Yes — for the December 24, 2026 deadline, prepare the tailored resume and required letter, and leave time for GW’s employment-status and salary questions.",
+            "generated": "2026-12-17"
+          }
+        },
+        {
+          "title": "Executive Director of Media Relations",
+          "url": "https://www.gwu.jobs/postings/130690",
+          "employer": "The George Washington University",
+          "location": "Washington, DC",
+          "salary": "$117,875.00 - $214,251.07",
+          "status": "Closes 12/23/2026",
+          "fit": "Press outreach and executive communications transfer, but university-wide crisis response and faculty media training are unproven.",
+          "stretch": true,
+          "note": "",
+          "deadline": "2026-12-23",
+          "section": "Nonprofits, Associations & Universities (DMV)",
+          "lens": {
+            "for": "david",
+            "mission": "The George Washington University prepares graduates for civic-minded leadership and uses its location in the nation’s capital to bring scholars and practitioners together in service of the public good. It advances discovery and creative work with an impact in local communities and around the world. ([trustees.gwu.edu](https://trustees.gwu.edu/governing-documents))",
+            "ethos": "GW’s strategic framework makes student success and research growth its two principal measures of progress. It calls for expanding access to D.C.-based internships, research, and civic engagement, and for tracking retention, graduation, sponsored research, and scholarly output. ([strategicframework.gwu.edu](https://strategicframework.gwu.edu/?utm_source=openai))",
+            "office_role": "GW’s Office of Media Relations is the university’s main point of contact for journalists, connecting them with faculty experts and helping students, faculty, and staff share their work with the public. It also coordinates official media statements and outreach so GW can communicate accurately and promptly. ([mediarelations.gwu.edu](https://mediarelations.gwu.edu/about-us))",
+            "alignment": "GW’s Office of Media Relations connects journalists with faculty experts and coordinates timely, accurate university statements. David’s press releases, public-facing content, and board and executive updates at the Recreational Boating & Fishing Foundation are relevant to that work, though they do not establish university spokesperson experience.",
+            "thesis": "David’s progression into communications management, experience writing for public audiences and senior leaders, and event communications background give him a credible case for a functional media-relations leadership role, with university-wide crisis response as a significant stretch.",
+            "points": [
+              "Prepared press releases and newsletters as part of his communications work at the Recreational Boating & Fishing Foundation.",
+              "Prepared board and executive updates at the Recreational Boating & Fishing Foundation.",
+              "Handled event marketing at Conte’s Bike Shop, including for DC Bike Ride."
+            ],
+            "detail": "Reference GW’s Media Relations Policy, which centralizes approval of official press materials and identifies the executive director as an authorized spokesperson. Use it to distinguish David’s experience preparing public and executive communications from the formal approval and spokesperson authority this role carries.",
+            "detail_url": "https://compliance.gwu.edu/media-relations-policy",
+            "concern": "This is a stretch in scope: university-wide crisis response, faculty media training, and authorized spokesperson work are unproven. Be explicit about what David wrote or coordinated and avoid implying he made final decisions on sensitive statements.",
+            "avoid": "Do not equate event promotion with press logistics for Commencement or dignitary visits, or equate board updates with leading crisis communications.",
+            "sources": [
+              {
+                "title": "Board of Trustees — Governing Documents and Mission Statement",
+                "url": "https://trustees.gwu.edu/governing-documents"
+              },
+              {
+                "title": "GW Strategic Framework",
+                "url": "https://strategicframework.gwu.edu/"
+              },
+              {
+                "title": "Office of Media Relations — About Us",
+                "url": "https://mediarelations.gwu.edu/about-us"
+              },
+              {
+                "title": "GW Media Relations Policy",
+                "url": "https://compliance.gwu.edu/media-relations-policy"
+              }
+            ],
+            "mission_confidence": "officially stated",
+            "confidence": "reasonably inferred",
+            "facts": {
+              "pay_posted": "$117,875.00 - $214,251.07",
+              "pay_unit": "year",
+              "pay_basis": "Lower end of the posted hiring range",
+              "employment": "permanent",
+              "benefits": "Yes",
+              "arrangement": "hybrid",
+              "deadline_time": "",
+              "materials": "['Resume', 'Cover Letter']",
+              "likely_start": 117875,
+              "full_time": true,
+              "immediate_review": false
+            },
+            "eligible": "uncertain",
+            "eligibility_uncertainties": "Verify minimum qualifications, particularly whether the posting requires prior institution-wide crisis leadership, spokesperson duties, faculty media training, or higher-education media relations.",
+            "completable": "Yes — the resume and cover letter are manageable by December 23, 2026, if he verifies the minimum qualifications before drafting.",
+            "generated": "2026-12-17"
+          }
+        }
+      ]
     }
   ]
 }
